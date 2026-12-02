@@ -1,0 +1,116 @@
+"""Train fresh models and write per-epoch metrics without contacting a tracking service."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import platform
+
+import numpy as np
+import torch
+
+from .collect import REVISION
+from .model import ResponseModel, batch, cross_plate_directions, load_conditions
+
+
+@torch.inference_mode()
+def evaluate(model, conditions, identity, device):
+    totals = {}
+    for item in conditions:
+        features, cells, plates = batch(item, identity, device)
+        full, residual = model(features, cells)
+        observed = plates.mean(dim=0)
+        specific = observed - observed.mean(dim=0)
+        stats = torch.stack((
+            (full - observed).square().mean(), (residual - specific).square().mean(),
+            (residual * specific).mean(), residual.square().mean(), specific.square().mean(),
+        )).cpu().numpy()
+        subtotal, count = totals.get(item.drug, (np.zeros(5), 0))
+        totals[item.drug] = (subtotal + stats * len(cells), count + len(cells))
+    full_mse, residual_mse, cross, p2, y2 = np.mean(
+        [total / count for total, count in totals.values()], axis=0)
+    scale = np.sqrt(p2 * y2)
+    if not np.isfinite(scale) or scale <= 0:
+        raise ValueError("Residual correlation is undefined")
+    return {"response_mse": float(full_mse), "residual_mse": float(residual_mse),
+            "residual_correlation": float(cross / scale)}
+
+
+def train_epoch(model, optimizer, conditions, order, identity, device, projection, weight):
+    model.train()
+    for index in order:
+        features, cells, plates = batch(conditions[index], identity, device)
+        full, residual = model(features, cells)
+        target = plates.mean(dim=0)
+        loss = (full - target).square().mean()
+        if weight:
+            specific = target - target.mean(dim=0)
+            loss = loss + weight * ((residual - specific) @ projection).square().mean()
+        optimizer.zero_grad(set_to_none=True)
+        loss.backward()
+        optimizer.step()
+
+
+def sha256(path):
+    with path.open("rb") as stream:
+        return hashlib.file_digest(stream, "sha256").hexdigest()
+
+
+def run(args):
+    config = json.loads(args.config.read_text())
+    device = torch.device(args.device)
+    if args.device == "mps" and not torch.backends.mps.is_available():
+        raise ValueError("PyTorch MPS is unavailable")
+    if args.device == "cuda" and not torch.cuda.is_available():
+        raise ValueError("PyTorch CUDA is unavailable")
+    conditions, vocab, genes, audit = load_conditions(args.store, args.inputs)
+    train, validation, test = (set(config["splits"][part]) for part in ("train", "val", "test"))
+    if train & validation or train & test or validation & test:
+        raise ValueError("Drug splits must be disjoint")
+    if {item.drug for item in conditions} != train | validation | test:
+        raise ValueError("Drug splits do not cover the paired dataset")
+    train_items = [item for item in conditions if item.drug in train]
+    validation_items = [item for item in conditions if item.drug in validation]
+    del conditions
+    args.out.mkdir(parents=True, exist_ok=False)
+    manifest = dict(config, dataset_revision=REVISION, aggregate_sha256=sha256(args.store),
+                    audit=audit, device=str(device), python=platform.python_version(),
+                    torch=str(torch.__version__), numpy=np.__version__)
+    (args.out / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
+    identity = torch.eye(len(vocab), device=device)
+    projection = torch.from_numpy(
+        cross_plate_directions(train_items, 8)[:, :config["rank"]].copy()).to(device)
+    for name, weight in config["weights"].items():
+        torch.manual_seed(config["seed"])
+        rng = np.random.default_rng(config["seed"])
+        model = ResponseModel(len(train_items[0].features), len(vocab), len(genes)).to(device)
+        optimizer = torch.optim.Adam(model.parameters(), lr=config["learning_rate"])
+        with (args.out / f"{name}.jsonl").open("x") as log:
+            for epoch in range(1, config["epochs"] + 1):
+                train_epoch(model, optimizer, train_items, rng.permutation(len(train_items)),
+                            identity, device, projection, weight)
+                model.eval()
+                metrics = {"epoch": epoch, "optimizer_step": epoch * len(train_items)}
+                for split, items in (("train", train_items), ("val", validation_items)):
+                    metrics.update({f"{split}/{k}": v
+                                    for k, v in evaluate(model, items, identity, device).items()})
+                if not all(np.isfinite(list(metrics.values()))):
+                    raise ValueError(f"Non-finite metric in {name} epoch {epoch}")
+                print(json.dumps(metrics), file=log, flush=True)
+                print(name, epoch, metrics["val/residual_mse"], flush=True)
+        temporary = args.out / f"{name}.tmp"
+        torch.save({"state_dict": model.cpu().state_dict(), "genes": genes,
+                    "cell_lines": vocab, "lambda": weight, "rank": config["rank"],
+                    "epochs": config["epochs"]}, temporary)
+        temporary.replace(args.out / f"{name}.pt")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    for name in ("config", "inputs", "store", "out"):
+        parser.add_argument(f"--{name}", type=Path, required=True)
+    parser.add_argument("--device", choices=("mps", "cuda", "cpu"), default="mps")
+    run(parser.parse_args())
+
+
+if __name__ == "__main__":
+    main()
