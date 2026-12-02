@@ -8,6 +8,12 @@ The prediction question is how a drug at a given dose changes gene expression in
 
 **480 files → about 13.49 million cells → 4,514 paired conditions.** A paired condition is one drug, one dose, and one cell line with usable measurements on both plates. The 4,514 conditions cover 49 cell lines and 94 drug–dose groups, with 62,710 gene outputs per condition. All conditions for a drug stay in the same split. There are 58 training drugs, 18 validation drugs, and 18 test drugs. The test split has previously been examined.
 
+## Where to look
+
+- To understand the workflow or reproduce training, start with this README and the [configuration guide](config/README.md).
+- To read completed comparisons or make a summary plot, open the [results guide](results/README.md).
+- On the training machine, open `runs/README.md` for the full logs, checkpoints, and biology exports. A fresh Git clone includes the code and summary tables. The commands below generate the local run files.
+
 ## File map
 
 | File | Purpose |
