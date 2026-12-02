@@ -14,7 +14,7 @@ from .model import ResponseModel, batch, cross_plate_directions, load_conditions
 
 
 @torch.inference_mode()
-def evaluate(model, conditions, identity, device):
+def evaluate(model, conditions, identity, device, *, per_drug=False):
     totals = {}
     for item in conditions:
         features, cells, plates = batch(item, identity, device)
@@ -27,13 +27,20 @@ def evaluate(model, conditions, identity, device):
         )).cpu().numpy()
         subtotal, count = totals.get(item.drug, (np.zeros(5), 0))
         totals[item.drug] = (subtotal + stats * len(cells), count + len(cells))
-    full_mse, residual_mse, cross, p2, y2 = np.mean(
-        [total / count for total, count in totals.values()], axis=0)
-    scale = np.sqrt(p2 * y2)
-    if not np.isfinite(scale) or scale <= 0:
-        raise ValueError("Residual correlation is undefined")
-    return {"response_mse": float(full_mse), "residual_mse": float(residual_mse),
-            "residual_correlation": float(cross / scale)}
+    def scores(moments):
+        full_mse, residual_mse, cross, p2, y2 = moments
+        scale = np.sqrt(p2 * y2)
+        return {"response_mse": float(full_mse), "residual_mse": float(residual_mse),
+                "residual_correlation": float(cross / scale) if scale > 0 else None,
+                "prediction_residual_rms": float(np.sqrt(p2)),
+                "observed_residual_rms": float(np.sqrt(y2))}
+
+    drug_moments = {name: total / count for name, (total, count) in totals.items()}
+    aggregate = scores(np.mean(list(drug_moments.values()), axis=0))
+    if per_drug:
+        return aggregate, [{"drug": drug, "matched_cell_lines": totals[drug][1], **scores(values)}
+                           for drug, values in sorted(drug_moments.items())]
+    return aggregate
 
 
 def train_epoch(model, optimizer, conditions, order, identity, device, projection, weight):
@@ -52,7 +59,7 @@ def train_epoch(model, optimizer, conditions, order, identity, device, projectio
         optimizer.zero_grad(set_to_none=True)
         loss.backward()
         optimizer.step()
-        losses.append(torch.stack((response_loss.detach(), auxiliary.detach(), loss.detach())))
+        losses.append(torch.stack((response_loss.detach(), auxiliary.detach(), (weight * auxiliary).detach(), loss.detach())))
     return torch.stack(losses).cpu().tolist()
 
 
@@ -93,6 +100,7 @@ def run(args):
         with (
             (args.out / f"{name}.jsonl").open("x") as log,
             (args.out / f"{name}-steps.jsonl").open("x") as steps,
+            (args.out / f"{name}-val-drugs.jsonl").open("x") as val_drugs,
         ):
             for epoch in range(1, config["epochs"] + 1):
                 started = perf_counter()
@@ -105,15 +113,19 @@ def run(args):
                     step = {"epoch": epoch, "optimizer_step": (epoch - 1) * len(train_items) + offset,
                             "drug": item.drug, "dose_um": item.dose,
                             "step/response_mse": values[0], "step/auxiliary_mse": values[1],
-                            "step/objective": values[2]}
+                            "step/weighted_auxiliary": values[2], "step/objective": values[3]}
                     print(json.dumps(step), file=steps)
                 steps.flush()
                 model.eval()
                 metrics = {"epoch": epoch, "optimizer_step": epoch * len(train_items),
                            "time/train_seconds": train_seconds}
-                for split, items in (("train", train_items), ("val", validation_items)):
-                    metrics.update({f"{split}/{k}": v
-                                    for k, v in evaluate(model, items, identity, device).items()})
+                train_scores = evaluate(model, train_items, identity, device)
+                val_scores, by_drug = evaluate(model, validation_items, identity, device, per_drug=True)
+                for split, scores in (("train", train_scores), ("val", val_scores)):
+                    metrics.update({f"{split}/{k}": v for k, v in scores.items()})
+                for row in by_drug:
+                    print(json.dumps({"epoch": epoch, **row}), file=val_drugs)
+                val_drugs.flush()
                 metrics["time/epoch_seconds"] = perf_counter() - started
                 if not all(np.isfinite(list(metrics.values()))):
                     raise ValueError(f"Non-finite metric in {name} epoch {epoch}")

@@ -52,6 +52,7 @@ def run(args):
     symbols = {row["ensembl_id"]: row["gene_symbol"] for row in gene_rows}
     args.out.mkdir(parents=True, exist_ok=False)
     (args.out / "predictions").mkdir()
+    (args.out / "gene_metrics").mkdir()
     index, summaries = [], []
     for number, item in enumerate(conditions, start=1):
         file = f"predictions/condition_{number:03d}.parquet"
@@ -60,7 +61,9 @@ def run(args):
                        for name, model in models.items()}
         response, residual = observed.numpy(), item.residual()
         cols = {"ensembl_id": pa.array(genes), "gene_symbol": pa.array([symbols[g] for g in genes])}
-        by_condition = {"file": file, "drug": item.drug, "dose_um": item.dose}
+        metric_file = f"gene_metrics/condition_{number:03d}.parquet"
+        by_condition = {"file": file, "gene_metrics_file": metric_file,
+                        "drug": item.drug, "dose_um": item.dose}
         for i, line in enumerate(item.lines):
             line_id = vocab[line]
             index.append(dict(by_condition, cell_line_id=line_id))
@@ -82,7 +85,15 @@ def run(args):
                     prefix = f"{model}_vs_{plate}_{kind}"
                     cols[f"{prefix}_mse"] = pa.array(np.mean(error**2, axis=0))
                     cols[f"{prefix}_mae"] = pa.array(np.mean(np.abs(error), axis=0))
+        for kind, observed_plates in (("response", response), ("residual", residual)):
+            a, b = observed_plates.astype(np.float64)
+            difference = a - b
+            cols[f"plate6_vs_plate14_{kind}_mse"] = pa.array(np.mean(difference**2, axis=0))
         table = pa.table(cols)
+        metric_names = [name for name in cols if name in ("ensembl_id", "gene_symbol")
+                        or name.endswith(("_mse", "_mae"))]
+        pq.write_table(table.select(metric_names), args.out / metric_file, compression="zstd",
+                       use_dictionary=["ensembl_id", "gene_symbol"], use_byte_stream_split=True)
         pq.write_table(table, args.out / file, compression="zstd",
                        use_dictionary=["ensembl_id", "gene_symbol"], use_byte_stream_split=True)
         for p, plate in enumerate(PLATES):
@@ -91,7 +102,7 @@ def run(args):
                 specific_scores = metrics(specific, residual[p])
                 scale = np.sqrt(np.mean(specific**2) * np.mean(residual[p]**2))
                 corr = float(np.mean(specific * residual[p]) / scale) if scale > 0 else None
-                summaries.append(dict(by_condition, plate=plate, model=name, cells=len(item.lines),
+                summaries.append(dict(by_condition, plate=plate, model=name, matched_cell_lines=len(item.lines),
                                       response_mse=full_scores["mse"], response_mae=full_scores["mae"],
                                       residual_mse=specific_scores["mse"], residual_mae=specific_scores["mae"],
                                       residual_correlation=corr))

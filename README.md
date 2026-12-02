@@ -70,7 +70,7 @@ python -m cwrl.train --inputs input --store runs/aggregates.sqlite \
   --config config/full-learning-curves-v1.json --out runs/learning-curves-v1 --device mps
 ```
 
-Use `--device cpu` or `--device cuda` where appropriate. The inputs are a 1,024-bit radius-2 Morgan fingerprint from canonical SMILES, `log1p` dose in µM, and a cell-line indicator. A shared head predicts the common response and a second head predicts cell-line differences. The latter is centered within each drug–dose group. The fit uses the mean of the two plates. CWRL additionally supervises the residual in two directions estimated from paired training data. An epoch metric measures the post-update model across the full named split. Epoch metrics are averaged equally across drugs. Step histories record the optimized objective, its response and auxiliary terms, and the local drug and dose. W&B sync sends the numeric metrics and omits the per-step drug and dose.
+Use `--device cpu` or `--device cuda` where appropriate. The inputs are a 1,024-bit radius-2 Morgan fingerprint from canonical SMILES, `log1p` dose in µM, and a cell-line indicator. A shared head predicts the common response and a second head predicts cell-line differences. The latter is centered within each drug–dose group. The fit uses the mean of the two plates. CWRL additionally supervises the residual in two directions estimated from paired training data. An epoch metric measures the post-update model across the full named split. Epoch metrics are averaged equally across drugs. Step histories record the optimized objective, its response and auxiliary terms, and the local drug and dose. Epoch metrics also record predicted and measured residual RMS. W&B sync sends the numeric step metrics and a validation table indexed by epoch and drug.
 
 ## Optional W&B sync
 
@@ -78,8 +78,10 @@ Install `requirements-tracking.txt` in your tracking environment. The command be
 
 ```sh
 python -m cwrl.sync_metrics --run-dir runs/learning-curves-v1 \
-  --entity YOUR_ENTITY --project YOUR_PROJECT --group full-learning-curves-v1
+  --entity YOUR_ENTITY --project YOUR_PROJECT --group full-learning-curves-v2
 ```
+
+Pass `--evaluation-dir runs/biology-export` after exporting if you also want W&B to receive the held-out drug–dose table and the per-gene error artifact. The artifact contains MSE and MAE by gene, model, and plate, along with inter-plate MSE.
 
 ## Export for biology analysis
 
