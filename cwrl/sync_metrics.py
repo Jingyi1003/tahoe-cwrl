@@ -47,14 +47,15 @@ def main():
     os.environ["WANDB_DISABLE_CODE"] = "true"
     for model, (weight, history, steps, val_drugs, completed) in run_data.items():
         label = "baseline-lam0" if model == "baseline" else f"cwrl-k{manifest['rank']}-lam{weight:g}"
+        fold = f"-fold{manifest['outer_fold']:02d}" if "outer_fold" in manifest else ""
         with wandb.init(entity=args.entity, project=args.project, group=args.group,
-                        name=f"full-{label}-seed{manifest['seed']}" + ("-early-stop" if manifest.get("patience") else ""),
+                        name=f"full-{label}{fold}-seed{manifest['seed']}" + ("-early-stop" if manifest.get("patience") else ""),
                         save_code=False,
                         dir=str(args.run_dir.resolve()),
                         settings=wandb.Settings(x_disable_stats=True),
                         config={"model": model, "lambda": weight, "rank": manifest["rank"],
                                 "seed": manifest["seed"], "max_epochs": manifest["epochs"],
-                                "patience": manifest.get("patience"), **completed,
+                                "patience": manifest.get("patience"), "outer_fold": manifest.get("outer_fold"), **completed,
                                 "learning_rate": manifest["learning_rate"],
                                 "dataset_revision": manifest["dataset_revision"],
                                 "aggregate_sha256": manifest["aggregate_sha256"]}) as run:

@@ -102,3 +102,9 @@ For a quick check in R with the `arrow` package, pass one row from `prediction_i
 ```sh
 Rscript examples/plot_condition.R runs/biology-export "DRUG" DOSE_UM CELLOSAURUS_ID plot.png
 ```
+
+## Five-fold drug cross-validation
+
+The configs in `config/drug-cv-v1/` freeze five outer drug folds and three paired training seeds per fold. The outer folds are built from a shuffled drug list using a fixed split seed of 2026. Each outer fold also fixes one validation subset drawn from its non-test drugs. The same validation subset is reused across seeds and methods within the fold. Selection uses only that fold's validation drugs.
+
+Pass one fold/seed config to `cwrl.train` and write it to a new directory. Both methods save one checkpoint selected for validation response MSE and one selected for validation residual MSE. Training stops when neither criterion has improved for 10 epochs or the 100-epoch cap is reached. The resulting checkpoint names end in `-response_mse.pt` and `-residual_mse.pt`. The fixed-split biology export command expects a single checkpoint per model. Evaluate the cross-validation checkpoints by their selection criterion and outer fold.

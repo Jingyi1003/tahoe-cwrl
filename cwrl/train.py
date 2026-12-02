@@ -82,6 +82,11 @@ def run(args):
     patience = config.get("patience")
     if patience is not None and (not isinstance(patience, int) or patience < 1):
         raise ValueError("patience must be a positive integer")
+    selectors = tuple(config.get("selection_metrics", ("residual_mse",)))
+    if (not selectors or len(set(selectors)) != len(selectors)
+            or not set(selectors) <= {"response_mse", "residual_mse"}
+            or (patience is None and "selection_metrics" in config)):
+        raise ValueError("Explicit checkpoint selection requires patience and valid distinct metrics")
     device = torch.device(args.device)
     if args.device == "mps" and not torch.backends.mps.is_available():
         raise ValueError("PyTorch MPS is unavailable")
@@ -109,7 +114,7 @@ def run(args):
         rng = np.random.default_rng(config["seed"])
         model = ResponseModel(len(train_items[0].features), len(vocab), len(genes)).to(device)
         optimizer = torch.optim.Adam(model.parameters(), lr=config["learning_rate"])
-        best_mse, best_epoch = float("inf"), 0
+        best = {key: (float("inf"), 0) for key in selectors}
         with (
             (args.out / f"{name}.jsonl").open("x") as log,
             (args.out / f"{name}-steps.jsonl").open("x") as steps,
@@ -145,16 +150,23 @@ def run(args):
                 print(json.dumps(metrics), file=log, flush=True)
                 validation_mse = metrics["val/residual_mse"]
                 print(name, epoch, validation_mse, flush=True)
-                if patience is not None and validation_mse < best_mse:
-                    best_mse, best_epoch = validation_mse, epoch
-                    save_checkpoint(args.out, name, model, genes, vocab, weight, config, epoch)
-                if patience is not None and epoch - best_epoch >= patience:
-                    break
+                if patience is not None:
+                    for key, (best_score, _) in best.items():
+                        score = metrics[f"val/{key}"]
+                        if score < best_score:
+                            best[key] = (score, epoch)
+                            stem = f"{name}-{key}" if "selection_metrics" in config else name
+                            save_checkpoint(args.out, stem, model, genes, vocab, weight, config, epoch)
+                    if all(epoch - chosen >= patience for _, chosen in best.values()):
+                        break
         if patience is None:
             save_checkpoint(args.out, name, model, genes, vocab, weight, config, epoch)
-            best_epoch = epoch
+            best = {key: (metrics[f"val/{key}"], epoch) for key in selectors}
+        checkpoint_epochs = {key: chosen for key, (_, chosen) in best.items()}
         (args.out / f"{name}-completion.json").write_text(json.dumps({
-            "epochs_run": epoch, "checkpoint_epoch": best_epoch,
+            "epochs_run": epoch, "checkpoint_epoch": checkpoint_epochs.get(
+                "residual_mse", next(iter(checkpoint_epochs.values()))),
+            "checkpoint_epochs": checkpoint_epochs,
         }, indent=2) + "\n")
 
 
