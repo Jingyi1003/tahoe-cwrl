@@ -68,8 +68,20 @@ def sha256(path):
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
+def save_checkpoint(output, name, model, genes, vocab, weight, config, epoch):
+    temporary = output / f"{name}.tmp"
+    state = {key: tensor.detach().cpu() for key, tensor in model.state_dict().items()}
+    torch.save({"state_dict": state, "genes": genes, "cell_lines": vocab,
+                "lambda": weight, "rank": config["rank"], "epochs": config["epochs"],
+                "checkpoint_epoch": epoch}, temporary)
+    temporary.replace(output / f"{name}.pt")
+
+
 def run(args):
     config = json.loads(args.config.read_text())
+    patience = config.get("patience")
+    if patience is not None and (not isinstance(patience, int) or patience < 1):
+        raise ValueError("patience must be a positive integer")
     device = torch.device(args.device)
     if args.device == "mps" and not torch.backends.mps.is_available():
         raise ValueError("PyTorch MPS is unavailable")
@@ -97,6 +109,7 @@ def run(args):
         rng = np.random.default_rng(config["seed"])
         model = ResponseModel(len(train_items[0].features), len(vocab), len(genes)).to(device)
         optimizer = torch.optim.Adam(model.parameters(), lr=config["learning_rate"])
+        best_mse, best_epoch = float("inf"), 0
         with (
             (args.out / f"{name}.jsonl").open("x") as log,
             (args.out / f"{name}-steps.jsonl").open("x") as steps,
@@ -130,12 +143,19 @@ def run(args):
                 if not all(np.isfinite(list(metrics.values()))):
                     raise ValueError(f"Non-finite metric in {name} epoch {epoch}")
                 print(json.dumps(metrics), file=log, flush=True)
-                print(name, epoch, metrics["val/residual_mse"], flush=True)
-        temporary = args.out / f"{name}.tmp"
-        torch.save({"state_dict": model.cpu().state_dict(), "genes": genes,
-                    "cell_lines": vocab, "lambda": weight, "rank": config["rank"],
-                    "epochs": config["epochs"]}, temporary)
-        temporary.replace(args.out / f"{name}.pt")
+                validation_mse = metrics["val/residual_mse"]
+                print(name, epoch, validation_mse, flush=True)
+                if patience is not None and validation_mse < best_mse:
+                    best_mse, best_epoch = validation_mse, epoch
+                    save_checkpoint(args.out, name, model, genes, vocab, weight, config, epoch)
+                if patience is not None and epoch - best_epoch >= patience:
+                    break
+        if patience is None:
+            save_checkpoint(args.out, name, model, genes, vocab, weight, config, epoch)
+            best_epoch = epoch
+        (args.out / f"{name}-completion.json").write_text(json.dumps({
+            "epochs_run": epoch, "checkpoint_epoch": best_epoch,
+        }, indent=2) + "\n")
 
 
 def main():

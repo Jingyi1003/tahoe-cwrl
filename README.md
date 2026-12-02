@@ -17,6 +17,7 @@ The prediction question is how a drug at a given dose changes gene expression in
 | `requirements.txt` | Pins the dependencies for collection, training, and export. |
 | `requirements-tracking.txt` | Pins the optional W&B client for uploading metric history. |
 | `config/full-learning-curves-v1.json` | Lists the exact drugs in each split and fixes the seed, learning rate, epochs, rank, and loss weights. |
+| `config/early-stopping-v1.json` | Uses the same split and model settings with a 100-epoch cap and validation patience of 10. |
 | `cwrl/__init__.py` | Marks the Python package. |
 | `cwrl/metadata.py` | Reads sample and drug annotations, converts doses to µM, and computes 1,024-bit Morgan fingerprints from official SMILES. |
 | `cwrl/collect.py` | Streams official shards and stores expression sums, cell counts, and completed shard IDs in SQLite. |
@@ -71,6 +72,10 @@ python -m cwrl.train --inputs input --store runs/aggregates.sqlite \
 ```
 
 Use `--device cpu` or `--device cuda` where appropriate. The inputs are a 1,024-bit radius-2 Morgan fingerprint from canonical SMILES, `log1p` dose in µM, and a cell-line indicator. A shared head predicts the common response and a second head predicts cell-line differences. The latter is centered within each drug–dose group. The fit uses the mean of the two plates. CWRL additionally supervises the residual in two directions estimated from paired training data. An epoch metric measures the post-update model across the full named split. Epoch metrics are averaged equally across drugs. Step histories record the optimized objective, its response and auxiliary terms, and the local drug and dose. Epoch metrics also record predicted and measured residual RMS. W&B sync sends the numeric step metrics and a validation table indexed by epoch and drug.
+
+### Optional early-stopping comparison
+
+Use `config/early-stopping-v1.json` and a new output directory to compare the same pair under early stopping. Each model saves the checkpoint whenever validation residual MSE reaches a new minimum. It stops after 10 consecutive epochs without a strict improvement or at the 100-epoch cap. The completion files record both the final executed epoch and the selected checkpoint epoch. Test measurements are scored only after checkpoint selection.
 
 ## Optional W&B sync
 
