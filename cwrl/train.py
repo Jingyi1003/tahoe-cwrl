@@ -4,6 +4,7 @@ import hashlib
 import json
 from pathlib import Path
 import platform
+from time import perf_counter
 
 import numpy as np
 import torch
@@ -37,17 +38,22 @@ def evaluate(model, conditions, identity, device):
 
 def train_epoch(model, optimizer, conditions, order, identity, device, projection, weight):
     model.train()
+    losses = []
     for index in order:
         features, cells, plates = batch(conditions[index], identity, device)
         full, residual = model(features, cells)
         target = plates.mean(dim=0)
-        loss = (full - target).square().mean()
+        response_loss = (full - target).square().mean()
+        auxiliary = response_loss.new_zeros(())
         if weight:
             specific = target - target.mean(dim=0)
-            loss = loss + weight * ((residual - specific) @ projection).square().mean()
+            auxiliary = ((residual - specific) @ projection).square().mean()
+        loss = response_loss + weight * auxiliary
         optimizer.zero_grad(set_to_none=True)
         loss.backward()
         optimizer.step()
+        losses.append(torch.stack((response_loss.detach(), auxiliary.detach(), loss.detach())))
+    return torch.stack(losses).cpu().tolist()
 
 
 def sha256(path):
@@ -84,15 +90,31 @@ def run(args):
         rng = np.random.default_rng(config["seed"])
         model = ResponseModel(len(train_items[0].features), len(vocab), len(genes)).to(device)
         optimizer = torch.optim.Adam(model.parameters(), lr=config["learning_rate"])
-        with (args.out / f"{name}.jsonl").open("x") as log:
+        with (
+            (args.out / f"{name}.jsonl").open("x") as log,
+            (args.out / f"{name}-steps.jsonl").open("x") as steps,
+        ):
             for epoch in range(1, config["epochs"] + 1):
-                train_epoch(model, optimizer, train_items, rng.permutation(len(train_items)),
-                            identity, device, projection, weight)
+                started = perf_counter()
+                order = rng.permutation(len(train_items))
+                losses = train_epoch(model, optimizer, train_items, order,
+                                     identity, device, projection, weight)
+                train_seconds = perf_counter() - started
+                for offset, (index, values) in enumerate(zip(order, losses), start=1):
+                    item = train_items[index]
+                    step = {"epoch": epoch, "optimizer_step": (epoch - 1) * len(train_items) + offset,
+                            "drug": item.drug, "dose_um": item.dose,
+                            "step/response_mse": values[0], "step/auxiliary_mse": values[1],
+                            "step/objective": values[2]}
+                    print(json.dumps(step), file=steps)
+                steps.flush()
                 model.eval()
-                metrics = {"epoch": epoch, "optimizer_step": epoch * len(train_items)}
+                metrics = {"epoch": epoch, "optimizer_step": epoch * len(train_items),
+                           "time/train_seconds": train_seconds}
                 for split, items in (("train", train_items), ("val", validation_items)):
                     metrics.update({f"{split}/{k}": v
                                     for k, v in evaluate(model, items, identity, device).items()})
+                metrics["time/epoch_seconds"] = perf_counter() - started
                 if not all(np.isfinite(list(metrics.values()))):
                     raise ValueError(f"Non-finite metric in {name} epoch {epoch}")
                 print(json.dumps(metrics), file=log, flush=True)

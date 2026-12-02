@@ -22,7 +22,7 @@ The prediction question is how a drug at a given dose changes gene expression in
 | `cwrl/collect.py` | Streams official shards and stores expression sums, cell counts, and completed shard IDs in SQLite. |
 | `cwrl/pairing.py` | Applies the cell-count thresholds and identifies the same drug, dose, and cell line across both plates. |
 | `cwrl/model.py` | Builds response targets from the aggregates, computes cross-plate directions, and defines the two-head predictor. |
-| `cwrl/train.py` | Trains both models from scratch, logs train and validation metrics each epoch, and saves final checkpoints. |
+| `cwrl/train.py` | Trains both models from scratch, logs optimizer losses each step and train and validation metrics each epoch, and saves final checkpoints. |
 | `cwrl/sync_metrics.py` | Sends completed metric histories to the W&B project named on the command line. |
 | `cwrl/export.py` | Exports held-out predictions, plate observations, signed errors, and per-drug–dose metrics. |
 | `examples/plot_condition.R` | Plots observed versus predicted values for a drug, dose, and cell line. |
@@ -70,7 +70,7 @@ python -m cwrl.train --inputs input --store runs/aggregates.sqlite \
   --config config/full-learning-curves-v1.json --out runs/learning-curves-v1 --device mps
 ```
 
-Use `--device cpu` or `--device cuda` where appropriate. The inputs are a 1,024-bit radius-2 Morgan fingerprint from canonical SMILES, `log1p` dose in µM, and a cell-line indicator. A shared head predicts the common response and a second head predicts cell-line differences. The latter is centered within each drug–dose group. The fit uses the mean of the two plates. CWRL additionally supervises the residual in two directions estimated from paired training data. An epoch metric measures the post-update model across the full named split. Metrics are averaged equally across drugs.
+Use `--device cpu` or `--device cuda` where appropriate. The inputs are a 1,024-bit radius-2 Morgan fingerprint from canonical SMILES, `log1p` dose in µM, and a cell-line indicator. A shared head predicts the common response and a second head predicts cell-line differences. The latter is centered within each drug–dose group. The fit uses the mean of the two plates. CWRL additionally supervises the residual in two directions estimated from paired training data. An epoch metric measures the post-update model across the full named split. Epoch metrics are averaged equally across drugs. Step histories record the optimized objective, its response and auxiliary terms, and the local drug and dose. W&B sync sends the numeric metrics and omits the per-step drug and dose.
 
 ## Optional W&B sync
 
