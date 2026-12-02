@@ -13,6 +13,8 @@ The prediction question is how a drug at a given dose changes gene expression in
 | File | Purpose |
 | --- | --- |
 | `README.md` | Explains the experiment, how to run it, and how to read the outputs. |
+| [`results/`](results/README.md) | Shareable result summaries and per-drug tables from the completed experiments. |
+| `runs/` (local only) | On the training machine, links to the full logs, checkpoints, and biology export. Git excludes this directory. |
 | `.gitignore` | Keeps local data, weights, environments, caches, and run outputs out of Git. |
 | `requirements.txt` | Pins the dependencies for collection, training, and export. |
 | `requirements-tracking.txt` | Pins the optional W&B client for uploading metric history. |
@@ -25,6 +27,7 @@ The prediction question is how a drug at a given dose changes gene expression in
 | `cwrl/model.py` | Builds response targets from the aggregates, computes cross-plate directions, and defines the two-head predictor. |
 | `cwrl/train.py` | Trains both models from scratch, logs optimizer losses each step and train and validation metrics each epoch, and saves final checkpoints. |
 | `cwrl/sync_metrics.py` | Sends completed metric histories to the W&B project named on the command line. |
+| `cwrl/evaluate_cv.py` | Scores the two validation-selected checkpoints on each outer fold and aggregates scores by drug. |
 | `cwrl/export.py` | Exports held-out predictions, plate observations, signed errors, and per-drug–dose metrics. |
 | `examples/plot_condition.R` | Plots observed versus predicted values for a drug, dose, and cell line. |
 
@@ -108,3 +111,17 @@ Rscript examples/plot_condition.R runs/biology-export "DRUG" DOSE_UM CELLOSAURUS
 The configs in `config/drug-cv-v1/` freeze five outer drug folds and three paired training seeds per fold. The outer folds are built from a shuffled drug list using a fixed split seed of 2026. Each outer fold also fixes one validation subset drawn from its non-test drugs. The same validation subset is reused across seeds and methods within the fold. Selection uses only that fold's validation drugs.
 
 Pass one fold/seed config to `cwrl.train` and write it to a new directory. Both methods save one checkpoint selected for validation response MSE and one selected for validation residual MSE. Training stops when neither criterion has improved for 10 epochs or the 100-epoch cap is reached. The resulting checkpoint names end in `-response_mse.pt` and `-residual_mse.pt`. The fixed-split biology export command expects a single checkpoint per model. Evaluate the cross-validation checkpoints by their selection criterion and outer fold.
+
+To evaluate all folds, place the run directories under a common path named as the config stems, for example `runs/drug-cv-v1/fold-1-seed-42`. Pass the official MSigDB Human Hallmark 2025.1 symbols GMT to the evaluator. It uses the G2/M checkpoint gene set and aligns its uniquely matched symbols to the Tahoe Ensembl axis.
+
+```sh
+for cfg in config/drug-cv-v1/*.json; do
+  run_name=$(basename "$cfg" .json)
+  python -m cwrl.train --inputs input --store runs/aggregates.sqlite \
+    --config "$cfg" --out "runs/drug-cv-v1/$run_name" --device mps
+done
+python -m cwrl.evaluate_cv --inputs input --store runs/aggregates.sqlite \
+  --runs runs/drug-cv-v1 --gmt /path/to/h.all.v2025.1.Hs.symbols.gmt --output runs/drug-cv-results
+```
+
+The evaluator verifies the split and checkpoint epoch against the saved history before scoring. Each drug is evaluated in exactly one outer fold. Scores are averaged across seeds within drug before averaging across drugs. Positive CWRL-minus-Baseline MSE differences favor Baseline. The paired drug bootstrap describes variation across drugs conditional on the fitted folds. This is an internal robustness comparison of settings developed on the same drug panel.

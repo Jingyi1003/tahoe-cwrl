@@ -1,0 +1,4182 @@
+{
+  "comparisons": {
+    "baseline_early_minus_fixed": {
+      "residual_mse": {
+        "by_seed": {
+          "42": 1.802960218865975e-07,
+          "43": -2.1220361160748135e-05,
+          "44": -2.0758816001816688e-05,
+          "45": -1.811608281998767e-05,
+          "46": -1.770200259948744e-05
+        },
+        "mean_a": 0.0002492764254317466,
+        "mean_b": 0.0002647998187437773,
+        "mean_difference": -1.5523393312030667e-05,
+        "seeds_favoring_a": 4
+      },
+      "response_mse": {
+        "by_seed": {
+          "42": -7.159174298171573e-05,
+          "43": -8.994735647911668e-05,
+          "44": -8.513224701919993e-05,
+          "45": 0.00015475093377069775,
+          "46": 0.0004006099185016763
+        },
+        "mean_a": 0.0007441954105206999,
+        "mean_b": 0.0006824575093622316,
+        "mean_difference": 6.173790115846834e-05,
+        "seeds_favoring_a": 3
+      },
+      "residual_correlation": {
+        "by_seed": {
+          "42": -0.006891821386359798,
+          "43": 0.018749436316415347,
+          "44": 0.016234178774166996,
+          "45": 0.01919209037155828,
+          "46": 0.008476070345227515
+        },
+        "mean_a": 0.4387130213662507,
+        "mean_b": 0.427561030482049,
+        "mean_difference": 0.011151990884201667,
+        "seeds_favoring_a": 4
+      }
+    },
+    "cwrl_early_minus_fixed": {
+      "residual_mse": {
+        "by_seed": {
+          "42": -4.250388775283283e-06,
+          "43": 1.5725329447338946e-06,
+          "44": -3.9411883032029976e-05,
+          "45": -3.289872686173124e-06,
+          "46": -2.5717961617736744e-05
+        },
+        "mean_a": 0.0002492840697051431,
+        "mean_b": 0.0002635035843384409,
+        "mean_difference": -1.4219514633297847e-05,
+        "seeds_favoring_a": 4
+      },
+      "response_mse": {
+        "by_seed": {
+          "42": -1.5466615256534417e-05,
+          "43": -5.322223402308738e-05,
+          "44": -4.551461391715732e-06,
+          "45": 0.00460206741118331,
+          "46": 0.000735874809317477
+        },
+        "mean_a": 0.0017221014659082284,
+        "mean_b": 0.0006691610839423386,
+        "mean_difference": 0.00105294038196589,
+        "seeds_favoring_a": 3
+      },
+      "residual_correlation": {
+        "by_seed": {
+          "42": -0.0005348167747033505,
+          "43": -0.007540462481279764,
+          "44": 0.02846215223866433,
+          "45": 0.0027854434186165844,
+          "46": 0.029397727869777734
+        },
+        "mean_a": 0.4361534260676312,
+        "mean_b": 0.4256394172134161,
+        "mean_difference": 0.010514008854215107,
+        "seeds_favoring_a": 3
+      }
+    },
+    "early_cwrl_minus_baseline": {
+      "residual_mse": {
+        "by_seed": {
+          "42": -1.4305914090676869e-05,
+          "43": 3.2356118088554546e-06,
+          "44": 1.3828141339175027e-05,
+          "45": -3.918414043191766e-06,
+          "46": 1.1987963528203274e-06
+        },
+        "mean_a": 0.0002492840697051431,
+        "mean_b": 0.0002492764254317466,
+        "mean_difference": 7.644273396434842e-09,
+        "seeds_favoring_a": 2
+      },
+      "response_mse": {
+        "by_seed": {
+          "42": 3.0171138205278988e-05,
+          "43": 3.502158161612179e-05,
+          "44": 0.0001555555770159778,
+          "45": 0.004306592534810501,
+          "46": 0.0003621894452897638
+        },
+        "mean_a": 0.0017221014659082284,
+        "mean_b": 0.0007441954105206999,
+        "mean_difference": 0.0009779060553875287,
+        "seeds_favoring_a": 0
+      },
+      "residual_correlation": {
+        "by_seed": {
+          "42": 0.04151597343459379,
+          "43": -0.019259111403782392,
+          "44": -0.029278682850080506,
+          "45": 0.010038531110360016,
+          "46": -0.015814686784188403
+        },
+        "mean_a": 0.4361534260676312,
+        "mean_b": 0.4387130213662507,
+        "mean_difference": -0.0025595952986194994,
+        "seeds_favoring_a": 2
+      }
+    },
+    "fixed_cwrl_minus_baseline": {
+      "residual_mse": {
+        "by_seed": {
+          "42": -9.875229293506988e-06,
+          "43": -1.9557282296626575e-05,
+          "44": 3.2481208369388316e-05,
+          "45": -1.8744624177006314e-05,
+          "46": 9.214755371069632e-06
+        },
+        "mean_a": 0.0002635035843384409,
+        "mean_b": 0.0002647998187437773,
+        "mean_difference": -1.2962344053363857e-06,
+        "seeds_favoring_a": 3
+      },
+      "response_mse": {
+        "by_seed": {
+          "42": -2.5953989519902324e-05,
+          "43": -1.7035408399075072e-06,
+          "44": 7.497479138849359e-05,
+          "45": -0.00014072394260211132,
+          "46": 2.6924554473963056e-05
+        },
+        "mean_a": 0.0006691610839423386,
+        "mean_b": 0.0006824575093622316,
+        "mean_difference": -1.3296425419892901e-05,
+        "seeds_favoring_a": 3
+      },
+      "residual_correlation": {
+        "by_seed": {
+          "42": 0.03515896882293734,
+          "43": 0.0070307873939127186,
+          "44": -0.04150665631457784,
+          "45": 0.02644517806330171,
+          "46": -0.03673634430873862
+        },
+        "mean_a": 0.4256394172134161,
+        "mean_b": 0.427561030482049,
+        "mean_difference": -0.001921613268632938,
+        "seeds_favoring_a": 3
+      }
+    }
+  },
+  "rows": [
+    {
+      "seed": 42,
+      "protocol": "fixed_60",
+      "model": "baseline",
+      "epochs_run": 60,
+      "checkpoint_epoch": 60,
+      "val_residual_mse": 0.00024330497917816687,
+      "response_mse": 0.0006621379094201401,
+      "residual_mse": 0.0002543345586915369,
+      "residual_correlation": 0.42403931640481307,
+      "prediction_residual_rms": 0.009977056294582072,
+      "observed_residual_rms": 0.017371875398856082
+    },
+    {
+      "seed": 42,
+      "protocol": "fixed_60",
+      "model": "cwrl",
+      "epochs_run": 60,
+      "checkpoint_epoch": 60,
+      "val_residual_mse": 0.0002058195957087912,
+      "response_mse": 0.0006361839199002378,
+      "residual_mse": 0.0002444593293980299,
+      "residual_correlation": 0.4591982852277504,
+      "prediction_residual_rms": 0.010489498450828997,
+      "observed_residual_rms": 0.017371875398856082
+    },
+    {
+      "seed": 42,
+      "protocol": "early_stop",
+      "model": "baseline",
+      "epochs_run": 45,
+      "checkpoint_epoch": 35,
+      "val_residual_mse": 0.00021525916916836343,
+      "response_mse": 0.0005905461664384244,
+      "residual_mse": 0.0002545148547134235,
+      "residual_correlation": 0.4171474950184533,
+      "prediction_residual_rms": 0.009537160663091987,
+      "observed_residual_rms": 0.017371875398856082
+    },
+    {
+      "seed": 42,
+      "protocol": "early_stop",
+      "model": "cwrl",
+      "epochs_run": 52,
+      "checkpoint_epoch": 42,
+      "val_residual_mse": 0.00020270432081676806,
+      "response_mse": 0.0006207173046437034,
+      "residual_mse": 0.0002402089406227466,
+      "residual_correlation": 0.45866346845304706,
+      "prediction_residual_rms": 0.009351112794161483,
+      "observed_residual_rms": 0.017371875398856082
+    },
+    {
+      "seed": 43,
+      "protocol": "fixed_60",
+      "model": "baseline",
+      "epochs_run": 60,
+      "checkpoint_epoch": 60,
+      "val_residual_mse": 0.0002647801359789129,
+      "response_mse": 0.0007044015278821308,
+      "residual_mse": 0.000269966761076772,
+      "residual_correlation": 0.4275792255487558,
+      "prediction_residual_rms": 0.012260834419569903,
+      "observed_residual_rms": 0.017371875398856082
+    },
+    {
+      "seed": 43,
+      "protocol": "fixed_60",
+      "model": "cwrl",
+      "epochs_run": 60,
+      "checkpoint_epoch": 60,
+      "val_residual_mse": 0.00021866873037883094,
+      "response_mse": 0.0007026979870422233,
+      "residual_mse": 0.0002504094787801454,
+      "residual_correlation": 0.43461001294266854,
+      "prediction_residual_rms": 0.009922709353075857,
+      "observed_residual_rms": 0.017371875398856082
+    },
+    {
+      "seed": 43,
+      "protocol": "early_stop",
+      "model": "baseline",
+      "epochs_run": 52,
+      "checkpoint_epoch": 42,
+      "val_residual_mse": 0.00021040275801523662,
+      "response_mse": 0.0006144541714030141,
+      "residual_mse": 0.00024874639991602385,
+      "residual_correlation": 0.4463286618651712,
+      "prediction_residual_rms": 0.010414792556058122,
+      "observed_residual_rms": 0.017371875398856082
+    },
+    {
+      "seed": 43,
+      "protocol": "early_stop",
+      "model": "cwrl",
+      "epochs_run": 50,
+      "checkpoint_epoch": 40,
+      "val_residual_mse": 0.00021055410278425003,
+      "response_mse": 0.0006494757530191359,
+      "residual_mse": 0.0002519820117248793,
+      "residual_correlation": 0.4270695504613888,
+      "prediction_residual_rms": 0.009708432419935123,
+      "observed_residual_rms": 0.017371875398856082
+    },
+    {
+      "seed": 44,
+      "protocol": "fixed_60",
+      "model": "baseline",
+      "epochs_run": 60,
+      "checkpoint_epoch": 60,
+      "val_residual_mse": 0.00023494349132076916,
+      "response_mse": 0.0006580386814610084,
+      "residual_mse": 0.0002694937328517811,
+      "residual_correlation": 0.4283154586695733,
+      "prediction_residual_rms": 0.012244270239167425,
+      "observed_residual_rms": 0.017371875398856082
+    },
+    {
+      "seed": 44,
+      "protocol": "fixed_60",
+      "model": "cwrl",
+      "epochs_run": 60,
+      "checkpoint_epoch": 60,
+      "val_residual_mse": 0.0002515172200411726,
+      "response_mse": 0.000733013472849502,
+      "residual_mse": 0.0003019749412211694,
+      "residual_correlation": 0.3868088023549955,
+      "prediction_residual_rms": 0.013453526233637773,
+      "observed_residual_rms": 0.017371875398856082
+    },
+    {
+      "seed": 44,
+      "protocol": "early_stop",
+      "model": "baseline",
+      "epochs_run": 54,
+      "checkpoint_epoch": 44,
+      "val_residual_mse": 0.0002106908843418772,
+      "response_mse": 0.0005729064344418085,
+      "residual_mse": 0.0002487349168499644,
+      "residual_correlation": 0.4445496374437403,
+      "prediction_residual_rms": 0.010290218753981478,
+      "observed_residual_rms": 0.017371875398856082
+    },
+    {
+      "seed": 44,
+      "protocol": "early_stop",
+      "model": "cwrl",
+      "epochs_run": 49,
+      "checkpoint_epoch": 39,
+      "val_residual_mse": 0.00022494646554544582,
+      "response_mse": 0.0007284620114577863,
+      "residual_mse": 0.00026256305818913943,
+      "residual_correlation": 0.4152709545936598,
+      "prediction_residual_rms": 0.010795000294563576,
+      "observed_residual_rms": 0.017371875398856082
+    },
+    {
+      "seed": 45,
+      "protocol": "fixed_60",
+      "model": "baseline",
+      "epochs_run": 60,
+      "checkpoint_epoch": 60,
+      "val_residual_mse": 0.00024098312306778896,
+      "response_mse": 0.0007253338095697029,
+      "residual_mse": 0.0002668524528493271,
+      "residual_correlation": 0.4155567969532761,
+      "prediction_residual_rms": 0.011364403625858924,
+      "observed_residual_rms": 0.017371875398856082
+    },
+    {
+      "seed": 45,
+      "protocol": "fixed_60",
+      "model": "cwrl",
+      "epochs_run": 60,
+      "checkpoint_epoch": 60,
+      "val_residual_mse": 0.0002094887898589371,
+      "response_mse": 0.0005846098669675916,
+      "residual_mse": 0.0002481078286723208,
+      "residual_correlation": 0.4420019750165778,
+      "prediction_residual_rms": 0.009977023182155003,
+      "observed_residual_rms": 0.017371875398856082
+    },
+    {
+      "seed": 45,
+      "protocol": "early_stop",
+      "model": "baseline",
+      "epochs_run": 48,
+      "checkpoint_epoch": 38,
+      "val_residual_mse": 0.00021069033057715758,
+      "response_mse": 0.0008800847433404007,
+      "residual_mse": 0.0002487363700293394,
+      "residual_correlation": 0.43474888732483435,
+      "prediction_residual_rms": 0.009550679250108792,
+      "observed_residual_rms": 0.017371875398856082
+    },
+    {
+      "seed": 45,
+      "protocol": "early_stop",
+      "model": "cwrl",
+      "epochs_run": 53,
+      "checkpoint_epoch": 43,
+      "val_residual_mse": 0.00020763612864345437,
+      "response_mse": 0.005186677278150901,
+      "residual_mse": 0.00024481795598614765,
+      "residual_correlation": 0.44478741843519437,
+      "prediction_residual_rms": 0.009381844301609127,
+      "observed_residual_rms": 0.017371875398856082
+    },
+    {
+      "seed": 46,
+      "protocol": "fixed_60",
+      "model": "baseline",
+      "epochs_run": 60,
+      "checkpoint_epoch": 60,
+      "val_residual_mse": 0.00024233053032539706,
+      "response_mse": 0.0006623756184781753,
+      "residual_mse": 0.0002633515882494695,
+      "residual_correlation": 0.4423143548338268,
+      "prediction_residual_rms": 0.012223740140777567,
+      "observed_residual_rms": 0.017371875398856082
+    },
+    {
+      "seed": 46,
+      "protocol": "fixed_60",
+      "model": "cwrl",
+      "epochs_run": 60,
+      "checkpoint_epoch": 60,
+      "val_residual_mse": 0.00022208123703773024,
+      "response_mse": 0.0006893001729521384,
+      "residual_mse": 0.0002725663436205391,
+      "residual_correlation": 0.4055780105250882,
+      "prediction_residual_rms": 0.011565106506590069,
+      "observed_residual_rms": 0.017371875398856082
+    },
+    {
+      "seed": 46,
+      "protocol": "early_stop",
+      "model": "baseline",
+      "epochs_run": 50,
+      "checkpoint_epoch": 40,
+      "val_residual_mse": 0.00020921147332848096,
+      "response_mse": 0.0010629855369798517,
+      "residual_mse": 0.00024564958564998203,
+      "residual_correlation": 0.4507904251790543,
+      "prediction_residual_rms": 0.010109947561879842,
+      "observed_residual_rms": 0.017371875398856082
+    },
+    {
+      "seed": 46,
+      "protocol": "early_stop",
+      "model": "cwrl",
+      "epochs_run": 57,
+      "checkpoint_epoch": 47,
+      "val_residual_mse": 0.0002093635598601997,
+      "response_mse": 0.0014251749822696154,
+      "residual_mse": 0.00024684838200280236,
+      "residual_correlation": 0.4349757383948659,
+      "prediction_residual_rms": 0.0090276264708509,
+      "observed_residual_rms": 0.017371875398856082
+    }
+  ],
+  "seed_reports": [
+    {
+      "seed": 42,
+      "patience": 10,
+      "test_drugs": [
+        "Allantoin",
+        "Anethole trithione",
+        "Artesunate",
+        "Azithromycin (hydrate)",
+        "Baicalin",
+        "Bimatoprost",
+        "Chlorhexidine (diacetate)",
+        "Furosemide",
+        "Fusidic acid",
+        "Hexylresorcinol",
+        "Lenalidomide (hemihydrate)",
+        "Mitoxantrone (dihydrochloride)",
+        "Radotinib",
+        "Raltitrexed",
+        "Rapamycin",
+        "Selinexor",
+        "Sodium Salicylate",
+        "Tofacitinib"
+      ],
+      "results": {
+        "fixed_60": {
+          "baseline": {
+            "epochs_run": 60,
+            "checkpoint_epoch": 60,
+            "selected_validation_residual_mse": 0.00024330497917816687,
+            "test": {
+              "response_mse": 0.0006621379094201401,
+              "residual_mse": 0.0002543345586915369,
+              "residual_correlation": 0.42403931640481307,
+              "prediction_residual_rms": 0.009977056294582072,
+              "observed_residual_rms": 0.017371875398856082
+            },
+            "by_drug": [
+              {
+                "drug": "Allantoin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.000664617410119699,
+                "residual_mse": 0.00024582648991930243,
+                "residual_correlation": 0.3939982128956455,
+                "prediction_residual_rms": 0.012452731467973968,
+                "observed_residual_rms": 0.015622149664861546
+              },
+              {
+                "drug": "Anethole trithione",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0006639224787553152,
+                "residual_mse": 0.00020010511313254634,
+                "residual_correlation": 0.3676583922592116,
+                "prediction_residual_rms": 0.009650884530667089,
+                "observed_residual_rms": 0.014482370099116399
+              },
+              {
+                "drug": "Artesunate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005903995285431544,
+                "residual_mse": 0.00027507000292340916,
+                "residual_correlation": 0.4084053556637539,
+                "prediction_residual_rms": 0.011098806026319354,
+                "observed_residual_rms": 0.017664183782091978
+              },
+              {
+                "drug": "Azithromycin (hydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.00047651185498883325,
+                "residual_mse": 0.00020171552508448562,
+                "residual_correlation": 0.4726253208293639,
+                "prediction_residual_rms": 0.012623965851507888,
+                "observed_residual_rms": 0.014795281255824485
+              },
+              {
+                "drug": "Baicalin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00045105328365248077,
+                "residual_mse": 0.00015197425358453575,
+                "residual_correlation": 0.5308262149216586,
+                "prediction_residual_rms": 0.009667712428198976,
+                "observed_residual_rms": 0.014343049034963463
+              },
+              {
+                "drug": "Bimatoprost",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00040474001850400655,
+                "residual_mse": 0.0001586588878868794,
+                "residual_correlation": 0.5389366743752424,
+                "prediction_residual_rms": 0.009113190656220857,
+                "observed_residual_rms": 0.014897962906755415
+              },
+              {
+                "drug": "Chlorhexidine (diacetate)",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005210057585215082,
+                "residual_mse": 0.00025041922166639443,
+                "residual_correlation": 0.45743719663164845,
+                "prediction_residual_rms": 0.009457860194343961,
+                "observed_residual_rms": 0.017731065025398465
+              },
+              {
+                "drug": "Furosemide",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005509779633333286,
+                "residual_mse": 0.00013103916232163707,
+                "residual_correlation": 0.3766299170184663,
+                "prediction_residual_rms": 0.006963193923832466,
+                "observed_residual_rms": 0.012079335518567
+              },
+              {
+                "drug": "Fusidic acid",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0003870581181681886,
+                "residual_mse": 0.00016817813549114733,
+                "residual_correlation": 0.4718883237189397,
+                "prediction_residual_rms": 0.01056425537804339,
+                "observed_residual_rms": 0.014008804422115143
+              },
+              {
+                "drug": "Hexylresorcinol",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005167135398606865,
+                "residual_mse": 0.0001508370802110555,
+                "residual_correlation": 0.5623475567478055,
+                "prediction_residual_rms": 0.009288789999882913,
+                "observed_residual_rms": 0.014806885685773081
+              },
+              {
+                "drug": "Lenalidomide (hemihydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005519193752358357,
+                "residual_mse": 0.0002427750344698628,
+                "residual_correlation": 0.44030096668001084,
+                "prediction_residual_rms": 0.014566251885225416,
+                "observed_residual_rms": 0.014883055925881588
+              },
+              {
+                "drug": "Mitoxantrone (dihydrochloride)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0008998076276232799,
+                "residual_mse": 0.0005610395843784014,
+                "residual_correlation": 0.40186840339992336,
+                "prediction_residual_rms": 0.008801292259797172,
+                "observed_residual_rms": 0.025809971447795614
+              },
+              {
+                "drug": "Radotinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0007145902027889174,
+                "residual_mse": 0.00033690727182797024,
+                "residual_correlation": 0.45967040318841085,
+                "prediction_residual_rms": 0.00943430741164949,
+                "observed_residual_rms": 0.020667865834800157
+              },
+              {
+                "drug": "Raltitrexed",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0004570635073647207,
+                "residual_mse": 0.00015343667711226308,
+                "residual_correlation": 0.4930808027355379,
+                "prediction_residual_rms": 0.009549804462584827,
+                "observed_residual_rms": 0.013896368288496311
+              },
+              {
+                "drug": "Rapamycin",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0018090968951582909,
+                "residual_mse": 0.00020899359757701555,
+                "residual_correlation": 0.45353807708924904,
+                "prediction_residual_rms": 0.0076525990150424755,
+                "observed_residual_rms": 0.016217406473000913
+              },
+              {
+                "drug": "Selinexor",
+                "matched_cell_lines": 47,
+                "response_mse": 0.0013152142947024487,
+                "residual_mse": 0.0007478750925114814,
+                "residual_correlation": 0.340095663037003,
+                "prediction_residual_rms": 0.008932855169835847,
+                "observed_residual_rms": 0.029063181479691107
+              },
+              {
+                "drug": "Sodium Salicylate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0004101283460234602,
+                "residual_mse": 0.00012675236212089658,
+                "residual_correlation": 0.5642267216304799,
+                "prediction_residual_rms": 0.00722038054564718,
+                "observed_residual_rms": 0.01362460627683273
+              },
+              {
+                "drug": "Tofacitinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005336621662183683,
+                "residual_mse": 0.000266418564228379,
+                "residual_correlation": 0.4729873253427096,
+                "prediction_residual_rms": 0.00939781899343646,
+                "observed_residual_rms": 0.01851125113482952
+              }
+            ]
+          },
+          "cwrl": {
+            "epochs_run": 60,
+            "checkpoint_epoch": 60,
+            "selected_validation_residual_mse": 0.0002058195957087912,
+            "test": {
+              "response_mse": 0.0006361839199002378,
+              "residual_mse": 0.0002444593293980299,
+              "residual_correlation": 0.4591982852277504,
+              "prediction_residual_rms": 0.010489498450828997,
+              "observed_residual_rms": 0.017371875398856082
+            },
+            "by_drug": [
+              {
+                "drug": "Allantoin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0006768142386358612,
+                "residual_mse": 0.0002410473225980389,
+                "residual_correlation": 0.4184765889779648,
+                "prediction_residual_rms": 0.012841053598786269,
+                "observed_residual_rms": 0.015622149664861546
+              },
+              {
+                "drug": "Anethole trithione",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0006668981319914261,
+                "residual_mse": 0.00019650863638768593,
+                "residual_correlation": 0.3965264577785837,
+                "prediction_residual_rms": 0.010186465567257814,
+                "observed_residual_rms": 0.014482370099116399
+              },
+              {
+                "drug": "Artesunate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005976209649816155,
+                "residual_mse": 0.00029960612300783396,
+                "residual_correlation": 0.4095784376239265,
+                "prediction_residual_rms": 0.013553574470111336,
+                "observed_residual_rms": 0.017664183782091978
+              },
+              {
+                "drug": "Azithromycin (hydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.00044026187000175315,
+                "residual_mse": 0.0001704582634071509,
+                "residual_correlation": 0.5475501865149901,
+                "prediction_residual_rms": 0.012246847385557223,
+                "observed_residual_rms": 0.014795281255824485
+              },
+              {
+                "drug": "Baicalin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0004280963722540408,
+                "residual_mse": 0.0001516609205579271,
+                "residual_correlation": 0.5417539197968531,
+                "prediction_residual_rms": 0.010283767271733319,
+                "observed_residual_rms": 0.014343049034963463
+              },
+              {
+                "drug": "Bimatoprost",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0004102051714245154,
+                "residual_mse": 0.00015409846733115156,
+                "residual_correlation": 0.559769072051254,
+                "prediction_residual_rms": 0.009641362293087735,
+                "observed_residual_rms": 0.014897962906755415
+              },
+              {
+                "drug": "Chlorhexidine (diacetate)",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0004751870066535716,
+                "residual_mse": 0.0002522688663127471,
+                "residual_correlation": 0.47449604026314185,
+                "prediction_residual_rms": 0.011356464416383617,
+                "observed_residual_rms": 0.017731065025398465
+              },
+              {
+                "drug": "Furosemide",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005412184788535038,
+                "residual_mse": 0.00012944415599728623,
+                "residual_correlation": 0.40510936242064954,
+                "prediction_residual_rms": 0.00762834891465635,
+                "observed_residual_rms": 0.012079335518567
+              },
+              {
+                "drug": "Fusidic acid",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00036936739877778657,
+                "residual_mse": 0.00015966911629146458,
+                "residual_correlation": 0.5134628698414784,
+                "prediction_residual_rms": 0.011086813604965,
+                "observed_residual_rms": 0.014008804422115143
+              },
+              {
+                "drug": "Hexylresorcinol",
+                "matched_cell_lines": 49,
+                "response_mse": 0.000446300991639799,
+                "residual_mse": 0.00014393050603720607,
+                "residual_correlation": 0.5890099061203553,
+                "prediction_residual_rms": 0.009587161696201926,
+                "observed_residual_rms": 0.014806885685773081
+              },
+              {
+                "drug": "Lenalidomide (hemihydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0004725214870025714,
+                "residual_mse": 0.00015816119654724994,
+                "residual_correlation": 0.5653755800870143,
+                "prediction_residual_rms": 0.01114580516197939,
+                "observed_residual_rms": 0.014883055925881588
+              },
+              {
+                "drug": "Mitoxantrone (dihydrochloride)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.000872223482777675,
+                "residual_mse": 0.0005478352541103959,
+                "residual_correlation": 0.42507929855267856,
+                "prediction_residual_rms": 0.009539592571557193,
+                "observed_residual_rms": 0.025809971447795614
+              },
+              {
+                "drug": "Radotinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0007342372317703403,
+                "residual_mse": 0.00032707547046700305,
+                "residual_correlation": 0.48862405427135824,
+                "prediction_residual_rms": 0.011477559464508518,
+                "observed_residual_rms": 0.020667865834800157
+              },
+              {
+                "drug": "Raltitrexed",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00041878341260005015,
+                "residual_mse": 0.00014690239438597036,
+                "residual_correlation": 0.5219507389967456,
+                "prediction_residual_rms": 0.009783545419802867,
+                "observed_residual_rms": 0.013896368288496311
+              },
+              {
+                "drug": "Rapamycin",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0016158937166134517,
+                "residual_mse": 0.00021091336384415627,
+                "residual_correlation": 0.4458918813859071,
+                "prediction_residual_rms": 0.007677844702328976,
+                "observed_residual_rms": 0.016217406473000913
+              },
+              {
+                "drug": "Selinexor",
+                "matched_cell_lines": 47,
+                "response_mse": 0.001328863282787039,
+                "residual_mse": 0.0007341343196148568,
+                "residual_correlation": 0.36191180137796836,
+                "prediction_residual_rms": 0.010835472199407614,
+                "observed_residual_rms": 0.029063181479691107
+              },
+              {
+                "drug": "Sodium Salicylate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0003833322941015164,
+                "residual_mse": 0.00012054630011940996,
+                "residual_correlation": 0.5921266685843842,
+                "prediction_residual_rms": 0.008038461771479792,
+                "observed_residual_rms": 0.01362460627683273
+              },
+              {
+                "drug": "Tofacitinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005734850253377642,
+                "residual_mse": 0.0002560072521470031,
+                "residual_correlation": 0.5032853563939204,
+                "prediction_residual_rms": 0.00968651746786202,
+                "observed_residual_rms": 0.01851125113482952
+              }
+            ]
+          },
+          "paired_test_residual_mse_difference": {
+            "cwrl_minus_baseline": -9.875229293506961e-06,
+            "ci95": [
+              -2.0659329947981416e-05,
+              -1.6745067862948088e-06
+            ],
+            "drugs_favoring_cwrl": 15
+          }
+        },
+        "early_stop": {
+          "baseline": {
+            "epochs_run": 45,
+            "checkpoint_epoch": 35,
+            "selected_validation_residual_mse": 0.00021525916916836343,
+            "test": {
+              "response_mse": 0.0005905461664384244,
+              "residual_mse": 0.0002545148547134235,
+              "residual_correlation": 0.4171474950184533,
+              "prediction_residual_rms": 0.009537160663091987,
+              "observed_residual_rms": 0.017371875398856082
+            },
+            "by_drug": [
+              {
+                "drug": "Allantoin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0006913271333490099,
+                "residual_mse": 0.00021911454291976228,
+                "residual_correlation": 0.42119392564971647,
+                "prediction_residual_rms": 0.010864671989231491,
+                "observed_residual_rms": 0.015622149664861546
+              },
+              {
+                "drug": "Anethole trithione",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0007004331176479658,
+                "residual_mse": 0.00020330581658830246,
+                "residual_correlation": 0.35730499132032867,
+                "prediction_residual_rms": 0.009684999754406192,
+                "observed_residual_rms": 0.014482370099116399
+              },
+              {
+                "drug": "Artesunate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0006145827161769072,
+                "residual_mse": 0.000280332169495523,
+                "residual_correlation": 0.3989737341573951,
+                "prediction_residual_rms": 0.011287437600316771,
+                "observed_residual_rms": 0.017664183782091978
+              },
+              {
+                "drug": "Azithromycin (hydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005117570205281178,
+                "residual_mse": 0.00020678465565045676,
+                "residual_correlation": 0.46422654852390993,
+                "prediction_residual_rms": 0.012789403561798345,
+                "observed_residual_rms": 0.014795281255824485
+              },
+              {
+                "drug": "Baicalin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0004252493381500244,
+                "residual_mse": 0.00015689344240390525,
+                "residual_correlation": 0.5066714405582702,
+                "prediction_residual_rms": 0.009262893190548259,
+                "observed_residual_rms": 0.014343049034963463
+              },
+              {
+                "drug": "Bimatoprost",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0004097972521368338,
+                "residual_mse": 0.0001628632106038989,
+                "residual_correlation": 0.515960531622367,
+                "prediction_residual_rms": 0.007673145887125893,
+                "observed_residual_rms": 0.014897962906755415
+              },
+              {
+                "drug": "Chlorhexidine (diacetate)",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005149589281301109,
+                "residual_mse": 0.0002556209433443692,
+                "residual_correlation": 0.4403891111136704,
+                "prediction_residual_rms": 0.009293165247716844,
+                "observed_residual_rms": 0.017731065025398465
+              },
+              {
+                "drug": "Furosemide",
+                "matched_cell_lines": 48,
+                "response_mse": 0.000613225856795907,
+                "residual_mse": 0.0001362791129698356,
+                "residual_correlation": 0.3398545796589626,
+                "prediction_residual_rms": 0.00679251490740464,
+                "observed_residual_rms": 0.012079335518567
+              },
+              {
+                "drug": "Fusidic acid",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00043365617795866363,
+                "residual_mse": 0.00016951806159043798,
+                "residual_correlation": 0.4712369357418806,
+                "prediction_residual_rms": 0.010706440431845996,
+                "observed_residual_rms": 0.014008804422115143
+              },
+              {
+                "drug": "Hexylresorcinol",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005183027182914773,
+                "residual_mse": 0.0001566162218852919,
+                "residual_correlation": 0.5402304873106328,
+                "prediction_residual_rms": 0.009164675601200462,
+                "observed_residual_rms": 0.014806885685773081
+              },
+              {
+                "drug": "Lenalidomide (hemihydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0004354602424427867,
+                "residual_mse": 0.00018691172590479255,
+                "residual_correlation": 0.4986904915681973,
+                "prediction_residual_rms": 0.011948960978570998,
+                "observed_residual_rms": 0.014883055925881588
+              },
+              {
+                "drug": "Mitoxantrone (dihydrochloride)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0008391719311475754,
+                "residual_mse": 0.0005659435410052538,
+                "residual_correlation": 0.3906265982823768,
+                "prediction_residual_rms": 0.008883355669345375,
+                "observed_residual_rms": 0.025809971447795614
+              },
+              {
+                "drug": "Radotinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0008572149945765125,
+                "residual_mse": 0.00034206843345749137,
+                "residual_correlation": 0.4498478396487238,
+                "prediction_residual_rms": 0.010458998984221231,
+                "observed_residual_rms": 0.020667865834800157
+              },
+              {
+                "drug": "Raltitrexed",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0003157172694194074,
+                "residual_mse": 0.00015189373219499783,
+                "residual_correlation": 0.47031620708072974,
+                "prediction_residual_rms": 0.0077603941716021954,
+                "observed_residual_rms": 0.013896368288496311
+              },
+              {
+                "drug": "Rapamycin",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0007331824551026026,
+                "residual_mse": 0.00022726416743050018,
+                "residual_correlation": 0.3765077369830309,
+                "prediction_residual_rms": 0.004863858938296971,
+                "observed_residual_rms": 0.016217406473000913
+              },
+              {
+                "drug": "Selinexor",
+                "matched_cell_lines": 47,
+                "response_mse": 0.001270862177331397,
+                "residual_mse": 0.0007575378614537259,
+                "residual_correlation": 0.3221162136866167,
+                "prediction_residual_rms": 0.010076629604645088,
+                "observed_residual_rms": 0.029063181479691107
+              },
+              {
+                "drug": "Sodium Salicylate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.000256251582565407,
+                "residual_mse": 0.00013239807837332288,
+                "residual_correlation": 0.5356841415457914,
+                "prediction_residual_rms": 0.007488516635873283,
+                "observed_residual_rms": 0.01362460627683273
+              },
+              {
+                "drug": "Tofacitinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0004886800841409333,
+                "residual_mse": 0.0002699216675697541,
+                "residual_correlation": 0.46237339513785275,
+                "prediction_residual_rms": 0.00927578506323821,
+                "observed_residual_rms": 0.01851125113482952
+              }
+            ]
+          },
+          "cwrl": {
+            "epochs_run": 52,
+            "checkpoint_epoch": 42,
+            "selected_validation_residual_mse": 0.00020270432081676806,
+            "test": {
+              "response_mse": 0.0006207173046437034,
+              "residual_mse": 0.0002402089406227466,
+              "residual_correlation": 0.45866346845304706,
+              "prediction_residual_rms": 0.009351112794161483,
+              "observed_residual_rms": 0.017371875398856082
+            },
+            "by_drug": [
+              {
+                "drug": "Allantoin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0006472759557013609,
+                "residual_mse": 0.00021392749432398348,
+                "residual_correlation": 0.43429420569505905,
+                "prediction_residual_rms": 0.010772956050832467,
+                "observed_residual_rms": 0.015622149664861546
+              },
+              {
+                "drug": "Anethole trithione",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0006354024323324362,
+                "residual_mse": 0.00018705782713368535,
+                "residual_correlation": 0.4035237928855874,
+                "prediction_residual_rms": 0.009230850654291111,
+                "observed_residual_rms": 0.014482370099116399
+              },
+              {
+                "drug": "Artesunate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.00047575216740369797,
+                "residual_mse": 0.00025420583551749587,
+                "residual_correlation": 0.44976804823950917,
+                "prediction_residual_rms": 0.010247406337478986,
+                "observed_residual_rms": 0.017664183782091978
+              },
+              {
+                "drug": "Azithromycin (hydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.00045341528796901304,
+                "residual_mse": 0.00016084546223282814,
+                "residual_correlation": 0.5492949034026803,
+                "prediction_residual_rms": 0.010954129755129473,
+                "observed_residual_rms": 0.014795281255824485
+              },
+              {
+                "drug": "Baicalin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0004429700499286457,
+                "residual_mse": 0.00015328785556615614,
+                "residual_correlation": 0.5245169098185481,
+                "prediction_residual_rms": 0.009563493603141194,
+                "observed_residual_rms": 0.014343049034963463
+              },
+              {
+                "drug": "Bimatoprost",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0004067665384132035,
+                "residual_mse": 0.00015315254770067272,
+                "residual_correlation": 0.5576413526419332,
+                "prediction_residual_rms": 0.00877828407468488,
+                "observed_residual_rms": 0.014897962906755415
+              },
+              {
+                "drug": "Chlorhexidine (diacetate)",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0004706887566313452,
+                "residual_mse": 0.0002551597105909367,
+                "residual_correlation": 0.45278567552413485,
+                "prediction_residual_rms": 0.010313932518967513,
+                "observed_residual_rms": 0.017731065025398465
+              },
+              {
+                "drug": "Furosemide",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005299268135180076,
+                "residual_mse": 0.00012744173485164842,
+                "residual_correlation": 0.4038022154375925,
+                "prediction_residual_rms": 0.007184820694030445,
+                "observed_residual_rms": 0.012079335518567
+              },
+              {
+                "drug": "Fusidic acid",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005461340199927894,
+                "residual_mse": 0.00015137596435996952,
+                "residual_correlation": 0.5207739994346587,
+                "prediction_residual_rms": 0.010185499158143596,
+                "observed_residual_rms": 0.014008804422115143
+              },
+              {
+                "drug": "Hexylresorcinol",
+                "matched_cell_lines": 49,
+                "response_mse": 0.000451375559276464,
+                "residual_mse": 0.00014307242533077998,
+                "residual_correlation": 0.5894342500915307,
+                "prediction_residual_rms": 0.008694524966488912,
+                "observed_residual_rms": 0.014806885685773081
+              },
+              {
+                "drug": "Lenalidomide (hemihydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.00037860653052727383,
+                "residual_mse": 0.0001552925289918979,
+                "residual_correlation": 0.5633113005593762,
+                "prediction_residual_rms": 0.010402501086897732,
+                "observed_residual_rms": 0.014883055925881588
+              },
+              {
+                "drug": "Mitoxantrone (dihydrochloride)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0009102900512516499,
+                "residual_mse": 0.0005542116705328226,
+                "residual_correlation": 0.41941273036671894,
+                "prediction_residual_rms": 0.00853628931637421,
+                "observed_residual_rms": 0.025809971447795614
+              },
+              {
+                "drug": "Radotinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0007754019936736749,
+                "residual_mse": 0.00033000985882720166,
+                "residual_correlation": 0.4787205886968689,
+                "prediction_residual_rms": 0.010756139859504592,
+                "observed_residual_rms": 0.020667865834800157
+              },
+              {
+                "drug": "Raltitrexed",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00033219527377157797,
+                "residual_mse": 0.00014694391426687338,
+                "residual_correlation": 0.5149370983381998,
+                "prediction_residual_rms": 0.009400685373771462,
+                "observed_residual_rms": 0.013896368288496311
+              },
+              {
+                "drug": "Rapamycin",
+                "matched_cell_lines": 48,
+                "response_mse": 0.001778662670403719,
+                "residual_mse": 0.00022139427407334247,
+                "residual_correlation": 0.40145452156188227,
+                "prediction_residual_rms": 0.005628929980829912,
+                "observed_residual_rms": 0.016217406473000913
+              },
+              {
+                "drug": "Selinexor",
+                "matched_cell_lines": 47,
+                "response_mse": 0.0012335766978720402,
+                "residual_mse": 0.0007369954218255713,
+                "residual_correlation": 0.35798043792432355,
+                "prediction_residual_rms": 0.009648404287694635,
+                "observed_residual_rms": 0.029063181479691107
+              },
+              {
+                "drug": "Sodium Salicylate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.00023469819764917096,
+                "residual_mse": 0.00012132570069904129,
+                "residual_correlation": 0.5896407022566172,
+                "prediction_residual_rms": 0.007548949195738914,
+                "observed_residual_rms": 0.01362460627683273
+              },
+              {
+                "drug": "Tofacitinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00046977248727058876,
+                "residual_mse": 0.0002580607043845313,
+                "residual_correlation": 0.49780779843590783,
+                "prediction_residual_rms": 0.008657050893726396,
+                "observed_residual_rms": 0.01851125113482952
+              }
+            ]
+          },
+          "paired_test_residual_mse_difference": {
+            "cwrl_minus_baseline": -1.4305914090676872e-05,
+            "ci95": [
+              -1.9698319152166206e-05,
+              -9.71298728411384e-06
+            ],
+            "drugs_favoring_cwrl": 18
+          }
+        }
+      }
+    },
+    {
+      "seed": 43,
+      "patience": 10,
+      "test_drugs": [
+        "Allantoin",
+        "Anethole trithione",
+        "Artesunate",
+        "Azithromycin (hydrate)",
+        "Baicalin",
+        "Bimatoprost",
+        "Chlorhexidine (diacetate)",
+        "Furosemide",
+        "Fusidic acid",
+        "Hexylresorcinol",
+        "Lenalidomide (hemihydrate)",
+        "Mitoxantrone (dihydrochloride)",
+        "Radotinib",
+        "Raltitrexed",
+        "Rapamycin",
+        "Selinexor",
+        "Sodium Salicylate",
+        "Tofacitinib"
+      ],
+      "results": {
+        "fixed_60": {
+          "baseline": {
+            "epochs_run": 60,
+            "checkpoint_epoch": 60,
+            "selected_validation_residual_mse": 0.0002647801359789129,
+            "test": {
+              "response_mse": 0.0007044015278821308,
+              "residual_mse": 0.000269966761076772,
+              "residual_correlation": 0.4275792255487558,
+              "prediction_residual_rms": 0.012260834419569903,
+              "observed_residual_rms": 0.017371875398856082
+            },
+            "by_drug": [
+              {
+                "drug": "Allantoin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0008826638971056257,
+                "residual_mse": 0.000222851427233949,
+                "residual_correlation": 0.4347744574122569,
+                "prediction_residual_rms": 0.011785373771844986,
+                "observed_residual_rms": 0.015622149664861546
+              },
+              {
+                "drug": "Anethole trithione",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0006727525809158882,
+                "residual_mse": 0.00021407000410060087,
+                "residual_correlation": 0.36699965873832213,
+                "prediction_residual_rms": 0.01102295527382336,
+                "observed_residual_rms": 0.014482370099116399
+              },
+              {
+                "drug": "Artesunate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0006555579602718353,
+                "residual_mse": 0.0002996262240534027,
+                "residual_correlation": 0.40178662105264734,
+                "prediction_residual_rms": 0.013259499196286342,
+                "observed_residual_rms": 0.017664183782091978
+              },
+              {
+                "drug": "Azithromycin (hydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.000579880860944589,
+                "residual_mse": 0.00022450056470309696,
+                "residual_correlation": 0.5087825806260644,
+                "prediction_residual_rms": 0.015418382191911544,
+                "observed_residual_rms": 0.014795281255824485
+              },
+              {
+                "drug": "Baicalin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00042668076194062526,
+                "residual_mse": 0.00016486291222426357,
+                "residual_correlation": 0.5288956269844162,
+                "prediction_residual_rms": 0.01167093223254764,
+                "observed_residual_rms": 0.014343049034963463
+              },
+              {
+                "drug": "Bimatoprost",
+                "matched_cell_lines": 49,
+                "response_mse": 0.000499277622724066,
+                "residual_mse": 0.00016290211707961803,
+                "residual_correlation": 0.5399090362533117,
+                "prediction_residual_rms": 0.010420810696649501,
+                "observed_residual_rms": 0.014897962906755415
+              },
+              {
+                "drug": "Chlorhexidine (diacetate)",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0006648635833847279,
+                "residual_mse": 0.00029477564503951946,
+                "residual_correlation": 0.41256048218782193,
+                "prediction_residual_rms": 0.013137181358491285,
+                "observed_residual_rms": 0.017731065025398465
+              },
+              {
+                "drug": "Furosemide",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0007058709549407164,
+                "residual_mse": 0.0001530948793515563,
+                "residual_correlation": 0.32857215481434054,
+                "prediction_residual_rms": 0.00875818687132439,
+                "observed_residual_rms": 0.012079335518567
+              },
+              {
+                "drug": "Fusidic acid",
+                "matched_cell_lines": 49,
+                "response_mse": 0.000515078175432828,
+                "residual_mse": 0.00021465607367608013,
+                "residual_correlation": 0.43604647832979004,
+                "prediction_residual_rms": 0.013573280613458435,
+                "observed_residual_rms": 0.014008804422115143
+              },
+              {
+                "drug": "Hexylresorcinol",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005824870372913322,
+                "residual_mse": 0.00019558087675547114,
+                "residual_correlation": 0.49998602211913773,
+                "prediction_residual_rms": 0.012984000468269105,
+                "observed_residual_rms": 0.014806885685773081
+              },
+              {
+                "drug": "Lenalidomide (hemihydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0006684620554248492,
+                "residual_mse": 0.00020319328177720308,
+                "residual_correlation": 0.5208914443380891,
+                "prediction_residual_rms": 0.014216858281457441,
+                "observed_residual_rms": 0.014883055925881588
+              },
+              {
+                "drug": "Mitoxantrone (dihydrochloride)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.001128562493249774,
+                "residual_mse": 0.0005879552336409688,
+                "residual_correlation": 0.3636334493075341,
+                "prediction_residual_rms": 0.012529548397572312,
+                "observed_residual_rms": 0.025809971447795614
+              },
+              {
+                "drug": "Radotinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00099271011291718,
+                "residual_mse": 0.0003869105130434036,
+                "residual_correlation": 0.44944721778240176,
+                "prediction_residual_rms": 0.016074209313287353,
+                "observed_residual_rms": 0.020667865834800157
+              },
+              {
+                "drug": "Raltitrexed",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005189836481396033,
+                "residual_mse": 0.00015119003246025163,
+                "residual_correlation": 0.49478426274833365,
+                "prediction_residual_rms": 0.009190074664923846,
+                "observed_residual_rms": 0.013896368288496311
+              },
+              {
+                "drug": "Rapamycin",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0006083637320746978,
+                "residual_mse": 0.00021140597527846694,
+                "residual_correlation": 0.46053252313407733,
+                "prediction_residual_rms": 0.009513718339703072,
+                "observed_residual_rms": 0.016217406473000913
+              },
+              {
+                "drug": "Selinexor",
+                "matched_cell_lines": 47,
+                "response_mse": 0.001603691818866324,
+                "residual_mse": 0.0007834768200174291,
+                "residual_correlation": 0.33040836367665627,
+                "prediction_residual_rms": 0.015172314337815601,
+                "observed_residual_rms": 0.029063181479691107
+              },
+              {
+                "drug": "Sodium Salicylate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.00038078830887873966,
+                "residual_mse": 0.00012392632197588682,
+                "residual_correlation": 0.5792748298525964,
+                "prediction_residual_rms": 0.008658079928964403,
+                "observed_residual_rms": 0.01362460627683273
+              },
+              {
+                "drug": "Tofacitinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005925518973749511,
+                "residual_mse": 0.0002644227969707275,
+                "residual_correlation": 0.4785832753306121,
+                "prediction_residual_rms": 0.009350482230496327,
+                "observed_residual_rms": 0.01851125113482952
+              }
+            ]
+          },
+          "cwrl": {
+            "epochs_run": 60,
+            "checkpoint_epoch": 60,
+            "selected_validation_residual_mse": 0.00021866873037883094,
+            "test": {
+              "response_mse": 0.0007026979870422233,
+              "residual_mse": 0.0002504094787801454,
+              "residual_correlation": 0.43461001294266854,
+              "prediction_residual_rms": 0.009922709353075857,
+              "observed_residual_rms": 0.017371875398856082
+            },
+            "by_drug": [
+              {
+                "drug": "Allantoin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0007510748596823945,
+                "residual_mse": 0.00022141563192922242,
+                "residual_correlation": 0.4265535820433172,
+                "prediction_residual_rms": 0.011329385763125581,
+                "observed_residual_rms": 0.015622149664861546
+              },
+              {
+                "drug": "Anethole trithione",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005990544644494852,
+                "residual_mse": 0.00019919332892944416,
+                "residual_correlation": 0.3689846055796876,
+                "prediction_residual_rms": 0.009587613045903035,
+                "observed_residual_rms": 0.014482370099116399
+              },
+              {
+                "drug": "Artesunate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0006167456352462372,
+                "residual_mse": 0.0003042482421733439,
+                "residual_correlation": 0.3876161464200157,
+                "prediction_residual_rms": 0.01310033839097695,
+                "observed_residual_rms": 0.017664183782091978
+              },
+              {
+                "drug": "Azithromycin (hydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005891645948092142,
+                "residual_mse": 0.00020238380723943314,
+                "residual_correlation": 0.5046362643133472,
+                "prediction_residual_rms": 0.013729475086245916,
+                "observed_residual_rms": 0.014795281255824485
+              },
+              {
+                "drug": "Baicalin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0006584260536699879,
+                "residual_mse": 0.00015150648256649776,
+                "residual_correlation": 0.5278215216669871,
+                "prediction_residual_rms": 0.009330381765287481,
+                "observed_residual_rms": 0.014343049034963463
+              },
+              {
+                "drug": "Bimatoprost",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0007842383822616266,
+                "residual_mse": 0.0001546328564231493,
+                "residual_correlation": 0.5507601303445241,
+                "prediction_residual_rms": 0.008299653479269087,
+                "observed_residual_rms": 0.014897962906755415
+              },
+              {
+                "drug": "Chlorhexidine (diacetate)",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0006595759519508906,
+                "residual_mse": 0.0002514362639310409,
+                "residual_correlation": 0.4556665210621297,
+                "prediction_residual_rms": 0.00960362959253105,
+                "observed_residual_rms": 0.017731065025398465
+              },
+              {
+                "drug": "Furosemide",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005399622799207767,
+                "residual_mse": 0.0001330318918917328,
+                "residual_correlation": 0.37405244036076507,
+                "prediction_residual_rms": 0.0072635963066234105,
+                "observed_residual_rms": 0.012079335518567
+              },
+              {
+                "drug": "Fusidic acid",
+                "matched_cell_lines": 49,
+                "response_mse": 0.000542375886318635,
+                "residual_mse": 0.00016192223268504045,
+                "residual_correlation": 0.5005584428053659,
+                "prediction_residual_rms": 0.010865396213872924,
+                "observed_residual_rms": 0.014008804422115143
+              },
+              {
+                "drug": "Hexylresorcinol",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005405619740486145,
+                "residual_mse": 0.00014969564936294849,
+                "residual_correlation": 0.5690404568839099,
+                "prediction_residual_rms": 0.009627595337646563,
+                "observed_residual_rms": 0.014806885685773081
+              },
+              {
+                "drug": "Lenalidomide (hemihydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005730764629940192,
+                "residual_mse": 0.00018715575182189545,
+                "residual_correlation": 0.5039696444518565,
+                "prediction_residual_rms": 0.01218136951119762,
+                "observed_residual_rms": 0.014883055925881588
+              },
+              {
+                "drug": "Mitoxantrone (dihydrochloride)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0011018433142453432,
+                "residual_mse": 0.0005573344727357229,
+                "residual_correlation": 0.41163667493400524,
+                "prediction_residual_rms": 0.00861031087354357,
+                "observed_residual_rms": 0.025809971447795614
+              },
+              {
+                "drug": "Radotinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0010895825618383835,
+                "residual_mse": 0.00033814722329986337,
+                "residual_correlation": 0.4571697066694277,
+                "prediction_residual_rms": 0.008934023588909445,
+                "observed_residual_rms": 0.020667865834800157
+              },
+              {
+                "drug": "Raltitrexed",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0006314363634707976,
+                "residual_mse": 0.00014958843322736875,
+                "residual_correlation": 0.49025853143676834,
+                "prediction_residual_rms": 0.008513939968783595,
+                "observed_residual_rms": 0.013896368288496311
+              },
+              {
+                "drug": "Rapamycin",
+                "matched_cell_lines": 48,
+                "response_mse": 0.00047635256002346676,
+                "residual_mse": 0.00020904561582331857,
+                "residual_correlation": 0.45661850234262946,
+                "prediction_residual_rms": 0.008342106531352153,
+                "observed_residual_rms": 0.016217406473000913
+              },
+              {
+                "drug": "Selinexor",
+                "matched_cell_lines": 47,
+                "response_mse": 0.0015485240740978972,
+                "residual_mse": 0.0007402305590345505,
+                "residual_correlation": 0.35366908959126453,
+                "prediction_residual_rms": 0.009176614116483996,
+                "observed_residual_rms": 0.029063181479691107
+              },
+              {
+                "drug": "Sodium Salicylate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0002970939385704696,
+                "residual_mse": 0.00012640480417758226,
+                "residual_correlation": 0.564903164176693,
+                "prediction_residual_rms": 0.007585630143578777,
+                "observed_residual_rms": 0.01362460627683273
+              },
+              {
+                "drug": "Tofacitinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0006494744091617817,
+                "residual_mse": 0.0002699973707904621,
+                "residual_correlation": 0.4643413752057051,
+                "prediction_residual_rms": 0.009697477338896737,
+                "observed_residual_rms": 0.01851125113482952
+              }
+            ]
+          },
+          "paired_test_residual_mse_difference": {
+            "cwrl_minus_baseline": -1.955728229662659e-05,
+            "ci95": [
+              -2.8677002814992837e-05,
+              -1.0860592816612391e-05
+            ],
+            "drugs_favoring_cwrl": 15
+          }
+        },
+        "early_stop": {
+          "baseline": {
+            "epochs_run": 52,
+            "checkpoint_epoch": 42,
+            "selected_validation_residual_mse": 0.00021040275801523662,
+            "test": {
+              "response_mse": 0.0006144541714030141,
+              "residual_mse": 0.00024874639991602385,
+              "residual_correlation": 0.4463286618651712,
+              "prediction_residual_rms": 0.010414792556058122,
+              "observed_residual_rms": 0.017371875398856082
+            },
+            "by_drug": [
+              {
+                "drug": "Allantoin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0006604148265050382,
+                "residual_mse": 0.0002073905601793406,
+                "residual_correlation": 0.45780696485453337,
+                "prediction_residual_rms": 0.01095838604848805,
+                "observed_residual_rms": 0.015622149664861546
+              },
+              {
+                "drug": "Anethole trithione",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0006069305042425791,
+                "residual_mse": 0.00021055530911932388,
+                "residual_correlation": 0.373392427613843,
+                "prediction_residual_rms": 0.01089016899798866,
+                "observed_residual_rms": 0.014482370099116399
+              },
+              {
+                "drug": "Artesunate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005276414255301157,
+                "residual_mse": 0.0002623964683152735,
+                "residual_correlation": 0.4402577679846127,
+                "prediction_residual_rms": 0.011070971790857633,
+                "observed_residual_rms": 0.017664183782091978
+              },
+              {
+                "drug": "Azithromycin (hydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.000629325940584143,
+                "residual_mse": 0.00017539949233954152,
+                "residual_correlation": 0.532569657978492,
+                "prediction_residual_rms": 0.012190661182770965,
+                "observed_residual_rms": 0.014795281255824485
+              },
+              {
+                "drug": "Baicalin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00039375136245270166,
+                "residual_mse": 0.00015354272434297872,
+                "residual_correlation": 0.535265476249659,
+                "prediction_residual_rms": 0.010277570197556396,
+                "observed_residual_rms": 0.014343049034963463
+              },
+              {
+                "drug": "Bimatoprost",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00037868970967068965,
+                "residual_mse": 0.0001565960083841061,
+                "residual_correlation": 0.5509966061777853,
+                "prediction_residual_rms": 0.009633475604084799,
+                "observed_residual_rms": 0.014897962906755415
+              },
+              {
+                "drug": "Chlorhexidine (diacetate)",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00043268136832178857,
+                "residual_mse": 0.00025841548126571035,
+                "residual_correlation": 0.4417183301733911,
+                "prediction_residual_rms": 0.01014884475899125,
+                "observed_residual_rms": 0.017731065025398465
+              },
+              {
+                "drug": "Furosemide",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005472973765184482,
+                "residual_mse": 0.00013650511391460896,
+                "residual_correlation": 0.367687909562688,
+                "prediction_residual_rms": 0.007654063713855378,
+                "observed_residual_rms": 0.012079335518567
+              },
+              {
+                "drug": "Fusidic acid",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0004171385828937803,
+                "residual_mse": 0.0001723987943663889,
+                "residual_correlation": 0.48424871457689983,
+                "prediction_residual_rms": 0.0114923977834812,
+                "observed_residual_rms": 0.014008804422115143
+              },
+              {
+                "drug": "Hexylresorcinol",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00040071533650768045,
+                "residual_mse": 0.00015183313920789836,
+                "residual_correlation": 0.5680557109437705,
+                "prediction_residual_rms": 0.010237748248610633,
+                "observed_residual_rms": 0.014806885685773081
+              },
+              {
+                "drug": "Lenalidomide (hemihydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.00043003113629917306,
+                "residual_mse": 0.00016055795519302288,
+                "residual_correlation": 0.55514223491251,
+                "prediction_residual_rms": 0.010967161095261734,
+                "observed_residual_rms": 0.014883055925881588
+              },
+              {
+                "drug": "Mitoxantrone (dihydrochloride)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0009804561268538237,
+                "residual_mse": 0.0005675326101481915,
+                "residual_correlation": 0.38493304447023796,
+                "prediction_residual_rms": 0.010225799143526093,
+                "observed_residual_rms": 0.025809971447795614
+              },
+              {
+                "drug": "Radotinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0008189632576339099,
+                "residual_mse": 0.00033803158724794583,
+                "residual_correlation": 0.47332325764932076,
+                "prediction_residual_rms": 0.012345749658087919,
+                "observed_residual_rms": 0.020667865834800157
+              },
+              {
+                "drug": "Raltitrexed",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00044952009861566584,
+                "residual_mse": 0.00015370755893539409,
+                "residual_correlation": 0.4818576269308532,
+                "prediction_residual_rms": 0.00902757137705117,
+                "observed_residual_rms": 0.013896368288496311
+              },
+              {
+                "drug": "Rapamycin",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0013285524522264798,
+                "residual_mse": 0.0002150357662079235,
+                "residual_correlation": 0.4300014901124578,
+                "prediction_residual_rms": 0.007786713203141661,
+                "observed_residual_rms": 0.016217406473000913
+              },
+              {
+                "drug": "Selinexor",
+                "matched_cell_lines": 47,
+                "response_mse": 0.0012591034966580412,
+                "residual_mse": 0.0007605406039572776,
+                "residual_correlation": 0.326245014656204,
+                "prediction_residual_rms": 0.011884817194894717,
+                "observed_residual_rms": 0.029063181479691107
+              },
+              {
+                "drug": "Sodium Salicylate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0002588715869933367,
+                "residual_mse": 0.0001275963926066955,
+                "residual_correlation": 0.5628456321614191,
+                "prediction_residual_rms": 0.008547841152429752,
+                "observed_residual_rms": 0.01362460627683273
+              },
+              {
+                "drug": "Tofacitinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005400904967468612,
+                "residual_mse": 0.00026939963275680737,
+                "residual_correlation": 0.4728278518421067,
+                "prediction_residual_rms": 0.010580706506534861,
+                "observed_residual_rms": 0.01851125113482952
+              }
+            ]
+          },
+          "cwrl": {
+            "epochs_run": 50,
+            "checkpoint_epoch": 40,
+            "selected_validation_residual_mse": 0.00021055410278425003,
+            "test": {
+              "response_mse": 0.0006494757530191359,
+              "residual_mse": 0.0002519820117248793,
+              "residual_correlation": 0.4270695504613888,
+              "prediction_residual_rms": 0.009708432419935123,
+              "observed_residual_rms": 0.017371875398856082
+            },
+            "by_drug": [
+              {
+                "drug": "Allantoin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0006394591562601985,
+                "residual_mse": 0.00020371852632688017,
+                "residual_correlation": 0.45338709872691935,
+                "prediction_residual_rms": 0.010218832329354903,
+                "observed_residual_rms": 0.015622149664861546
+              },
+              {
+                "drug": "Anethole trithione",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0006441695926090082,
+                "residual_mse": 0.0002117430946479241,
+                "residual_correlation": 0.35785729269904965,
+                "prediction_residual_rms": 0.010555108099847195,
+                "observed_residual_rms": 0.014482370099116399
+              },
+              {
+                "drug": "Artesunate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0006455805851146579,
+                "residual_mse": 0.0002942861756309867,
+                "residual_correlation": 0.4020582628247343,
+                "prediction_residual_rms": 0.012820565116258231,
+                "observed_residual_rms": 0.017664183782091978
+              },
+              {
+                "drug": "Azithromycin (hydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005056596516321102,
+                "residual_mse": 0.00022673471054683128,
+                "residual_correlation": 0.4807785257036766,
+                "prediction_residual_rms": 0.014757388307325614,
+                "observed_residual_rms": 0.014795281255824485
+              },
+              {
+                "drug": "Baicalin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0004875332649265017,
+                "residual_mse": 0.00015206111366955602,
+                "residual_correlation": 0.5138793255147572,
+                "prediction_residual_rms": 0.008185292505624482,
+                "observed_residual_rms": 0.014343049034963463
+              },
+              {
+                "drug": "Bimatoprost",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0006698388986441554,
+                "residual_mse": 0.00015969536438280223,
+                "residual_correlation": 0.5318296243950867,
+                "prediction_residual_rms": 0.007200144485999027,
+                "observed_residual_rms": 0.014897962906755415
+              },
+              {
+                "drug": "Chlorhexidine (diacetate)",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00048364060265677314,
+                "residual_mse": 0.00025187333931728283,
+                "residual_correlation": 0.45295130086286534,
+                "prediction_residual_rms": 0.009440076035133948,
+                "observed_residual_rms": 0.017731065025398465
+              },
+              {
+                "drug": "Furosemide",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005272902781143785,
+                "residual_mse": 0.00013216576189734042,
+                "residual_correlation": 0.3653094647939958,
+                "prediction_residual_rms": 0.00680587393553442,
+                "observed_residual_rms": 0.012079335518567
+              },
+              {
+                "drug": "Fusidic acid",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005596174801490745,
+                "residual_mse": 0.0001664036428745912,
+                "residual_correlation": 0.4692580412360284,
+                "prediction_residual_rms": 0.01023040029077168,
+                "observed_residual_rms": 0.014008804422115143
+              },
+              {
+                "drug": "Hexylresorcinol",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005077638720371285,
+                "residual_mse": 0.0001516072839802625,
+                "residual_correlation": 0.5583385840543742,
+                "prediction_residual_rms": 0.009110430973208782,
+                "observed_residual_rms": 0.014806885685773081
+              },
+              {
+                "drug": "Lenalidomide (hemihydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0004145818529650569,
+                "residual_mse": 0.00016805465565994382,
+                "residual_correlation": 0.5412454540041256,
+                "prediction_residual_rms": 0.011437481984671925,
+                "observed_residual_rms": 0.014883055925881588
+              },
+              {
+                "drug": "Mitoxantrone (dihydrochloride)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0009913117003937562,
+                "residual_mse": 0.0005656505624453226,
+                "residual_correlation": 0.3981304933261874,
+                "prediction_residual_rms": 0.008020356624569711,
+                "observed_residual_rms": 0.025809971447795614
+              },
+              {
+                "drug": "Radotinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0008584966464918487,
+                "residual_mse": 0.0003348636840070997,
+                "residual_correlation": 0.46495906625357974,
+                "prediction_residual_rms": 0.009832317470859308,
+                "observed_residual_rms": 0.020667865834800157
+              },
+              {
+                "drug": "Raltitrexed",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0007151407094634309,
+                "residual_mse": 0.00015062983242832885,
+                "residual_correlation": 0.4756600853910458,
+                "prediction_residual_rms": 0.0077109447842084325,
+                "observed_residual_rms": 0.013896368288496311
+              },
+              {
+                "drug": "Rapamycin",
+                "matched_cell_lines": 48,
+                "response_mse": 0.000968818940843145,
+                "residual_mse": 0.00021669951577981314,
+                "residual_correlation": 0.42140702813534814,
+                "prediction_residual_rms": 0.00620122464287702,
+                "observed_residual_rms": 0.016217406473000913
+              },
+              {
+                "drug": "Selinexor",
+                "matched_cell_lines": 47,
+                "response_mse": 0.0012484523368642686,
+                "residual_mse": 0.0007539678444253638,
+                "residual_correlation": 0.33382662472306207,
+                "prediction_residual_rms": 0.01155389237647594,
+                "observed_residual_rms": 0.029063181479691107
+              },
+              {
+                "drug": "Sodium Salicylate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.00026055177052815753,
+                "residual_mse": 0.00012587288316960135,
+                "residual_correlation": 0.5674380286449855,
+                "prediction_residual_rms": 0.007616168638194978,
+                "observed_residual_rms": 0.01362460627683273
+              },
+              {
+                "drug": "Tofacitinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005626562146507964,
+                "residual_mse": 0.00026964821985789707,
+                "residual_correlation": 0.4616750985760946,
+                "prediction_residual_rms": 0.008684333958307398,
+                "observed_residual_rms": 0.01851125113482952
+              }
+            ]
+          },
+          "paired_test_residual_mse_difference": {
+            "cwrl_minus_baseline": 3.235611808855477e-06,
+            "ci95": [
+              -2.3068130421098066e-06,
+              1.0795691515774827e-05
+            ],
+            "drugs_favoring_cwrl": 11
+          }
+        }
+      }
+    },
+    {
+      "seed": 44,
+      "patience": 10,
+      "test_drugs": [
+        "Allantoin",
+        "Anethole trithione",
+        "Artesunate",
+        "Azithromycin (hydrate)",
+        "Baicalin",
+        "Bimatoprost",
+        "Chlorhexidine (diacetate)",
+        "Furosemide",
+        "Fusidic acid",
+        "Hexylresorcinol",
+        "Lenalidomide (hemihydrate)",
+        "Mitoxantrone (dihydrochloride)",
+        "Radotinib",
+        "Raltitrexed",
+        "Rapamycin",
+        "Selinexor",
+        "Sodium Salicylate",
+        "Tofacitinib"
+      ],
+      "results": {
+        "fixed_60": {
+          "baseline": {
+            "epochs_run": 60,
+            "checkpoint_epoch": 60,
+            "selected_validation_residual_mse": 0.00023494349132076916,
+            "test": {
+              "response_mse": 0.0006580386814610084,
+              "residual_mse": 0.0002694937328517811,
+              "residual_correlation": 0.4283154586695733,
+              "prediction_residual_rms": 0.012244270239167425,
+              "observed_residual_rms": 0.017371875398856082
+            },
+            "by_drug": [
+              {
+                "drug": "Allantoin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.000687742491765898,
+                "residual_mse": 0.00023523849264091374,
+                "residual_correlation": 0.4214974804904362,
+                "prediction_residual_rms": 0.012462214945665384,
+                "observed_residual_rms": 0.015622149664861546
+              },
+              {
+                "drug": "Anethole trithione",
+                "matched_cell_lines": 48,
+                "response_mse": 0.000554699101485312,
+                "residual_mse": 0.0002643032930791378,
+                "residual_correlation": 0.3259986091683315,
+                "prediction_residual_rms": 0.013487888468510258,
+                "observed_residual_rms": 0.014482370099116399
+              },
+              {
+                "drug": "Artesunate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0008318104470769564,
+                "residual_mse": 0.00030449746797482174,
+                "residual_correlation": 0.4014187708088027,
+                "prediction_residual_rms": 0.01362927931186343,
+                "observed_residual_rms": 0.017664183782091978
+              },
+              {
+                "drug": "Azithromycin (hydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0007900454414387544,
+                "residual_mse": 0.00029861604950080317,
+                "residual_correlation": 0.45488478507829366,
+                "prediction_residual_rms": 0.017910963065952155,
+                "observed_residual_rms": 0.014795281255824485
+              },
+              {
+                "drug": "Baicalin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0006971802486448872,
+                "residual_mse": 0.00017125535832375897,
+                "residual_correlation": 0.5256848924222991,
+                "prediction_residual_rms": 0.012270966302434934,
+                "observed_residual_rms": 0.014343049034963463
+              },
+              {
+                "drug": "Bimatoprost",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0007437997478611615,
+                "residual_mse": 0.00016267567264790437,
+                "residual_correlation": 0.5483067817962781,
+                "prediction_residual_rms": 0.010898724357496883,
+                "observed_residual_rms": 0.014897962906755415
+              },
+              {
+                "drug": "Chlorhexidine (diacetate)",
+                "matched_cell_lines": 49,
+                "response_mse": 0.000538654625415802,
+                "residual_mse": 0.0002924321143298733,
+                "residual_correlation": 0.4047408868800727,
+                "prediction_residual_rms": 0.012611868737470016,
+                "observed_residual_rms": 0.017731065025398465
+              },
+              {
+                "drug": "Furosemide",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0006021068741877874,
+                "residual_mse": 0.00014481340379764637,
+                "residual_correlation": 0.3698796658092834,
+                "prediction_residual_rms": 0.008811307446010806,
+                "observed_residual_rms": 0.012079335518567
+              },
+              {
+                "drug": "Fusidic acid",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005210154518789174,
+                "residual_mse": 0.00017079372643208018,
+                "residual_correlation": 0.495152212352013,
+                "prediction_residual_rms": 0.011696953354828237,
+                "observed_residual_rms": 0.014008804422115143
+              },
+              {
+                "drug": "Hexylresorcinol",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00047539634516044536,
+                "residual_mse": 0.0001530491423850157,
+                "residual_correlation": 0.5673421159906954,
+                "prediction_residual_rms": 0.01049218695443457,
+                "observed_residual_rms": 0.014806885685773081
+              },
+              {
+                "drug": "Lenalidomide (hemihydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.00045532449924697477,
+                "residual_mse": 0.00019002864913394055,
+                "residual_correlation": 0.5244521805301133,
+                "prediction_residual_rms": 0.013232087498248921,
+                "observed_residual_rms": 0.014883055925881588
+              },
+              {
+                "drug": "Mitoxantrone (dihydrochloride)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0009007952952136596,
+                "residual_mse": 0.0005843765878429016,
+                "residual_correlation": 0.3858069874676662,
+                "prediction_residual_rms": 0.01412624994099789,
+                "observed_residual_rms": 0.025809971447795614
+              },
+              {
+                "drug": "Radotinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0006158342775033445,
+                "residual_mse": 0.0003360421301759019,
+                "residual_correlation": 0.4768752219668287,
+                "prediction_residual_rms": 0.012309982033765985,
+                "observed_residual_rms": 0.020667865834800157
+              },
+              {
+                "drug": "Raltitrexed",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005656005244474022,
+                "residual_mse": 0.0001511349228723925,
+                "residual_correlation": 0.4953700283055114,
+                "prediction_residual_rms": 0.00921046740479662,
+                "observed_residual_rms": 0.013896368288496311
+              },
+              {
+                "drug": "Rapamycin",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0006254974287003279,
+                "residual_mse": 0.00021239814426129064,
+                "residual_correlation": 0.44105280211712655,
+                "prediction_residual_rms": 0.007898020928247476,
+                "observed_residual_rms": 0.016217406473000913
+              },
+              {
+                "drug": "Selinexor",
+                "matched_cell_lines": 47,
+                "response_mse": 0.0012853349301409215,
+                "residual_mse": 0.0007606013182629931,
+                "residual_correlation": 0.3454592409537804,
+                "prediction_residual_rms": 0.014131252739531898,
+                "observed_residual_rms": 0.029063181479691107
+              },
+              {
+                "drug": "Sodium Salicylate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.00033438058259586495,
+                "residual_mse": 0.00014939178557445606,
+                "residual_correlation": 0.5384512093718588,
+                "prediction_residual_rms": 0.01152921805426725,
+                "observed_residual_rms": 0.01362460627683273
+              },
+              {
+                "drug": "Tofacitinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.000619477953533737,
+                "residual_mse": 0.0002692389320962283,
+                "residual_correlation": 0.4670204804884236,
+                "prediction_residual_rms": 0.009790083850969954,
+                "observed_residual_rms": 0.01851125113482952
+              }
+            ]
+          },
+          "cwrl": {
+            "epochs_run": 60,
+            "checkpoint_epoch": 60,
+            "selected_validation_residual_mse": 0.0002515172200411726,
+            "test": {
+              "response_mse": 0.000733013472849502,
+              "residual_mse": 0.0003019749412211694,
+              "residual_correlation": 0.3868088023549955,
+              "prediction_residual_rms": 0.013453526233637773,
+              "observed_residual_rms": 0.017371875398856082
+            },
+            "by_drug": [
+              {
+                "drug": "Allantoin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0007586023789279315,
+                "residual_mse": 0.0002875126023985902,
+                "residual_correlation": 0.37037697506910944,
+                "prediction_residual_rms": 0.014557621148576593,
+                "observed_residual_rms": 0.015622149664861546
+              },
+              {
+                "drug": "Anethole trithione",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005747474109133085,
+                "residual_mse": 0.000243675351763765,
+                "residual_correlation": 0.3300273030311461,
+                "prediction_residual_rms": 0.01231487440020919,
+                "observed_residual_rms": 0.014482370099116399
+              },
+              {
+                "drug": "Artesunate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0008233948610723019,
+                "residual_mse": 0.00039779410387078923,
+                "residual_correlation": 0.35643439456992426,
+                "prediction_residual_rms": 0.017494868761961033,
+                "observed_residual_rms": 0.017664183782091978
+              },
+              {
+                "drug": "Azithromycin (hydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.001343841974933942,
+                "residual_mse": 0.000708120409399271,
+                "residual_correlation": 0.3710778964724744,
+                "prediction_residual_rms": 0.028279724852744555,
+                "observed_residual_rms": 0.014795281255824485
+              },
+              {
+                "drug": "Baicalin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0007183687115202144,
+                "residual_mse": 0.00016859006516787471,
+                "residual_correlation": 0.5152954967516534,
+                "prediction_residual_rms": 0.011573312328227812,
+                "observed_residual_rms": 0.014343049034963463
+              },
+              {
+                "drug": "Bimatoprost",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0008465847646703526,
+                "residual_mse": 0.00021013167059543182,
+                "residual_correlation": 0.4665741076888522,
+                "prediction_residual_rms": 0.012992429487896508,
+                "observed_residual_rms": 0.014897962906755415
+              },
+              {
+                "drug": "Chlorhexidine (diacetate)",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005945767447048304,
+                "residual_mse": 0.00025110936970735084,
+                "residual_correlation": 0.4592917162581335,
+                "prediction_residual_rms": 0.009887019139335406,
+                "observed_residual_rms": 0.017731065025398465
+              },
+              {
+                "drug": "Furosemide",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005932216299697757,
+                "residual_mse": 0.00013760620883355537,
+                "residual_correlation": 0.3779411946043279,
+                "prediction_residual_rms": 0.00810613145953277,
+                "observed_residual_rms": 0.012079335518567
+              },
+              {
+                "drug": "Fusidic acid",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00044954340068661437,
+                "residual_mse": 0.0002278630830803696,
+                "residual_correlation": 0.4243242491097802,
+                "prediction_residual_rms": 0.014126627889611231,
+                "observed_residual_rms": 0.014008804422115143
+              },
+              {
+                "drug": "Hexylresorcinol",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005622184930407271,
+                "residual_mse": 0.00015453204550609296,
+                "residual_correlation": 0.5554205303245219,
+                "prediction_residual_rms": 0.009933779491174738,
+                "observed_residual_rms": 0.014806885685773081
+              },
+              {
+                "drug": "Lenalidomide (hemihydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0006002390291541815,
+                "residual_mse": 0.00022308124850193659,
+                "residual_correlation": 0.49980872797848286,
+                "prediction_residual_rms": 0.014982544555397175,
+                "observed_residual_rms": 0.014883055925881588
+              },
+              {
+                "drug": "Mitoxantrone (dihydrochloride)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.00101041654124856,
+                "residual_mse": 0.000558670493774116,
+                "residual_correlation": 0.4042191198443781,
+                "prediction_residual_rms": 0.011599475122122237,
+                "observed_residual_rms": 0.025809971447795614
+              },
+              {
+                "drug": "Radotinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0007290406798829838,
+                "residual_mse": 0.0003282365446188012,
+                "residual_correlation": 0.48928377858645977,
+                "prediction_residual_rms": 0.011939358474687953,
+                "observed_residual_rms": 0.020667865834800157
+              },
+              {
+                "drug": "Raltitrexed",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0007154676226937041,
+                "residual_mse": 0.00016300083727252727,
+                "residual_correlation": 0.47314390854765254,
+                "prediction_residual_rms": 0.010197434842397044,
+                "observed_residual_rms": 0.013896368288496311
+              },
+              {
+                "drug": "Rapamycin",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005903808632865548,
+                "residual_mse": 0.00021122859713310996,
+                "residual_correlation": 0.44380835411627456,
+                "prediction_residual_rms": 0.0073624049236723195,
+                "observed_residual_rms": 0.016217406473000913
+              },
+              {
+                "drug": "Selinexor",
+                "matched_cell_lines": 47,
+                "response_mse": 0.0013428832939330567,
+                "residual_mse": 0.0007782281237713834,
+                "residual_correlation": 0.32570032371552976,
+                "prediction_residual_rms": 0.014278634787393205,
+                "observed_residual_rms": 0.029063181479691107
+              },
+              {
+                "drug": "Sodium Salicylate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.00036891565347711247,
+                "residual_mse": 0.00012265724944882095,
+                "residual_correlation": 0.5858706246802633,
+                "prediction_residual_rms": 0.008844685269720199,
+                "observed_residual_rms": 0.01362460627683273
+              },
+              {
+                "drug": "Tofacitinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005717984571748851,
+                "residual_mse": 0.00026351093713726314,
+                "residual_correlation": 0.48071072266348563,
+                "prediction_residual_rms": 0.00906844557561161,
+                "observed_residual_rms": 0.01851125113482952
+              }
+            ]
+          },
+          "paired_test_residual_mse_difference": {
+            "cwrl_minus_baseline": 3.2481208369388295e-05,
+            "ci95": [
+              -1.717555812415776e-06,
+              8.429987054225798e-05
+            ],
+            "drugs_favoring_cwrl": 9
+          }
+        },
+        "early_stop": {
+          "baseline": {
+            "epochs_run": 54,
+            "checkpoint_epoch": 44,
+            "selected_validation_residual_mse": 0.0002106908843418772,
+            "test": {
+              "response_mse": 0.0005729064344418085,
+              "residual_mse": 0.0002487349168499644,
+              "residual_correlation": 0.4445496374437403,
+              "prediction_residual_rms": 0.010290218753981478,
+              "observed_residual_rms": 0.017371875398856082
+            },
+            "by_drug": [
+              {
+                "drug": "Allantoin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005714924131729165,
+                "residual_mse": 0.00021317175456455776,
+                "residual_correlation": 0.44098224131645825,
+                "prediction_residual_rms": 0.010960918461233204,
+                "observed_residual_rms": 0.015622149664861546
+              },
+              {
+                "drug": "Anethole trithione",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0006524372535447279,
+                "residual_mse": 0.00020425803571318588,
+                "residual_correlation": 0.36988228267859724,
+                "prediction_residual_rms": 0.010174861957652364,
+                "observed_residual_rms": 0.014482370099116399
+              },
+              {
+                "drug": "Artesunate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0006291146079699198,
+                "residual_mse": 0.0002708651203041275,
+                "residual_correlation": 0.43380287230957193,
+                "prediction_residual_rms": 0.011853218961005609,
+                "observed_residual_rms": 0.017664183782091978
+              },
+              {
+                "drug": "Azithromycin (hydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.00046664165953795117,
+                "residual_mse": 0.00018768373411148787,
+                "residual_correlation": 0.5201954718779349,
+                "prediction_residual_rms": 0.012989693399973521,
+                "observed_residual_rms": 0.014795281255824485
+              },
+              {
+                "drug": "Baicalin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00035082427214603033,
+                "residual_mse": 0.00016386493356252202,
+                "residual_correlation": 0.52651629068976,
+                "prediction_residual_rms": 0.011447010316894667,
+                "observed_residual_rms": 0.014343049034963463
+              },
+              {
+                "drug": "Bimatoprost",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0003231140423794182,
+                "residual_mse": 0.0001667947603427634,
+                "residual_correlation": 0.5359078750338424,
+                "prediction_residual_rms": 0.01091457907607031,
+                "observed_residual_rms": 0.014897962906755415
+              },
+              {
+                "drug": "Chlorhexidine (diacetate)",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00048533154233377807,
+                "residual_mse": 0.00025925802409040686,
+                "residual_correlation": 0.44814963043018174,
+                "prediction_residual_rms": 0.010776182448081992,
+                "observed_residual_rms": 0.017731065025398465
+              },
+              {
+                "drug": "Furosemide",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005738739079485337,
+                "residual_mse": 0.00014797778567299247,
+                "residual_correlation": 0.3622228718667677,
+                "prediction_residual_rms": 0.008981024551047918,
+                "observed_residual_rms": 0.012079335518567
+              },
+              {
+                "drug": "Fusidic acid",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0004327136414999865,
+                "residual_mse": 0.0001559309870460812,
+                "residual_correlation": 0.5073558426029968,
+                "prediction_residual_rms": 0.010301223143734831,
+                "observed_residual_rms": 0.014008804422115143
+              },
+              {
+                "drug": "Hexylresorcinol",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00041616282292774746,
+                "residual_mse": 0.0001487390860459026,
+                "residual_correlation": 0.572579069014974,
+                "prediction_residual_rms": 0.009650127897437823,
+                "observed_residual_rms": 0.014806885685773081
+              },
+              {
+                "drug": "Lenalidomide (hemihydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0003673192501688997,
+                "residual_mse": 0.00016572159559776387,
+                "residual_correlation": 0.5512376370911645,
+                "prediction_residual_rms": 0.011598729906047532,
+                "observed_residual_rms": 0.014883055925881588
+              },
+              {
+                "drug": "Mitoxantrone (dihydrochloride)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.000941490987315774,
+                "residual_mse": 0.0005522774687657753,
+                "residual_correlation": 0.41399310605481204,
+                "prediction_residual_rms": 0.010141719264298056,
+                "observed_residual_rms": 0.025809971447795614
+              },
+              {
+                "drug": "Radotinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0007044930695271006,
+                "residual_mse": 0.00033057587487357,
+                "residual_correlation": 0.4757674977844808,
+                "prediction_residual_rms": 0.010157121893378435,
+                "observed_residual_rms": 0.020667865834800157
+              },
+              {
+                "drug": "Raltitrexed",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00045879135782621344,
+                "residual_mse": 0.0001481618371088894,
+                "residual_correlation": 0.49446402472033346,
+                "prediction_residual_rms": 0.008376891413970267,
+                "observed_residual_rms": 0.013896368288496311
+              },
+              {
+                "drug": "Rapamycin",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0008559837782134613,
+                "residual_mse": 0.00022005119050542513,
+                "residual_correlation": 0.40959140080188733,
+                "prediction_residual_rms": 0.005560916290321357,
+                "observed_residual_rms": 0.016217406473000913
+              },
+              {
+                "drug": "Selinexor",
+                "matched_cell_lines": 47,
+                "response_mse": 0.0012524497318775096,
+                "residual_mse": 0.0007422988085036582,
+                "residual_correlation": 0.34884831410203526,
+                "prediction_residual_rms": 0.010788526144123232,
+                "observed_residual_rms": 0.029063181479691107
+              },
+              {
+                "drug": "Sodium Salicylate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0002528103068470955,
+                "residual_mse": 0.0001333045947831124,
+                "residual_correlation": 0.553318503301041,
+                "prediction_residual_rms": 0.009661813142611565,
+                "observed_residual_rms": 0.01362460627683273
+              },
+              {
+                "drug": "Tofacitinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005772711747154898,
+                "residual_mse": 0.00026629291170713855,
+                "residual_correlation": 0.4721091664104249,
+                "prediction_residual_rms": 0.008689996224039655,
+                "observed_residual_rms": 0.01851125113482952
+              }
+            ]
+          },
+          "cwrl": {
+            "epochs_run": 49,
+            "checkpoint_epoch": 39,
+            "selected_validation_residual_mse": 0.00022494646554544582,
+            "test": {
+              "response_mse": 0.0007284620114577863,
+              "residual_mse": 0.00026256305818913943,
+              "residual_correlation": 0.4152709545936598,
+              "prediction_residual_rms": 0.010795000294563576,
+              "observed_residual_rms": 0.017371875398856082
+            },
+            "by_drug": [
+              {
+                "drug": "Allantoin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.000597322435707462,
+                "residual_mse": 0.00022716341274125234,
+                "residual_correlation": 0.4182053823440782,
+                "prediction_residual_rms": 0.011612188292607937,
+                "observed_residual_rms": 0.015622149664861546
+              },
+              {
+                "drug": "Anethole trithione",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0007893613850076994,
+                "residual_mse": 0.00022974497793863216,
+                "residual_correlation": 0.33518469720770305,
+                "prediction_residual_rms": 0.011455013573614533,
+                "observed_residual_rms": 0.014482370099116399
+              },
+              {
+                "drug": "Artesunate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0009941745083779097,
+                "residual_mse": 0.00030099094146862626,
+                "residual_correlation": 0.39717892270536825,
+                "prediction_residual_rms": 0.013195613691548732,
+                "observed_residual_rms": 0.017664183782091978
+              },
+              {
+                "drug": "Azithromycin (hydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005945711163803935,
+                "residual_mse": 0.00029457857211430866,
+                "residual_correlation": 0.44995653836163074,
+                "prediction_residual_rms": 0.017611549639929572,
+                "observed_residual_rms": 0.014795281255824485
+              },
+              {
+                "drug": "Baicalin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00040363128848221836,
+                "residual_mse": 0.0001739352865486729,
+                "residual_correlation": 0.4925368963984232,
+                "prediction_residual_rms": 0.01132113801982283,
+                "observed_residual_rms": 0.014343049034963463
+              },
+              {
+                "drug": "Bimatoprost",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00043347816230083,
+                "residual_mse": 0.00017399703893734484,
+                "residual_correlation": 0.5149904607211673,
+                "prediction_residual_rms": 0.010975646970491618,
+                "observed_residual_rms": 0.014897962906755415
+              },
+              {
+                "drug": "Chlorhexidine (diacetate)",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0004944563748276963,
+                "residual_mse": 0.00025308278522321155,
+                "residual_correlation": 0.45223847806379786,
+                "prediction_residual_rms": 0.00974817127330924,
+                "observed_residual_rms": 0.017731065025398465
+              },
+              {
+                "drug": "Furosemide",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0008119930668423573,
+                "residual_mse": 0.0001335241443788012,
+                "residual_correlation": 0.3814092065014444,
+                "prediction_residual_rms": 0.00758034931809824,
+                "observed_residual_rms": 0.012079335518567
+              },
+              {
+                "drug": "Fusidic acid",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005752560207430197,
+                "residual_mse": 0.00017919549148301688,
+                "residual_correlation": 0.4679899010663109,
+                "prediction_residual_rms": 0.011648106275933953,
+                "observed_residual_rms": 0.014008804422115143
+              },
+              {
+                "drug": "Hexylresorcinol",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0004682567502771105,
+                "residual_mse": 0.0001514012431155662,
+                "residual_correlation": 0.5624095665018941,
+                "prediction_residual_rms": 0.009554405827716283,
+                "observed_residual_rms": 0.014806885685773081
+              },
+              {
+                "drug": "Lenalidomide (hemihydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.00044124309594432515,
+                "residual_mse": 0.0001781690128458043,
+                "residual_correlation": 0.5173662675007866,
+                "prediction_residual_rms": 0.01169417954581219,
+                "observed_residual_rms": 0.014883055925881588
+              },
+              {
+                "drug": "Mitoxantrone (dihydrochloride)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0009389010568459829,
+                "residual_mse": 0.0005585046795507272,
+                "residual_correlation": 0.40230633249309683,
+                "prediction_residual_rms": 0.009974301518938702,
+                "observed_residual_rms": 0.025809971447795614
+              },
+              {
+                "drug": "Radotinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005884313841863554,
+                "residual_mse": 0.0003348363525405222,
+                "residual_correlation": 0.4663421709895319,
+                "prediction_residual_rms": 0.010394902730903875,
+                "observed_residual_rms": 0.020667865834800157
+              },
+              {
+                "drug": "Raltitrexed",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0004995830205022072,
+                "residual_mse": 0.00015127998111503466,
+                "residual_correlation": 0.4821883708785904,
+                "prediction_residual_rms": 0.00845277441702911,
+                "observed_residual_rms": 0.013896368288496311
+              },
+              {
+                "drug": "Rapamycin",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0024044361586372056,
+                "residual_mse": 0.00023782067000865936,
+                "residual_correlation": 0.3812243901966757,
+                "prediction_residual_rms": 0.002571469101130562,
+                "observed_residual_rms": 0.016217406473000913
+              },
+              {
+                "drug": "Selinexor",
+                "matched_cell_lines": 47,
+                "response_mse": 0.001253478229045868,
+                "residual_mse": 0.0007556446213671502,
+                "residual_correlation": 0.33044098334409855,
+                "prediction_residual_rms": 0.011394330863288844,
+                "observed_residual_rms": 0.029063181479691107
+              },
+              {
+                "drug": "Sodium Salicylate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0002421202564922472,
+                "residual_mse": 0.0001273737094985942,
+                "residual_correlation": 0.5626102211949229,
+                "prediction_residual_rms": 0.008373366509463805,
+                "observed_residual_rms": 0.01362460627683273
+              },
+              {
+                "drug": "Tofacitinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005816218956392639,
+                "residual_mse": 0.00026489212652858424,
+                "residual_correlation": 0.47927661463898075,
+                "prediction_residual_rms": 0.009840650798131812,
+                "observed_residual_rms": 0.01851125113482952
+              }
+            ]
+          },
+          "paired_test_residual_mse_difference": {
+            "cwrl_minus_baseline": 1.382814133917494e-05,
+            "ci95": [
+              4.234092157036596e-06,
+              2.7206836365470194e-05
+            ],
+            "drugs_favoring_cwrl": 4
+          }
+        }
+      }
+    },
+    {
+      "seed": 45,
+      "patience": 10,
+      "test_drugs": [
+        "Allantoin",
+        "Anethole trithione",
+        "Artesunate",
+        "Azithromycin (hydrate)",
+        "Baicalin",
+        "Bimatoprost",
+        "Chlorhexidine (diacetate)",
+        "Furosemide",
+        "Fusidic acid",
+        "Hexylresorcinol",
+        "Lenalidomide (hemihydrate)",
+        "Mitoxantrone (dihydrochloride)",
+        "Radotinib",
+        "Raltitrexed",
+        "Rapamycin",
+        "Selinexor",
+        "Sodium Salicylate",
+        "Tofacitinib"
+      ],
+      "results": {
+        "fixed_60": {
+          "baseline": {
+            "epochs_run": 60,
+            "checkpoint_epoch": 60,
+            "selected_validation_residual_mse": 0.00024098312306778896,
+            "test": {
+              "response_mse": 0.0007253338095697029,
+              "residual_mse": 0.0002668524528493271,
+              "residual_correlation": 0.4155567969532761,
+              "prediction_residual_rms": 0.011364403625858924,
+              "observed_residual_rms": 0.017371875398856082
+            },
+            "by_drug": [
+              {
+                "drug": "Allantoin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0008594985215031371,
+                "residual_mse": 0.00020349390652714945,
+                "residual_correlation": 0.4498796415559367,
+                "prediction_residual_rms": 0.01000069092472939,
+                "observed_residual_rms": 0.015622149664861546
+              },
+              {
+                "drug": "Anethole trithione",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0009250934235751629,
+                "residual_mse": 0.0003925540562098225,
+                "residual_correlation": 0.23686647050807533,
+                "prediction_residual_rms": 0.01737967366371746,
+                "observed_residual_rms": 0.014482370099116399
+              },
+              {
+                "drug": "Artesunate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0007180617346117893,
+                "residual_mse": 0.0002802298404276371,
+                "residual_correlation": 0.40895314459320664,
+                "prediction_residual_rms": 0.011739360876836562,
+                "observed_residual_rms": 0.017664183782091978
+              },
+              {
+                "drug": "Azithromycin (hydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0006618620051691929,
+                "residual_mse": 0.00021397202120472988,
+                "residual_correlation": 0.47033194989432975,
+                "prediction_residual_rms": 0.013553775600710895,
+                "observed_residual_rms": 0.014795281255824485
+              },
+              {
+                "drug": "Baicalin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005856202725245028,
+                "residual_mse": 0.00015445330123208006,
+                "residual_correlation": 0.5315541606971163,
+                "prediction_residual_rms": 0.010242742461332364,
+                "observed_residual_rms": 0.014343049034963463
+              },
+              {
+                "drug": "Bimatoprost",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0004188983644149741,
+                "residual_mse": 0.00015112846063411965,
+                "residual_correlation": 0.5656921440492365,
+                "prediction_residual_rms": 0.008879988926694764,
+                "observed_residual_rms": 0.014897962906755415
+              },
+              {
+                "drug": "Chlorhexidine (diacetate)",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0004635782038070718,
+                "residual_mse": 0.0002449173860403956,
+                "residual_correlation": 0.4737186023861867,
+                "prediction_residual_rms": 0.009438233600729316,
+                "observed_residual_rms": 0.017731065025398465
+              },
+              {
+                "drug": "Furosemide",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0006671810988336802,
+                "residual_mse": 0.0001268404012080282,
+                "residual_correlation": 0.39317336313677914,
+                "prediction_residual_rms": 0.006616258195823254,
+                "observed_residual_rms": 0.012079335518567
+              },
+              {
+                "drug": "Fusidic acid",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0007323791482010667,
+                "residual_mse": 0.00015261925148720644,
+                "residual_correlation": 0.5251691677603362,
+                "prediction_residual_rms": 0.01059705138563816,
+                "observed_residual_rms": 0.014008804422115143
+              },
+              {
+                "drug": "Hexylresorcinol",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0004693627813640906,
+                "residual_mse": 0.000141516489413928,
+                "residual_correlation": 0.5960648063908289,
+                "prediction_residual_rms": 0.00923636355783799,
+                "observed_residual_rms": 0.014806885685773081
+              },
+              {
+                "drug": "Lenalidomide (hemihydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0007741296042998632,
+                "residual_mse": 0.00035683818471928436,
+                "residual_correlation": 0.4196396242342027,
+                "prediction_residual_rms": 0.01944928055300307,
+                "observed_residual_rms": 0.014883055925881588
+              },
+              {
+                "drug": "Mitoxantrone (dihydrochloride)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0009930313099175692,
+                "residual_mse": 0.0005512017911920944,
+                "residual_correlation": 0.41702923044127427,
+                "prediction_residual_rms": 0.00981461535109376,
+                "observed_residual_rms": 0.025809971447795614
+              },
+              {
+                "drug": "Radotinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0006587062867320314,
+                "residual_mse": 0.00034395936040245757,
+                "residual_correlation": 0.4631660562939249,
+                "prediction_residual_rms": 0.012476845383701772,
+                "observed_residual_rms": 0.020667865834800157
+              },
+              {
+                "drug": "Raltitrexed",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005336144977078146,
+                "residual_mse": 0.00014722525921403147,
+                "residual_correlation": 0.5027415740732757,
+                "prediction_residual_rms": 0.008696356402230862,
+                "observed_residual_rms": 0.013896368288496311
+              },
+              {
+                "drug": "Rapamycin",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0007617449543128411,
+                "residual_mse": 0.00020485780745123824,
+                "residual_correlation": 0.4710739986941135,
+                "prediction_residual_rms": 0.007173770896371953,
+                "observed_residual_rms": 0.016217406473000913
+              },
+              {
+                "drug": "Selinexor",
+                "matched_cell_lines": 47,
+                "response_mse": 0.0012792826015898522,
+                "residual_mse": 0.0007525660256122021,
+                "residual_correlation": 0.34203486646726755,
+                "prediction_residual_rms": 0.012531635224182706,
+                "observed_residual_rms": 0.029063181479691107
+              },
+              {
+                "drug": "Sodium Salicylate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0002730585789928834,
+                "residual_mse": 0.00011899658905652662,
+                "residual_correlation": 0.5995584428512768,
+                "prediction_residual_rms": 0.007860273274145445,
+                "observed_residual_rms": 0.01362460627683273
+              },
+              {
+                "drug": "Tofacitinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0012809051846971317,
+                "residual_mse": 0.00026597401925495693,
+                "residual_correlation": 0.4810707675708079,
+                "prediction_residual_rms": 0.010520955325794166,
+                "observed_residual_rms": 0.01851125113482952
+              }
+            ]
+          },
+          "cwrl": {
+            "epochs_run": 60,
+            "checkpoint_epoch": 60,
+            "selected_validation_residual_mse": 0.0002094887898589371,
+            "test": {
+              "response_mse": 0.0005846098669675916,
+              "residual_mse": 0.0002481078286723208,
+              "residual_correlation": 0.4420019750165778,
+              "prediction_residual_rms": 0.009977023182155003,
+              "observed_residual_rms": 0.017371875398856082
+            },
+            "by_drug": [
+              {
+                "drug": "Allantoin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0007045955530234746,
+                "residual_mse": 0.0002128782929206381,
+                "residual_correlation": 0.4320675321383743,
+                "prediction_residual_rms": 0.010542826567537248,
+                "observed_residual_rms": 0.015622149664861546
+              },
+              {
+                "drug": "Anethole trithione",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0007829574557642142,
+                "residual_mse": 0.00019826732265452543,
+                "residual_correlation": 0.3789821212333599,
+                "prediction_residual_rms": 0.009807421726030248,
+                "observed_residual_rms": 0.014482370099116399
+              },
+              {
+                "drug": "Artesunate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005905501311644912,
+                "residual_mse": 0.00028200071149816114,
+                "residual_correlation": 0.41066889646099536,
+                "prediction_residual_rms": 0.012008048966244293,
+                "observed_residual_rms": 0.017664183782091978
+              },
+              {
+                "drug": "Azithromycin (hydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.00037536622645954293,
+                "residual_mse": 0.00020441409045209488,
+                "residual_correlation": 0.45034587137731996,
+                "prediction_residual_rms": 0.01213192963888313,
+                "observed_residual_rms": 0.014795281255824485
+              },
+              {
+                "drug": "Baicalin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005557901625122343,
+                "residual_mse": 0.00015271876995660822,
+                "residual_correlation": 0.5275558072916602,
+                "prediction_residual_rms": 0.00962868600899731,
+                "observed_residual_rms": 0.014343049034963463
+              },
+              {
+                "drug": "Bimatoprost",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00041921182098437327,
+                "residual_mse": 0.0001557355138416193,
+                "residual_correlation": 0.5525333855043473,
+                "prediction_residual_rms": 0.009474910409289768,
+                "observed_residual_rms": 0.014897962906755415
+              },
+              {
+                "drug": "Chlorhexidine (diacetate)",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0004839427313026117,
+                "residual_mse": 0.00025018167739011805,
+                "residual_correlation": 0.4572351494451044,
+                "prediction_residual_rms": 0.00933965598180977,
+                "observed_residual_rms": 0.017731065025398465
+              },
+              {
+                "drug": "Furosemide",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005744960314283768,
+                "residual_mse": 0.00012678955681622028,
+                "residual_correlation": 0.38814133217039165,
+                "prediction_residual_rms": 0.006379983575261595,
+                "observed_residual_rms": 0.012079335518567
+              },
+              {
+                "drug": "Fusidic acid",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005417108839871932,
+                "residual_mse": 0.00015902543934632321,
+                "residual_correlation": 0.49773691695011085,
+                "prediction_residual_rms": 0.010348696985915659,
+                "observed_residual_rms": 0.014008804422115143
+              },
+              {
+                "drug": "Hexylresorcinol",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0004308706111445719,
+                "residual_mse": 0.00014825157669125772,
+                "residual_correlation": 0.5754030617159515,
+                "prediction_residual_rms": 0.009783613900060556,
+                "observed_residual_rms": 0.014806885685773081
+              },
+              {
+                "drug": "Lenalidomide (hemihydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.00038360850885510445,
+                "residual_mse": 0.00016497104661539197,
+                "residual_correlation": 0.5380926240573815,
+                "prediction_residual_rms": 0.010765483910642352,
+                "observed_residual_rms": 0.014883055925881588
+              },
+              {
+                "drug": "Mitoxantrone (dihydrochloride)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0009228709774712721,
+                "residual_mse": 0.0005588175263255835,
+                "residual_correlation": 0.4069483123537731,
+                "prediction_residual_rms": 0.008776240355999738,
+                "observed_residual_rms": 0.025809971447795614
+              },
+              {
+                "drug": "Radotinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0006463420482314363,
+                "residual_mse": 0.00033218470611134357,
+                "residual_correlation": 0.47342878472571565,
+                "prediction_residual_rms": 0.01065976328486405,
+                "observed_residual_rms": 0.020667865834800157
+              },
+              {
+                "drug": "Raltitrexed",
+                "matched_cell_lines": 49,
+                "response_mse": 0.000319873610017251,
+                "residual_mse": 0.00015480542669490892,
+                "residual_correlation": 0.47691532201864706,
+                "prediction_residual_rms": 0.008997767717321095,
+                "observed_residual_rms": 0.013896368288496311
+              },
+              {
+                "drug": "Rapamycin",
+                "matched_cell_lines": 48,
+                "response_mse": 0.000723590220635136,
+                "residual_mse": 0.00021046064406012496,
+                "residual_correlation": 0.4542420840675178,
+                "prediction_residual_rms": 0.008679477503428984,
+                "observed_residual_rms": 0.016217406473000913
+              },
+              {
+                "drug": "Selinexor",
+                "matched_cell_lines": 47,
+                "response_mse": 0.0012703915225698592,
+                "residual_mse": 0.0007678452641405958,
+                "residual_correlation": 0.32074021296605715,
+                "prediction_residual_rms": 0.0124952632122926,
+                "observed_residual_rms": 0.029063181479691107
+              },
+              {
+                "drug": "Sodium Salicylate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.00025060966921349365,
+                "residual_mse": 0.0001239385649872323,
+                "residual_correlation": 0.5773131927407065,
+                "prediction_residual_rms": 0.007444525142366027,
+                "observed_residual_rms": 0.01362460627683273
+              },
+              {
+                "drug": "Tofacitinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005461994406520104,
+                "residual_mse": 0.00026265478559902737,
+                "residual_correlation": 0.4878090029797304,
+                "prediction_residual_rms": 0.010266272925399394,
+                "observed_residual_rms": 0.01851125113482952
+              }
+            ]
+          },
+          "paired_test_residual_mse_difference": {
+            "cwrl_minus_baseline": -1.874462417700633e-05,
+            "ci95": [
+              -5.175133139525435e-05,
+              4.242504638724399e-06
+            ],
+            "drugs_favoring_cwrl": 7
+          }
+        },
+        "early_stop": {
+          "baseline": {
+            "epochs_run": 48,
+            "checkpoint_epoch": 38,
+            "selected_validation_residual_mse": 0.00021069033057715758,
+            "test": {
+              "response_mse": 0.0008800847433404007,
+              "residual_mse": 0.0002487363700293394,
+              "residual_correlation": 0.43474888732483435,
+              "prediction_residual_rms": 0.009550679250108792,
+              "observed_residual_rms": 0.017371875398856082
+            },
+            "by_drug": [
+              {
+                "drug": "Allantoin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0007355228370549727,
+                "residual_mse": 0.00020077051024655905,
+                "residual_correlation": 0.4437158278327931,
+                "prediction_residual_rms": 0.009115544487199022,
+                "observed_residual_rms": 0.015622149664861546
+              },
+              {
+                "drug": "Anethole trithione",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0008118594996631145,
+                "residual_mse": 0.0002000769212221106,
+                "residual_correlation": 0.3743234601819372,
+                "prediction_residual_rms": 0.009862498765380485,
+                "observed_residual_rms": 0.014482370099116399
+              },
+              {
+                "drug": "Artesunate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0006512523007889589,
+                "residual_mse": 0.0002868124865926802,
+                "residual_correlation": 0.4009735030279075,
+                "prediction_residual_rms": 0.012078481761198188,
+                "observed_residual_rms": 0.017664183782091978
+              },
+              {
+                "drug": "Azithromycin (hydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0009105574184407791,
+                "residual_mse": 0.00024809857131913304,
+                "residual_correlation": 0.3999362921328823,
+                "prediction_residual_rms": 0.01393035309033657,
+                "observed_residual_rms": 0.014795281255824485
+              },
+              {
+                "drug": "Baicalin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0006126875475961335,
+                "residual_mse": 0.00014974021029715636,
+                "residual_correlation": 0.5364429058553829,
+                "prediction_residual_rms": 0.00948817877212898,
+                "observed_residual_rms": 0.014343049034963463
+              },
+              {
+                "drug": "Bimatoprost",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0004525401306395628,
+                "residual_mse": 0.00015384763745324953,
+                "residual_correlation": 0.5539268482543588,
+                "prediction_residual_rms": 0.00826277998603614,
+                "observed_residual_rms": 0.014897962906755415
+              },
+              {
+                "drug": "Chlorhexidine (diacetate)",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0004976512294034568,
+                "residual_mse": 0.0002475355618766376,
+                "residual_correlation": 0.46841324145610463,
+                "prediction_residual_rms": 0.00976342156912018,
+                "observed_residual_rms": 0.017731065025398465
+              },
+              {
+                "drug": "Furosemide",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0006053205579519272,
+                "residual_mse": 0.00012769041738162437,
+                "residual_correlation": 0.3833119356373025,
+                "prediction_residual_rms": 0.0064241412293699375,
+                "observed_residual_rms": 0.012079335518567
+              },
+              {
+                "drug": "Fusidic acid",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005242288568798377,
+                "residual_mse": 0.0001547339334323698,
+                "residual_correlation": 0.4989929186611691,
+                "prediction_residual_rms": 0.009701669258660913,
+                "observed_residual_rms": 0.014008804422115143
+              },
+              {
+                "drug": "Hexylresorcinol",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005544216124987116,
+                "residual_mse": 0.00014448618250233785,
+                "residual_correlation": 0.5847672681436867,
+                "prediction_residual_rms": 0.009120524889265565,
+                "observed_residual_rms": 0.014806885685773081
+              },
+              {
+                "drug": "Lenalidomide (hemihydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005598644105096658,
+                "residual_mse": 0.00016495486488565803,
+                "residual_correlation": 0.5392662081839757,
+                "prediction_residual_rms": 0.010830398724806624,
+                "observed_residual_rms": 0.014883055925881588
+              },
+              {
+                "drug": "Mitoxantrone (dihydrochloride)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.00100504863075912,
+                "residual_mse": 0.0005601386073976755,
+                "residual_correlation": 0.40262869295357956,
+                "prediction_residual_rms": 0.008986771791228726,
+                "observed_residual_rms": 0.025809971447795614
+              },
+              {
+                "drug": "Radotinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0009466137508956753,
+                "residual_mse": 0.00033288928014891487,
+                "residual_correlation": 0.47267182277082614,
+                "prediction_residual_rms": 0.010848137701359633,
+                "observed_residual_rms": 0.020667865834800157
+              },
+              {
+                "drug": "Raltitrexed",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005891470200553232,
+                "residual_mse": 0.00014865523850431247,
+                "residual_correlation": 0.4923820102232359,
+                "prediction_residual_rms": 0.008379711786837584,
+                "observed_residual_rms": 0.013896368288496311
+              },
+              {
+                "drug": "Rapamycin",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0034672686209281287,
+                "residual_mse": 0.00022591646605481705,
+                "residual_correlation": 0.3755628577079988,
+                "prediction_residual_rms": 0.005999805370034684,
+                "observed_residual_rms": 0.016217406473000913
+              },
+              {
+                "drug": "Selinexor",
+                "matched_cell_lines": 47,
+                "response_mse": 0.0015570757553932514,
+                "residual_mse": 0.000746374989443637,
+                "residual_correlation": 0.3411451977261529,
+                "prediction_residual_rms": 0.00982056241137251,
+                "observed_residual_rms": 0.029063181479691107
+              },
+              {
+                "drug": "Sodium Salicylate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.00043545189934472245,
+                "residual_mse": 0.0001244191953446716,
+                "residual_correlation": 0.5779664721931917,
+                "prediction_residual_rms": 0.006981210753635555,
+                "observed_residual_rms": 0.01362460627683273
+              },
+              {
+                "drug": "Tofacitinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0009250133013238713,
+                "residual_mse": 0.00026011358642456485,
+                "residual_correlation": 0.49082978480588396,
+                "prediction_residual_rms": 0.009068238078831246,
+                "observed_residual_rms": 0.01851125113482952
+              }
+            ]
+          },
+          "cwrl": {
+            "epochs_run": 53,
+            "checkpoint_epoch": 43,
+            "selected_validation_residual_mse": 0.00020763612864345437,
+            "test": {
+              "response_mse": 0.005186677278150901,
+              "residual_mse": 0.00024481795598614765,
+              "residual_correlation": 0.44478741843519437,
+              "prediction_residual_rms": 0.009381844301609127,
+              "observed_residual_rms": 0.017371875398856082
+            },
+            "by_drug": [
+              {
+                "drug": "Allantoin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.003740182032390517,
+                "residual_mse": 0.00021230478828050654,
+                "residual_correlation": 0.43500440376747246,
+                "prediction_residual_rms": 0.010595022212127093,
+                "observed_residual_rms": 0.015622149664861546
+              },
+              {
+                "drug": "Anethole trithione",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0023855562321841717,
+                "residual_mse": 0.00019327238745366535,
+                "residual_correlation": 0.38039425914306824,
+                "prediction_residual_rms": 0.009234935892055261,
+                "observed_residual_rms": 0.014482370099116399
+              },
+              {
+                "drug": "Artesunate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.003673688198129336,
+                "residual_mse": 0.0002576611004769802,
+                "residual_correlation": 0.4388883569684894,
+                "prediction_residual_rms": 0.010148557399793251,
+                "observed_residual_rms": 0.017664183782091978
+              },
+              {
+                "drug": "Azithromycin (hydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.008406881242990494,
+                "residual_mse": 0.00017610656019921103,
+                "residual_correlation": 0.482967499090599,
+                "prediction_residual_rms": 0.010020775283982729,
+                "observed_residual_rms": 0.014795281255824485
+              },
+              {
+                "drug": "Baicalin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0029225057485152265,
+                "residual_mse": 0.0001510824837094667,
+                "residual_correlation": 0.5276593113956815,
+                "prediction_residual_rms": 0.009192348330172975,
+                "observed_residual_rms": 0.014343049034963463
+              },
+              {
+                "drug": "Bimatoprost",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0023451228531039493,
+                "residual_mse": 0.00015700934454798698,
+                "residual_correlation": 0.5441010050916061,
+                "prediction_residual_rms": 0.008981900415931075,
+                "observed_residual_rms": 0.014897962906755415
+              },
+              {
+                "drug": "Chlorhexidine (diacetate)",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0031618202219204027,
+                "residual_mse": 0.00024969854905289047,
+                "residual_correlation": 0.45981323252231004,
+                "prediction_residual_rms": 0.009486735867981337,
+                "observed_residual_rms": 0.017731065025398465
+              },
+              {
+                "drug": "Furosemide",
+                "matched_cell_lines": 48,
+                "response_mse": 0.005722444504499435,
+                "residual_mse": 0.0001290098880417645,
+                "residual_correlation": 0.3808239148201424,
+                "prediction_residual_rms": 0.006664183320664151,
+                "observed_residual_rms": 0.012079335518567
+              },
+              {
+                "drug": "Fusidic acid",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00867085979909313,
+                "residual_mse": 0.00015767460346830135,
+                "residual_correlation": 0.493680739460276,
+                "prediction_residual_rms": 0.009958465673233946,
+                "observed_residual_rms": 0.014008804422115143
+              },
+              {
+                "drug": "Hexylresorcinol",
+                "matched_cell_lines": 49,
+                "response_mse": 0.003029234555302834,
+                "residual_mse": 0.00014887152391732954,
+                "residual_correlation": 0.5734787914121079,
+                "prediction_residual_rms": 0.009807541476288121,
+                "observed_residual_rms": 0.014806885685773081
+              },
+              {
+                "drug": "Lenalidomide (hemihydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0034433438753088317,
+                "residual_mse": 0.00017137817728022733,
+                "residual_correlation": 0.5251817523979907,
+                "prediction_residual_rms": 0.011128034894562239,
+                "observed_residual_rms": 0.014883055925881588
+              },
+              {
+                "drug": "Mitoxantrone (dihydrochloride)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.002358247215549151,
+                "residual_mse": 0.0005600944471855959,
+                "residual_correlation": 0.40292898933050936,
+                "prediction_residual_rms": 0.008953487808566198,
+                "observed_residual_rms": 0.025809971447795614
+              },
+              {
+                "drug": "Radotinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.004081677721471203,
+                "residual_mse": 0.00033420700655908,
+                "residual_correlation": 0.4678948889509396,
+                "prediction_residual_rms": 0.010420547594832257,
+                "observed_residual_rms": 0.020667865834800157
+              },
+              {
+                "drug": "Raltitrexed",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0026721403915054946,
+                "residual_mse": 0.00015508506104958302,
+                "residual_correlation": 0.4672214183143065,
+                "prediction_residual_rms": 0.0085251437473666,
+                "observed_residual_rms": 0.013896368288496311
+              },
+              {
+                "drug": "Rapamycin",
+                "matched_cell_lines": 48,
+                "response_mse": 0.008718278259038925,
+                "residual_mse": 0.000222117038598905,
+                "residual_correlation": 0.3946769182911897,
+                "prediction_residual_rms": 0.0061161684970184186,
+                "observed_residual_rms": 0.016217406473000913
+              },
+              {
+                "drug": "Selinexor",
+                "matched_cell_lines": 47,
+                "response_mse": 0.0028033069473631838,
+                "residual_mse": 0.0007417277294270536,
+                "residual_correlation": 0.3496962396507977,
+                "prediction_residual_rms": 0.010756117884209753,
+                "observed_residual_rms": 0.029063181479691107
+              },
+              {
+                "drug": "Sodium Salicylate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0010825993958860636,
+                "residual_mse": 0.00012687688771014413,
+                "residual_correlation": 0.5660605965710288,
+                "prediction_residual_rms": 0.00685948901563239,
+                "observed_residual_rms": 0.01362460627683273
+              },
+              {
+                "drug": "Tofacitinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.02414230181246388,
+                "residual_mse": 0.0002625456307919658,
+                "residual_correlation": 0.4873737708993584,
+                "prediction_residual_rms": 0.010150565232471159,
+                "observed_residual_rms": 0.01851125113482952
+              }
+            ]
+          },
+          "paired_test_residual_mse_difference": {
+            "cwrl_minus_baseline": -3.918414043191805e-06,
+            "ci95": [
+              -1.3764919181117382e-05,
+              2.7286935774951705e-06
+            ],
+            "drugs_favoring_cwrl": 6
+          }
+        }
+      }
+    },
+    {
+      "seed": 46,
+      "patience": 10,
+      "test_drugs": [
+        "Allantoin",
+        "Anethole trithione",
+        "Artesunate",
+        "Azithromycin (hydrate)",
+        "Baicalin",
+        "Bimatoprost",
+        "Chlorhexidine (diacetate)",
+        "Furosemide",
+        "Fusidic acid",
+        "Hexylresorcinol",
+        "Lenalidomide (hemihydrate)",
+        "Mitoxantrone (dihydrochloride)",
+        "Radotinib",
+        "Raltitrexed",
+        "Rapamycin",
+        "Selinexor",
+        "Sodium Salicylate",
+        "Tofacitinib"
+      ],
+      "results": {
+        "fixed_60": {
+          "baseline": {
+            "epochs_run": 60,
+            "checkpoint_epoch": 60,
+            "selected_validation_residual_mse": 0.00024233053032539706,
+            "test": {
+              "response_mse": 0.0006623756184781753,
+              "residual_mse": 0.0002633515882494695,
+              "residual_correlation": 0.4423143548338268,
+              "prediction_residual_rms": 0.012223740140777567,
+              "observed_residual_rms": 0.017371875398856082
+            },
+            "by_drug": [
+              {
+                "drug": "Allantoin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.000775665424916209,
+                "residual_mse": 0.00021561902320506622,
+                "residual_correlation": 0.45470419851331073,
+                "prediction_residual_rms": 0.011796701762286827,
+                "observed_residual_rms": 0.015622149664861546
+              },
+              {
+                "drug": "Anethole trithione",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0006461632438004017,
+                "residual_mse": 0.00019982117616261044,
+                "residual_correlation": 0.3981021577369849,
+                "prediction_residual_rms": 0.010594819254713934,
+                "observed_residual_rms": 0.014482370099116399
+              },
+              {
+                "drug": "Artesunate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.000589178487037619,
+                "residual_mse": 0.00031255690070490044,
+                "residual_correlation": 0.4285840845571566,
+                "prediction_residual_rms": 0.015176331564516476,
+                "observed_residual_rms": 0.017664183782091978
+              },
+              {
+                "drug": "Azithromycin (hydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.000731330985824267,
+                "residual_mse": 0.00030172389233484864,
+                "residual_correlation": 0.44193582414690424,
+                "prediction_residual_rms": 0.017744653050902302,
+                "observed_residual_rms": 0.014795281255824485
+              },
+              {
+                "drug": "Baicalin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005841335395769197,
+                "residual_mse": 0.00016846380443597325,
+                "residual_correlation": 0.5343670258883749,
+                "prediction_residual_rms": 0.012299599675366799,
+                "observed_residual_rms": 0.014343049034963463
+              },
+              {
+                "drug": "Bimatoprost",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0004752494622858203,
+                "residual_mse": 0.00016213428913330546,
+                "residual_correlation": 0.5514468878203991,
+                "prediction_residual_rms": 0.01098642024825521,
+                "observed_residual_rms": 0.014897962906755415
+              },
+              {
+                "drug": "Chlorhexidine (diacetate)",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005427831593824892,
+                "residual_mse": 0.00025420546607703577,
+                "residual_correlation": 0.4689766290161639,
+                "prediction_residual_rms": 0.011309045462796862,
+                "observed_residual_rms": 0.017731065025398465
+              },
+              {
+                "drug": "Furosemide",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005910986801609397,
+                "residual_mse": 0.00014148509944789112,
+                "residual_correlation": 0.39170692032700527,
+                "prediction_residual_rms": 0.00896976724282116,
+                "observed_residual_rms": 0.012079335518567
+              },
+              {
+                "drug": "Fusidic acid",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005695108628394652,
+                "residual_mse": 0.00016288829929366405,
+                "residual_correlation": 0.51479137462721,
+                "prediction_residual_rms": 0.011530066334878018,
+                "observed_residual_rms": 0.014008804422115143
+              },
+              {
+                "drug": "Hexylresorcinol",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0004568505195938811,
+                "residual_mse": 0.00014840860908128779,
+                "residual_correlation": 0.5890427094856895,
+                "prediction_residual_rms": 0.011010148052956028,
+                "observed_residual_rms": 0.014806885685773081
+              },
+              {
+                "drug": "Lenalidomide (hemihydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005358229391276836,
+                "residual_mse": 0.00015457565314136446,
+                "residual_correlation": 0.5733400197067621,
+                "prediction_residual_rms": 0.010958598604767993,
+                "observed_residual_rms": 0.014883055925881588
+              },
+              {
+                "drug": "Mitoxantrone (dihydrochloride)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0009023266223569711,
+                "residual_mse": 0.0005418498379488786,
+                "residual_correlation": 0.43200908756134915,
+                "prediction_residual_rms": 0.011005631901156861,
+                "observed_residual_rms": 0.025809971447795614
+              },
+              {
+                "drug": "Radotinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0006894187203475408,
+                "residual_mse": 0.0003719610751283412,
+                "residual_correlation": 0.45471315307313676,
+                "prediction_residual_rms": 0.015153110686864613,
+                "observed_residual_rms": 0.020667865834800157
+              },
+              {
+                "drug": "Raltitrexed",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0004868239012299752,
+                "residual_mse": 0.00016817515145759192,
+                "residual_correlation": 0.5038741578718434,
+                "prediction_residual_rms": 0.011910629032971291,
+                "observed_residual_rms": 0.013896368288496311
+              },
+              {
+                "drug": "Rapamycin",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0007943159434944391,
+                "residual_mse": 0.00021574946974093714,
+                "residual_correlation": 0.42394830047771004,
+                "prediction_residual_rms": 0.006750787742139478,
+                "observed_residual_rms": 0.016217406473000913
+              },
+              {
+                "drug": "Selinexor",
+                "matched_cell_lines": 47,
+                "response_mse": 0.0014476738077528932,
+                "residual_mse": 0.0008336707474069393,
+                "residual_correlation": 0.3025892615423542,
+                "prediction_residual_rms": 0.016939163319960992,
+                "observed_residual_rms": 0.029063181479691107
+              },
+              {
+                "drug": "Sodium Salicylate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0003260722927128275,
+                "residual_mse": 0.00011958757143778105,
+                "residual_correlation": 0.5979609247609509,
+                "prediction_residual_rms": 0.008722319548385505,
+                "observed_residual_rms": 0.01362460627683273
+              },
+              {
+                "drug": "Tofacitinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0007783425401668159,
+                "residual_mse": 0.00026745252235203375,
+                "residual_correlation": 0.48980844637168697,
+                "prediction_residual_rms": 0.011711967299196406,
+                "observed_residual_rms": 0.01851125113482952
+              }
+            ]
+          },
+          "cwrl": {
+            "epochs_run": 60,
+            "checkpoint_epoch": 60,
+            "selected_validation_residual_mse": 0.00022208123703773024,
+            "test": {
+              "response_mse": 0.0006893001729521384,
+              "residual_mse": 0.0002725663436205391,
+              "residual_correlation": 0.4055780105250882,
+              "prediction_residual_rms": 0.011565106506590069,
+              "observed_residual_rms": 0.017371875398856082
+            },
+            "by_drug": [
+              {
+                "drug": "Allantoin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0008860765671243473,
+                "residual_mse": 0.0002475941211593394,
+                "residual_correlation": 0.3669224747406441,
+                "prediction_residual_rms": 0.011765337160578619,
+                "observed_residual_rms": 0.015622149664861546
+              },
+              {
+                "drug": "Anethole trithione",
+                "matched_cell_lines": 48,
+                "response_mse": 0.000834242906421423,
+                "residual_mse": 0.00020801648497581482,
+                "residual_correlation": 0.3643892172051953,
+                "prediction_residual_rms": 0.010388625139683678,
+                "observed_residual_rms": 0.014482370099116399
+              },
+              {
+                "drug": "Artesunate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005869107941786448,
+                "residual_mse": 0.0003211698494851589,
+                "residual_correlation": 0.36920728148424153,
+                "prediction_residual_rms": 0.01371059795083272,
+                "observed_residual_rms": 0.017664183782091978
+              },
+              {
+                "drug": "Azithromycin (hydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.000603975805764397,
+                "residual_mse": 0.00020089035388082266,
+                "residual_correlation": 0.48733461882480034,
+                "prediction_residual_rms": 0.013039298177421138,
+                "observed_residual_rms": 0.014795281255824485
+              },
+              {
+                "drug": "Baicalin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.000356481771688072,
+                "residual_mse": 0.00016277851726935835,
+                "residual_correlation": 0.5065394270718231,
+                "prediction_residual_rms": 0.010402250511957612,
+                "observed_residual_rms": 0.014343049034963463
+              },
+              {
+                "drug": "Bimatoprost",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0004172451337989496,
+                "residual_mse": 0.00016552156635693142,
+                "residual_correlation": 0.5160537291764534,
+                "prediction_residual_rms": 0.009325185805758323,
+                "observed_residual_rms": 0.014897962906755415
+              },
+              {
+                "drug": "Chlorhexidine (diacetate)",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005209753860016259,
+                "residual_mse": 0.00025292812865607595,
+                "residual_correlation": 0.44919555554529184,
+                "prediction_residual_rms": 0.009369755595044455,
+                "observed_residual_rms": 0.017731065025398465
+              },
+              {
+                "drug": "Furosemide",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0006285294657573104,
+                "residual_mse": 0.00014072100748308003,
+                "residual_correlation": 0.3510219924326087,
+                "prediction_residual_rms": 0.007816312835529304,
+                "observed_residual_rms": 0.012079335518567
+              },
+              {
+                "drug": "Fusidic acid",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005647831273322203,
+                "residual_mse": 0.00017404423228331974,
+                "residual_correlation": 0.4807751056386213,
+                "prediction_residual_rms": 0.011547463584959726,
+                "observed_residual_rms": 0.014008804422115143
+              },
+              {
+                "drug": "Hexylresorcinol",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0004419522854138394,
+                "residual_mse": 0.00015354399778405014,
+                "residual_correlation": 0.5564566413287692,
+                "prediction_residual_rms": 0.009718483395214311,
+                "observed_residual_rms": 0.014806885685773081
+              },
+              {
+                "drug": "Lenalidomide (hemihydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0006641473931570848,
+                "residual_mse": 0.00019966209462533394,
+                "residual_correlation": 0.48880509992633564,
+                "prediction_residual_rms": 0.0128499570817778,
+                "observed_residual_rms": 0.014883055925881588
+              },
+              {
+                "drug": "Mitoxantrone (dihydrochloride)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0009352041718860468,
+                "residual_mse": 0.0005539512494578958,
+                "residual_correlation": 0.4104077657476799,
+                "prediction_residual_rms": 0.01058329212061096,
+                "observed_residual_rms": 0.025809971447795614
+              },
+              {
+                "drug": "Radotinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0009356604090758733,
+                "residual_mse": 0.00034106233898474245,
+                "residual_correlation": 0.46682351181796333,
+                "prediction_residual_rms": 0.012292168009507198,
+                "observed_residual_rms": 0.020667865834800157
+              },
+              {
+                "drug": "Raltitrexed",
+                "matched_cell_lines": 49,
+                "response_mse": 0.000507658879671778,
+                "residual_mse": 0.00016370936467939495,
+                "residual_correlation": 0.47194554140919837,
+                "prediction_residual_rms": 0.010247769943255134,
+                "observed_residual_rms": 0.013896368288496311
+              },
+              {
+                "drug": "Rapamycin",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0008938795266052088,
+                "residual_mse": 0.00022969817897925773,
+                "residual_correlation": 0.3613684489691537,
+                "prediction_residual_rms": 0.0068797071932877865,
+                "observed_residual_rms": 0.016217406473000913
+              },
+              {
+                "drug": "Selinexor",
+                "matched_cell_lines": 47,
+                "response_mse": 0.0017272906100496332,
+                "residual_mse": 0.0009926296770572662,
+                "residual_correlation": 0.2668195379170163,
+                "prediction_residual_rms": 0.0221801341138657,
+                "observed_residual_rms": 0.029063181479691107
+              },
+              {
+                "drug": "Sodium Salicylate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0003017851850017905,
+                "residual_mse": 0.00012683789827860892,
+                "residual_correlation": 0.5628772126822783,
+                "prediction_residual_rms": 0.007814830442381857,
+                "observed_residual_rms": 0.01362460627683273
+              },
+              {
+                "drug": "Tofacitinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0006006036942102471,
+                "residual_mse": 0.0002714351237732537,
+                "residual_correlation": 0.4616450299743943,
+                "prediction_residual_rms": 0.009885957449356612,
+                "observed_residual_rms": 0.01851125113482952
+              }
+            ]
+          },
+          "paired_test_residual_mse_difference": {
+            "cwrl_minus_baseline": 9.214755371069693e-06,
+            "ci95": [
+              -1.111205059569109e-05,
+              3.226878922024111e-05
+            ],
+            "drugs_favoring_cwrl": 6
+          }
+        },
+        "early_stop": {
+          "baseline": {
+            "epochs_run": 50,
+            "checkpoint_epoch": 40,
+            "selected_validation_residual_mse": 0.00020921147332848096,
+            "test": {
+              "response_mse": 0.0010629855369798517,
+              "residual_mse": 0.00024564958564998203,
+              "residual_correlation": 0.4507904251790543,
+              "prediction_residual_rms": 0.010109947561879842,
+              "observed_residual_rms": 0.017371875398856082
+            },
+            "by_drug": [
+              {
+                "drug": "Allantoin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0005892391259572944,
+                "residual_mse": 0.00019962365301896115,
+                "residual_correlation": 0.46255059732867,
+                "prediction_residual_rms": 0.010016677733288246,
+                "observed_residual_rms": 0.015622149664861546
+              },
+              {
+                "drug": "Anethole trithione",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0004915104946121573,
+                "residual_mse": 0.00019071955466642976,
+                "residual_correlation": 0.3961525824332584,
+                "prediction_residual_rms": 0.009465003711836752,
+                "observed_residual_rms": 0.014482370099116399
+              },
+              {
+                "drug": "Artesunate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0006166589446365833,
+                "residual_mse": 0.0002674237475730479,
+                "residual_correlation": 0.44009536584296705,
+                "prediction_residual_rms": 0.01175315470612818,
+                "observed_residual_rms": 0.017664183782091978
+              },
+              {
+                "drug": "Azithromycin (hydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005453204115231832,
+                "residual_mse": 0.00021513885197540125,
+                "residual_correlation": 0.4771474186483173,
+                "prediction_residual_rms": 0.013847421833344451,
+                "observed_residual_rms": 0.014795281255824485
+              },
+              {
+                "drug": "Baicalin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0003948776925704917,
+                "residual_mse": 0.00014868529741557276,
+                "residual_correlation": 0.5547763813976849,
+                "prediction_residual_rms": 0.01046297890625536,
+                "observed_residual_rms": 0.014343049034963463
+              },
+              {
+                "drug": "Bimatoprost",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00038256401158109004,
+                "residual_mse": 0.0001565098040262047,
+                "residual_correlation": 0.5497719002741973,
+                "prediction_residual_rms": 0.009472854547172704,
+                "observed_residual_rms": 0.014897962906755415
+              },
+              {
+                "drug": "Chlorhexidine (diacetate)",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00046936973777352546,
+                "residual_mse": 0.00025008569414518316,
+                "residual_correlation": 0.46766451318543406,
+                "prediction_residual_rms": 0.010402979066766828,
+                "observed_residual_rms": 0.017731065025398465
+              },
+              {
+                "drug": "Furosemide",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005247221949199835,
+                "residual_mse": 0.00013148013385944068,
+                "residual_correlation": 0.40056482654787534,
+                "prediction_residual_rms": 0.00783545875703254,
+                "observed_residual_rms": 0.012079335518567
+              },
+              {
+                "drug": "Fusidic acid",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0004894116855397516,
+                "residual_mse": 0.0001563331758489414,
+                "residual_correlation": 0.5152500532141343,
+                "prediction_residual_rms": 0.01070897074836059,
+                "observed_residual_rms": 0.014008804422115143
+              },
+              {
+                "drug": "Hexylresorcinol",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0003487676458091152,
+                "residual_mse": 0.00014476181597125774,
+                "residual_correlation": 0.5868046264172146,
+                "prediction_residual_rms": 0.009694890838244059,
+                "observed_residual_rms": 0.014806885685773081
+              },
+              {
+                "drug": "Lenalidomide (hemihydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005616307413826386,
+                "residual_mse": 0.00015417243897294006,
+                "residual_correlation": 0.5593938850885727,
+                "prediction_residual_rms": 0.009732926781194142,
+                "observed_residual_rms": 0.014883055925881588
+              },
+              {
+                "drug": "Mitoxantrone (dihydrochloride)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0009667967290927967,
+                "residual_mse": 0.0005592263769358397,
+                "residual_correlation": 0.4057384187569251,
+                "prediction_residual_rms": 0.008817837002815387,
+                "observed_residual_rms": 0.025809971447795614
+              },
+              {
+                "drug": "Radotinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0006413418723612415,
+                "residual_mse": 0.0003350478197847094,
+                "residual_correlation": 0.4729082265766221,
+                "prediction_residual_rms": 0.011622871134779866,
+                "observed_residual_rms": 0.020667865834800157
+              },
+              {
+                "drug": "Raltitrexed",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0009425532604966845,
+                "residual_mse": 0.00015576372911431353,
+                "residual_correlation": 0.5107141287840871,
+                "prediction_residual_rms": 0.010705826622377868,
+                "observed_residual_rms": 0.013896368288496311
+              },
+              {
+                "drug": "Rapamycin",
+                "matched_cell_lines": 48,
+                "response_mse": 0.008652010932564735,
+                "residual_mse": 0.0002179300645366311,
+                "residual_correlation": 0.41444461706227853,
+                "prediction_residual_rms": 0.006404178407888359,
+                "observed_residual_rms": 0.016217406473000913
+              },
+              {
+                "drug": "Selinexor",
+                "matched_cell_lines": 47,
+                "response_mse": 0.0012732837745483886,
+                "residual_mse": 0.0007559156164209894,
+                "residual_correlation": 0.3285218235865946,
+                "prediction_residual_rms": 0.0111000367598259,
+                "observed_residual_rms": 0.029063181479691107
+              },
+              {
+                "drug": "Sodium Salicylate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0002839369117282331,
+                "residual_mse": 0.00012124460772611201,
+                "residual_correlation": 0.5914078414601215,
+                "prediction_residual_rms": 0.00732202265187417,
+                "observed_residual_rms": 0.01362460627683273
+              },
+              {
+                "drug": "Tofacitinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.000959743498539438,
+                "residual_mse": 0.0002616301597077019,
+                "residual_correlation": 0.48965002720723494,
+                "prediction_residual_rms": 0.010122563678053984,
+                "observed_residual_rms": 0.01851125113482952
+              }
+            ]
+          },
+          "cwrl": {
+            "epochs_run": 57,
+            "checkpoint_epoch": 47,
+            "selected_validation_residual_mse": 0.0002093635598601997,
+            "test": {
+              "response_mse": 0.0014251749822696154,
+              "residual_mse": 0.00024684838200280236,
+              "residual_correlation": 0.4349757383948659,
+              "prediction_residual_rms": 0.0090276264708509,
+              "observed_residual_rms": 0.017371875398856082
+            },
+            "by_drug": [
+              {
+                "drug": "Allantoin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.000661065155754284,
+                "residual_mse": 0.0002023256098737522,
+                "residual_correlation": 0.4349729909371988,
+                "prediction_residual_rms": 0.00890447059862934,
+                "observed_residual_rms": 0.015622149664861546
+              },
+              {
+                "drug": "Anethole trithione",
+                "matched_cell_lines": 48,
+                "response_mse": 0.000596588555102547,
+                "residual_mse": 0.00019610159021491805,
+                "residual_correlation": 0.3713644371465967,
+                "prediction_residual_rms": 0.009288224628144189,
+                "observed_residual_rms": 0.014482370099116399
+              },
+              {
+                "drug": "Artesunate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0009058015421032906,
+                "residual_mse": 0.0002573541714809835,
+                "residual_correlation": 0.43697760411248915,
+                "prediction_residual_rms": 0.009935034156809634,
+                "observed_residual_rms": 0.017664183782091978
+              },
+              {
+                "drug": "Azithromycin (hydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0005081669660285115,
+                "residual_mse": 0.00015890048234723508,
+                "residual_correlation": 0.5318826533105816,
+                "prediction_residual_rms": 0.009257466789958747,
+                "observed_residual_rms": 0.014795281255824485
+              },
+              {
+                "drug": "Baicalin",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00029758894245843497,
+                "residual_mse": 0.0001544850517292412,
+                "residual_correlation": 0.5150383074810123,
+                "prediction_residual_rms": 0.009212868073180232,
+                "observed_residual_rms": 0.014343049034963463
+              },
+              {
+                "drug": "Bimatoprost",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0002913217497419338,
+                "residual_mse": 0.0001623266737680046,
+                "residual_correlation": 0.5205462915789854,
+                "prediction_residual_rms": 0.008475226279294798,
+                "observed_residual_rms": 0.014897962906755415
+              },
+              {
+                "drug": "Chlorhexidine (diacetate)",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00043502408174835906,
+                "residual_mse": 0.0002513146978251788,
+                "residual_correlation": 0.45258144362932773,
+                "prediction_residual_rms": 0.009173950555126013,
+                "observed_residual_rms": 0.017731065025398465
+              },
+              {
+                "drug": "Furosemide",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0006180649312833945,
+                "residual_mse": 0.00013091921573504806,
+                "residual_correlation": 0.35828454299489937,
+                "prediction_residual_rms": 0.006261505725325315,
+                "observed_residual_rms": 0.012079335518567
+              },
+              {
+                "drug": "Fusidic acid",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0011009764002293957,
+                "residual_mse": 0.00015835368017456968,
+                "residual_correlation": 0.4851868638155386,
+                "prediction_residual_rms": 0.009678683283817562,
+                "observed_residual_rms": 0.014008804422115143
+              },
+              {
+                "drug": "Hexylresorcinol",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00035107230805620854,
+                "residual_mse": 0.00015175865240851227,
+                "residual_correlation": 0.5574623377486503,
+                "prediction_residual_rms": 0.00905924932966157,
+                "observed_residual_rms": 0.014806885685773081
+              },
+              {
+                "drug": "Lenalidomide (hemihydrate)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0006450930377468467,
+                "residual_mse": 0.00016117779887281358,
+                "residual_correlation": 0.5352049376577993,
+                "prediction_residual_rms": 0.009732227038835068,
+                "observed_residual_rms": 0.014883055925881588
+              },
+              {
+                "drug": "Mitoxantrone (dihydrochloride)",
+                "matched_cell_lines": 48,
+                "response_mse": 0.0010809539817273617,
+                "residual_mse": 0.0005690054191897312,
+                "residual_correlation": 0.3861930136055487,
+                "prediction_residual_rms": 0.008482842930041186,
+                "observed_residual_rms": 0.025809971447795614
+              },
+              {
+                "drug": "Radotinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0007306744857710235,
+                "residual_mse": 0.00033517292111503837,
+                "residual_correlation": 0.4650295085073106,
+                "prediction_residual_rms": 0.010233109611085266,
+                "observed_residual_rms": 0.020667865834800157
+              },
+              {
+                "drug": "Raltitrexed",
+                "matched_cell_lines": 49,
+                "response_mse": 0.00039461635205210473,
+                "residual_mse": 0.0001542793434797501,
+                "residual_correlation": 0.48256644303440177,
+                "prediction_residual_rms": 0.00918375838914157,
+                "observed_residual_rms": 0.013896368288496311
+              },
+              {
+                "drug": "Rapamycin",
+                "matched_cell_lines": 48,
+                "response_mse": 0.01440061628818512,
+                "residual_mse": 0.00022816368921970329,
+                "residual_correlation": 0.36524410212665726,
+                "prediction_residual_rms": 0.0054282945501668975,
+                "observed_residual_rms": 0.016217406473000913
+              },
+              {
+                "drug": "Selinexor",
+                "matched_cell_lines": 47,
+                "response_mse": 0.0015600063699357054,
+                "residual_mse": 0.0007716472003054111,
+                "residual_correlation": 0.31867372488187634,
+                "prediction_residual_rms": 0.01283338720570386,
+                "observed_residual_rms": 0.029063181479691107
+              },
+              {
+                "drug": "Sodium Salicylate",
+                "matched_cell_lines": 48,
+                "response_mse": 0.00022343949725230536,
+                "residual_mse": 0.00012961833272129297,
+                "residual_correlation": 0.5524904864533716,
+                "prediction_residual_rms": 0.006720513608589035,
+                "observed_residual_rms": 0.01362460627683273
+              },
+              {
+                "drug": "Tofacitinib",
+                "matched_cell_lines": 49,
+                "response_mse": 0.0008520790356762555,
+                "residual_mse": 0.00027036634558925824,
+                "residual_correlation": 0.45979811005095644,
+                "prediction_residual_rms": 0.0081312327717428,
+                "observed_residual_rms": 0.01851125113482952
+              }
+            ]
+          },
+          "paired_test_residual_mse_difference": {
+            "cwrl_minus_baseline": 1.1987963528202673e-06,
+            "ci95": [
+              -6.727485028518132e-06,
+              6.526723655879951e-06
+            ],
+            "drugs_favoring_cwrl": 4
+          }
+        }
+      }
+    }
+  ]
+}

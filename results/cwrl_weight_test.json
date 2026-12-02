@@ -1,0 +1,68 @@
+{
+  "selected_lambda": 1e-06,
+  "rank": 2,
+  "test_drugs": [
+    "Allantoin",
+    "Anethole trithione",
+    "Artesunate",
+    "Azithromycin (hydrate)",
+    "Baicalin",
+    "Bimatoprost",
+    "Chlorhexidine (diacetate)",
+    "Furosemide",
+    "Fusidic acid",
+    "Hexylresorcinol",
+    "Lenalidomide (hemihydrate)",
+    "Mitoxantrone (dihydrochloride)",
+    "Radotinib",
+    "Raltitrexed",
+    "Rapamycin",
+    "Selinexor",
+    "Sodium Salicylate",
+    "Tofacitinib"
+  ],
+  "paired_conditions": 872,
+  "zero_max_weight_difference_from_baseline": 0.0,
+  "target": "Mean of the two plate residuals; equal weighting across drugs",
+  "models": {
+    "zero": {
+      "residual_mse": 0.00025433456589061003,
+      "residual_correlation": 0.42403931481449164,
+      "predicted_rms": 0.009977056039722492
+    },
+    "weak": {
+      "residual_mse": 0.00024445933265219863,
+      "residual_correlation": 0.45919828469912144,
+      "predicted_rms": 0.010489498208820199
+    }
+  },
+  "weak_minus_zero": {
+    "residual_mse": {
+      "estimate": -9.875233238411396e-06,
+      "paired_ci95": [
+        -2.065933490820968e-05,
+        -1.6745230026755802e-06
+      ]
+    },
+    "residual_correlation": {
+      "estimate": 0.0351589698846298,
+      "paired_ci95": [
+        0.018500937970411083,
+        0.05448921816957835
+      ]
+    }
+  },
+  "drugs_improved": 15,
+  "leave_one_drug_out_mse_difference_range": [
+    -1.1899426841186854e-05,
+    -5.478845607136534e-06
+  ],
+  "drop_three_most_favorable_drugs": {
+    "drugs": [
+      "Lenalidomide (hemihydrate)",
+      "Azithromycin (hydrate)",
+      "Selinexor"
+    ],
+    "mean_mse_difference": -3.2094890743197464e-06
+  }
+}

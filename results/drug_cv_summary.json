@@ -1,0 +1,392 @@
+{
+  "dataset_sha256": "a8341367a17c7440826a7ca2eeef93891236a72bd15e4bf6f4f3ab2a34ba8e97",
+  "drugs": 94,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "matched_g2m_genes": 199,
+  "aggregation": "Average repeated seeds within drug; give every drug equal weight.",
+  "bootstrap": "Paired resampling of drugs, conditional on the fitted folds.",
+  "comparisons": [
+    {
+      "selected_on": "response_mse",
+      "target": "plate6",
+      "metric": "response_mse",
+      "baseline": 0.0008778990650300187,
+      "cwrl": 0.0008848900945959546,
+      "difference": 6.9910295659359045e-06,
+      "drug_bootstrap_ci95": [
+        -3.5527286770776624e-06,
+        1.8275419408240807e-05
+      ],
+      "drugs_cwrl_better": 35,
+      "fold_seed_pairs_cwrl_better": 4,
+      "fold_differences": {
+        "1": 6.9420411978570136e-06,
+        "2": 1.0360253917609058e-06,
+        "3": 5.493223413890395e-06,
+        "4": 6.314392585568788e-06,
+        "5": 1.562382277808389e-05
+      }
+    },
+    {
+      "selected_on": "response_mse",
+      "target": "plate6",
+      "metric": "residual_mse",
+      "baseline": 0.0004230944106622817,
+      "cwrl": 0.0004249104085119924,
+      "difference": 1.815997849710627e-06,
+      "drug_bootstrap_ci95": [
+        -1.1959130415884512e-06,
+        6.195683696811698e-06
+      ],
+      "drugs_cwrl_better": 49,
+      "fold_seed_pairs_cwrl_better": 5,
+      "fold_differences": {
+        "1": 2.2603438864869886e-07,
+        "2": 1.0396738377350669e-06,
+        "3": 4.962597526364817e-06,
+        "4": 2.0559492169699682e-06,
+        "5": 7.390529693414708e-07
+      }
+    },
+    {
+      "selected_on": "response_mse",
+      "target": "plate6",
+      "metric": "g2m_mse",
+      "baseline": 0.00081911396683344,
+      "cwrl": 0.0008347860741763828,
+      "difference": 1.5672107342942723e-05,
+      "drug_bootstrap_ci95": [
+        -1.5775950491165823e-05,
+        4.715921609171834e-05
+      ],
+      "drugs_cwrl_better": 43,
+      "fold_seed_pairs_cwrl_better": 6,
+      "fold_differences": {
+        "1": -5.80183426663688e-05,
+        "2": -6.945728704235158e-07,
+        "3": 3.1736292600582695e-05,
+        "4": 0.00010070686773376606,
+        "5": 4.016857726835755e-06
+      }
+    },
+    {
+      "selected_on": "response_mse",
+      "target": "plate14",
+      "metric": "response_mse",
+      "baseline": 0.000709424392074175,
+      "cwrl": 0.0007128796157516302,
+      "difference": 3.455223677455314e-06,
+      "drug_bootstrap_ci95": [
+        -6.137028347774326e-06,
+        1.404765502977801e-05
+      ],
+      "drugs_cwrl_better": 36,
+      "fold_seed_pairs_cwrl_better": 4,
+      "fold_differences": {
+        "1": -6.8920020120251166e-06,
+        "2": 1.2384461067420757e-06,
+        "3": 1.297129283397735e-05,
+        "4": 4.742639200565846e-06,
+        "5": 5.313548845825365e-06
+      }
+    },
+    {
+      "selected_on": "response_mse",
+      "target": "plate14",
+      "metric": "residual_mse",
+      "baseline": 0.00035411116798368696,
+      "cwrl": 0.0003558912810168546,
+      "difference": 1.7801130331676237e-06,
+      "drug_bootstrap_ci95": [
+        -1.5864556009017496e-06,
+        6.817845412844168e-06
+      ],
+      "drugs_cwrl_better": 52,
+      "fold_seed_pairs_cwrl_better": 6,
+      "fold_differences": {
+        "1": -7.226207934875361e-07,
+        "2": 1.2418604455888271e-06,
+        "3": 5.493871867656712e-06,
+        "4": 2.7445700987683187e-06,
+        "5": 5.192635365313904e-08
+      }
+    },
+    {
+      "selected_on": "response_mse",
+      "target": "plate14",
+      "metric": "g2m_mse",
+      "baseline": 0.0004774891181404336,
+      "cwrl": 0.0004774856149990538,
+      "difference": -3.5031413798068735e-09,
+      "drug_bootstrap_ci95": [
+        -2.5991222973455118e-05,
+        2.6354777317929464e-05
+      ],
+      "drugs_cwrl_better": 44,
+      "fold_seed_pairs_cwrl_better": 9,
+      "fold_differences": {
+        "1": -7.676745506040261e-05,
+        "2": 1.5145218512451987e-06,
+        "3": 1.3872304918007573e-05,
+        "4": 7.546476531148838e-05,
+        "5": -1.4884883259785246e-05
+      }
+    },
+    {
+      "selected_on": "response_mse",
+      "target": "plate_mean",
+      "metric": "response_mse",
+      "baseline": 0.0006169973179992744,
+      "cwrl": 0.0006222204449821879,
+      "difference": 5.2231269829133665e-06,
+      "drug_bootstrap_ci95": [
+        -4.5021801476605535e-06,
+        1.576104388590438e-05
+      ],
+      "drugs_cwrl_better": 33,
+      "fold_seed_pairs_cwrl_better": 4,
+      "fold_differences": {
+        "1": 2.5008104561842037e-08,
+        "2": 1.137229622129278e-06,
+        "3": 9.23224918854734e-06,
+        "4": 5.528533763840403e-06,
+        "5": 1.0468696860631002e-05
+      }
+    },
+    {
+      "selected_on": "response_mse",
+      "target": "plate_mean",
+      "metric": "residual_mse",
+      "baseline": 0.0002627865887271382,
+      "cwrl": 0.0002645846426205013,
+      "difference": 1.7980538933630387e-06,
+      "drug_bootstrap_ci95": [
+        -1.3368838798869385e-06,
+        6.478340105302858e-06
+      ],
+      "drugs_cwrl_better": 53,
+      "fold_seed_pairs_cwrl_better": 5,
+      "fold_differences": {
+        "1": -2.4828899002290943e-07,
+        "2": 1.1407684181457442e-06,
+        "3": 5.228232271691559e-06,
+        "4": 2.400255445472637e-06,
+        "5": 3.954827897595589e-07
+      }
+    },
+    {
+      "selected_on": "response_mse",
+      "target": "plate_mean",
+      "metric": "g2m_mse",
+      "baseline": 0.000480570235195304,
+      "cwrl": 0.0004884045379669183,
+      "difference": 7.83430277161442e-06,
+      "drug_bootstrap_ci95": [
+        -1.910432590599893e-05,
+        3.429535540817596e-05
+      ],
+      "drugs_cwrl_better": 45,
+      "fold_seed_pairs_cwrl_better": 9,
+      "fold_differences": {
+        "1": -6.73928953530553e-05,
+        "2": 4.0997595836719066e-07,
+        "3": 2.2804300801669218e-05,
+        "4": 8.808581767146261e-05,
+        "5": -5.434017886593076e-06
+      }
+    },
+    {
+      "selected_on": "residual_mse",
+      "target": "plate6",
+      "metric": "response_mse",
+      "baseline": 0.0016195428530241412,
+      "cwrl": 0.003756382275667498,
+      "difference": 0.0021368394226433554,
+      "drug_bootstrap_ci95": [
+        0.001477008764759504,
+        0.00285019090365914
+      ],
+      "drugs_cwrl_better": 25,
+      "fold_seed_pairs_cwrl_better": 5,
+      "fold_differences": {
+        "1": 0.004533226156541914,
+        "2": 0.005196868229592055,
+        "3": 0.0008428572680139424,
+        "4": 6.782339748991817e-05,
+        "5": -7.287890292462655e-05
+      }
+    },
+    {
+      "selected_on": "residual_mse",
+      "target": "plate6",
+      "metric": "residual_mse",
+      "baseline": 0.00041979039382026033,
+      "cwrl": 0.0004247646987399397,
+      "difference": 4.974304919679322e-06,
+      "drug_bootstrap_ci95": [
+        -6.907743175599931e-07,
+        1.3733775062490232e-05
+      ],
+      "drugs_cwrl_better": 42,
+      "fold_seed_pairs_cwrl_better": 5,
+      "fold_differences": {
+        "1": 1.554107017766096e-06,
+        "2": 1.6385443782303132e-06,
+        "3": 1.4493974863159412e-05,
+        "4": 6.469059020705657e-06,
+        "5": 4.792578962493404e-07
+      }
+    },
+    {
+      "selected_on": "residual_mse",
+      "target": "plate6",
+      "metric": "g2m_mse",
+      "baseline": 0.0008606420204624227,
+      "cwrl": 0.001195308315697298,
+      "difference": 0.0003346662952348752,
+      "drug_bootstrap_ci95": [
+        0.00013575933584666311,
+        0.0005885888488824383
+      ],
+      "drugs_cwrl_better": 31,
+      "fold_seed_pairs_cwrl_better": 4,
+      "fold_differences": {
+        "1": 0.0010019304492998983,
+        "2": 0.000501185554241059,
+        "3": -4.429359723233798e-05,
+        "4": 0.00022411509289349053,
+        "5": -2.8732262931212215e-05
+      }
+    },
+    {
+      "selected_on": "residual_mse",
+      "target": "plate14",
+      "metric": "response_mse",
+      "baseline": 0.001434566873659922,
+      "cwrl": 0.0035672140993418975,
+      "difference": 0.0021326472256819767,
+      "drug_bootstrap_ci95": [
+        0.001472031248043785,
+        0.0028478740774478366
+      ],
+      "drugs_cwrl_better": 28,
+      "fold_seed_pairs_cwrl_better": 4,
+      "fold_differences": {
+        "1": 0.004540622065848621,
+        "2": 0.005189285971011901,
+        "3": 0.0008499298092557869,
+        "4": 5.168888489143894e-05,
+        "5": -8.500937083563596e-05
+      }
+    },
+    {
+      "selected_on": "residual_mse",
+      "target": "plate14",
+      "metric": "residual_mse",
+      "baseline": 0.00035120044585774783,
+      "cwrl": 0.0003564088387168772,
+      "difference": 5.208392859129438e-06,
+      "drug_bootstrap_ci95": [
+        -9.653115062355157e-07,
+        1.499259303937376e-05
+      ],
+      "drugs_cwrl_better": 47,
+      "fold_seed_pairs_cwrl_better": 6,
+      "fold_differences": {
+        "1": -7.053425641762973e-07,
+        "2": 2.4051880341415357e-06,
+        "3": 1.578191407596725e-05,
+        "4": 7.902330253273247e-06,
+        "5": 4.0506792073656665e-07
+      }
+    },
+    {
+      "selected_on": "residual_mse",
+      "target": "plate14",
+      "metric": "g2m_mse",
+      "baseline": 0.0004985428692525087,
+      "cwrl": 0.0008080385938641393,
+      "difference": 0.0003094957246116308,
+      "drug_bootstrap_ci95": [
+        0.00011536822978880395,
+        0.0005657754832348518
+      ],
+      "drugs_cwrl_better": 34,
+      "fold_seed_pairs_cwrl_better": 5,
+      "fold_differences": {
+        "1": 0.0010308576733733755,
+        "2": 0.00043628076079920374,
+        "3": 4.844052499832111e-05,
+        "4": 0.00010281177061475127,
+        "5": -9.20458751352271e-05
+      }
+    },
+    {
+      "selected_on": "residual_mse",
+      "target": "plate_mean",
+      "metric": "response_mse",
+      "baseline": 0.0013503904558853609,
+      "cwrl": 0.0034851337953739807,
+      "difference": 0.00213474333948862,
+      "drug_bootstrap_ci95": [
+        0.0014745263701528442,
+        0.0028487389640881465
+      ],
+      "drugs_cwrl_better": 25,
+      "fold_seed_pairs_cwrl_better": 5,
+      "fold_differences": {
+        "1": 0.004536924155616904,
+        "2": 0.005193077122257501,
+        "3": 0.0008463935406772386,
+        "4": 5.9756145530723454e-05,
+        "5": -7.894413364637237e-05
+      }
+    },
+    {
+      "selected_on": "residual_mse",
+      "target": "plate_mean",
+      "metric": "residual_mse",
+      "baseline": 0.0002596792190109465,
+      "cwrl": 0.0002647705679261522,
+      "difference": 5.091348915205645e-06,
+      "drug_bootstrap_ci95": [
+        -7.958800140724998e-07,
+        1.4348962017817376e-05
+      ],
+      "drugs_cwrl_better": 42,
+      "fold_seed_pairs_cwrl_better": 5,
+      "fold_differences": {
+        "1": 4.2438184384974256e-07,
+        "2": 2.0218660785375462e-06,
+        "3": 1.513794485250847e-05,
+        "4": 7.185700253518131e-06,
+        "5": 4.421572494148062e-07
+      }
+    },
+    {
+      "selected_on": "residual_mse",
+      "target": "plate_mean",
+      "metric": "g2m_mse",
+      "baseline": 0.0005118611437000842,
+      "cwrl": 0.0008339421585771806,
+      "difference": 0.00032208101487709646,
+      "drug_bootstrap_ci95": [
+        0.0001283636639398679,
+        0.0005740083297430193
+      ],
+      "drugs_cwrl_better": 34,
+      "fold_seed_pairs_cwrl_better": 4,
+      "fold_differences": {
+        "1": 0.0010163940961846446,
+        "2": 0.00046873315949868123,
+        "3": 2.0734715099822224e-06,
+        "4": 0.00016346341822339266,
+        "5": -6.038907580390244e-05
+      }
+    }
+  ]
+}
