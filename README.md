@@ -34,6 +34,7 @@ The prediction question is how a drug at a given dose changes gene expression in
 | `cwrl/train.py` | Trains both models from scratch, logs optimizer losses each step and train and validation metrics each epoch, and saves final checkpoints. |
 | `cwrl/sync_metrics.py` | Sends completed metric histories to the W&B project named on the command line. |
 | `cwrl/evaluate_cv.py` | Scores the two validation-selected checkpoints on each outer fold and aggregates scores by drug. |
+| `cwrl/export_run_predictions.py` | Writes one signed validation prediction table per model run. |
 | `cwrl/export.py` | Exports held-out predictions, plate observations, signed errors, and per-drug–dose metrics. |
 | `examples/plot_condition.R` | Plots observed versus predicted values for a drug, dose, and cell line. |
 
@@ -131,3 +132,14 @@ python -m cwrl.evaluate_cv --inputs input --store runs/aggregates.sqlite \
 ```
 
 The evaluator verifies the split and checkpoint epoch against the saved history before scoring. Each drug is evaluated in exactly one outer fold. Scores are averaged across seeds within drug before averaging across drugs. Positive CWRL-minus-Baseline MSE differences favor Baseline. The paired drug bootstrap describes variation across drugs conditional on the fitted folds. This is an internal robustness comparison of settings developed on the same drug panel.
+
+### Per-run signed predictions
+
+Use the prediction-only exporter after training to keep one Parquet file per model run. It reads the saved checkpoint or checkpoints, scores only the run's internal validation drug split, and writes one row per drug, dose, cell line, and gene. The table contains signed predictions and the checkpoint-selection rule, with no observed response columns. Each Parquet row group is one drug, dose, and cell line. Use column filters when reading a large file.
+
+```sh
+python -m cwrl.export_run_predictions --inputs input --store runs/aggregates.sqlite \
+  --out runs/validation-predictions --runs runs/drug-cv-v1/fold-1-seed-42
+```
+
+A positive prediction indicates higher expression relative to the matched DMSO control. A negative prediction indicates lower expression. The units are changes in mean single-cell `log1p(CP10K)`. When a run has two saved checkpoints, the output gives a separate prediction column for each selection criterion.
