@@ -73,6 +73,15 @@ def run(args):
                     for model, arrays in predictions.items():
                         prediction = arrays[("response", "residual").index(kind)][i]
                         cols[f"{model}_minus_{plate}_{kind}__{line_id}"] = pa.array(prediction - truth[i])
+        # Per-gene errors average across the matched cell lines within this drug and dose.
+        for p, plate in enumerate(PLATES):
+            for model, (full, specific) in predictions.items():
+                for kind, predicted, truth in (("response", full, response[p]),
+                                               ("residual", specific, residual[p])):
+                    error = predicted.astype(np.float64) - truth
+                    prefix = f"{model}_vs_{plate}_{kind}"
+                    cols[f"{prefix}_mse"] = pa.array(np.mean(error**2, axis=0))
+                    cols[f"{prefix}_mae"] = pa.array(np.mean(np.abs(error), axis=0))
         table = pa.table(cols)
         pq.write_table(table, args.out / file, compression="zstd",
                        use_dictionary=["ensembl_id", "gene_symbol"], use_byte_stream_split=True)
