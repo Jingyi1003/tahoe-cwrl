@@ -36,6 +36,8 @@ The prediction question is how a drug at a given dose changes gene expression in
 | `cwrl/evaluate_cv.py` | Scores the two validation-selected checkpoints on each outer fold and aggregates scores by drug. |
 | `cwrl/export_run_predictions.py` | Writes one signed validation prediction table per model run. |
 | `cwrl/export.py` | Exports held-out predictions, plate observations, signed errors, and per-drug–dose metrics. |
+| `analysis/` | Baselines, control-offset diagnostics, seed and power analysis, CWRL-direction interpretation, figures, and the scripts behind the seed and early-stopping tables. See [Workshop analyses](#workshop-analyses). |
+| `analysis/legacy/` | Scripts behind `results/legacy/`, kept verbatim. They need the earlier `cwrl.train_full` module and do not run from this checkout. |
 | `examples/plot_condition.R` | Plots observed versus predicted values for a drug, dose, and cell line. |
 
 ## Environment
@@ -143,3 +145,24 @@ python -m cwrl.export_run_predictions --inputs input --store runs/aggregates.sql
 ```
 
 A positive prediction indicates higher expression relative to the matched DMSO control. A negative prediction indicates lower expression. The units are changes in mean single-cell `log1p(CP10K)`. When a run has two saved checkpoints, the output gives a separate prediction column for each selection criterion.
+
+## Workshop analyses
+
+These scripts read a low-memory cache of paired responses, one array per drug–dose group, so they also run on a laptop. Build the cache once, then run the analyses from the repository root.
+
+```sh
+python -m analysis.groups --store runs/aggregates.sqlite --inputs input --out runs/groups
+python -m analysis.baselines --groups runs/groups --splits results/drug_cv_splits.json --inputs input --out results/analysis
+python -m analysis.control_offsets --groups runs/groups --splits results/drug_cv_splits.json --out results/analysis
+python -m analysis.drug_signal --groups runs/groups --offsets_dir results/analysis --inputs input --out results/analysis
+python -m analysis.directions --groups runs/groups --offsets_dir results/analysis --inputs input \
+  --gmt /path/to/h.all.v2025.1.Hs.symbols.gmt --out results/analysis
+python -m analysis.seed_power --out results/analysis
+python -m analysis.figures --analysis results/analysis --out figures
+```
+
+`analysis.groups` applies the same pairing, thresholds and DMSO subtraction as `cwrl.model.load_conditions`. The baselines are fitted on each fold's train drugs only, the drugs the neural models update on, and are scored with the definitions in `cwrl.evaluate_cv`.
+
+One thing to keep in mind when reading any of these comparisons. Every treated condition of a cell line on a plate subtracts the same pooled DMSO mean, so noise in that control estimate is shared by all drugs on the plate, test drugs included. `analysis.control_offsets` shows that a cell-line offset estimated on the same plate lowers test residual MSE by about a third, while the same offset estimated on the other plate barely helps. Same-plate scores therefore reward learning this shared control term. The `config/cross-plate-v1` runs train and select on one plate, so their score on the other plate is free of it.
+
+The early-stopping and seed tables in `results/` come from `analysis.evaluate_seeds`, `analysis.evaluate_early_stopping` and `analysis.aggregate_early_stopping`. Rebuilding `early_stopping_five_seeds.csv` from the per-seed outputs reproduces the committed file byte for byte, and the JSON summary agrees to floating-point rounding.

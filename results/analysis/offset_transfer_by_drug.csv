@@ -1,0 +1,753 @@
+fold,drug,offset_from,target,residual_mse
+1,Amsacrine,none,plate6,0.0006393190059770768
+1,Amsacrine,none,plate14,0.000323657828205139
+1,Amsacrine,plate6,plate6,0.000416582234121117
+1,Amsacrine,plate6,plate14,0.0003122052064395286
+1,Amsacrine,plate14,plate6,0.0005445796810806178
+1,Amsacrine,plate14,plate14,0.00017456277314118168
+1,Amsacrine,plate_mean,plate6,0.00044986971775962424
+1,Amsacrine,plate_mean,plate14,0.00021267274994911224
+1,Artesunate,none,plate6,0.000390721686696831
+1,Artesunate,none,plate14,0.00037395194185932363
+1,Artesunate,plate6,plate6,0.0002089914279839541
+1,Artesunate,plate6,plate14,0.0002763852843309111
+1,Artesunate,plate14,plate6,0.00036750385108205036
+1,Artesunate,plate14,plate14,0.00022561210895058635
+1,Artesunate,plate_mean,plate6,0.0002575363996917594
+1,Artesunate,plate_mean,plate14,0.00022028745679950594
+1,Berbamine,none,plate6,0.00033151167795059236
+1,Berbamine,none,plate14,0.0003354415850707602
+1,Berbamine,plate6,plate6,0.0001903936655420058
+1,Berbamine,plate6,plate14,0.00037171091501576214
+1,Berbamine,plate14,plate6,0.0003361048926359178
+1,Berbamine,plate14,plate14,0.00018756862256018504
+1,Berbamine,plate_mean,plate6,0.00021702126354328745
+1,Berbamine,plate_mean,plate14,0.0002334117532422993
+1,Berberine (chloride hydrate),none,plate6,0.00031841728387360223
+1,Berberine (chloride hydrate),none,plate14,0.00031676401172579495
+1,Berberine (chloride hydrate),plate6,plate6,0.000232449591062093
+1,Berberine (chloride hydrate),plate6,plate14,0.00034593663627958244
+1,Berberine (chloride hydrate),plate14,plate6,0.0004111487536911547
+1,Berberine (chloride hydrate),plate14,plate14,0.00015819615209139865
+1,Berberine (chloride hydrate),plate_mean,plate6,0.00027557115683094944
+1,Berberine (chloride hydrate),plate_mean,plate14,0.00020583837863981586
+1,Bimatoprost,none,plate6,0.0003880965149804462
+1,Bimatoprost,none,plate14,0.0003526738154301491
+1,Bimatoprost,plate6,plate6,0.000192560959891843
+1,Bimatoprost,plate6,plate14,0.0003805322391418299
+1,Bimatoprost,plate14,plate6,0.00038216366858293476
+1,Bimatoprost,plate14,plate14,0.0001826681734857467
+1,Bimatoprost,plate_mean,plate6,0.00024113429869171437
+1,Bimatoprost,plate_mean,plate14,0.00023537219076811392
+1,Clotrimazole,none,plate6,0.0003393740348287676
+1,Clotrimazole,none,plate14,0.00022777081371461706
+1,Clotrimazole,plate6,plate6,0.0001566918784144334
+1,Clotrimazole,plate6,plate14,0.00024708756996305006
+1,Clotrimazole,plate14,plate6,0.0003059391189307468
+1,Clotrimazole,plate14,plate14,0.00012096597568139687
+1,Clotrimazole,plate_mean,plate6,0.00020060425883134718
+1,Clotrimazole,plate_mean,plate14,0.0001533155329809806
+1,Fluvoxamine (maleate),none,plate6,0.0004301147895459599
+1,Fluvoxamine (maleate),none,plate14,0.00032047996747234576
+1,Fluvoxamine (maleate),plate6,plate6,0.00021279549931858078
+1,Fluvoxamine (maleate),plate6,plate14,0.00030707639808230544
+1,Fluvoxamine (maleate),plate14,plate6,0.00042466983718432113
+1,Fluvoxamine (maleate),plate14,plate14,0.00015144545875831933
+1,Fluvoxamine (maleate),plate_mean,plate6,0.00027250465270577654
+1,Fluvoxamine (maleate),plate_mean,plate14,0.00018303291287463777
+1,Furosemide,none,plate6,0.0002528596431549846
+1,Furosemide,none,plate14,0.00021532400424044057
+1,Furosemide,plate6,plate6,0.00015212450364918183
+1,Furosemide,plate6,plate14,0.00030161341074172546
+1,Furosemide,plate14,plate6,0.0002595548582763307
+1,Furosemide,plate14,plate14,0.00014471097488009716
+1,Furosemide,plate_mean,plate6,0.00017512844112151343
+1,Furosemide,plate_mean,plate14,0.00019245095296966825
+1,Idarubicin (hydrochloride),none,plate6,0.0032613619212983
+1,Idarubicin (hydrochloride),none,plate14,0.0025442606393132248
+1,Idarubicin (hydrochloride),plate6,plate6,0.0028050475731724
+1,Idarubicin (hydrochloride),plate6,plate14,0.002302667845537996
+1,Idarubicin (hydrochloride),plate14,plate6,0.0030628785253688537
+1,Idarubicin (hydrochloride),plate14,plate14,0.002181204476347125
+1,Idarubicin (hydrochloride),plate_mean,plate6,0.0028877350337249514
+1,Idarubicin (hydrochloride),plate_mean,plate14,0.0021957081453968866
+1,Larotrectinib,none,plate6,0.0003832090877306348
+1,Larotrectinib,none,plate14,0.0002501568994445507
+1,Larotrectinib,plate6,plate6,0.0002897115757684959
+1,Larotrectinib,plate6,plate14,0.00023296928740527086
+1,Larotrectinib,plate14,plate6,0.0003694624201255782
+1,Larotrectinib,plate14,plate14,0.00010438734264069138
+1,Larotrectinib,plate_mean,plate6,0.000298875758105794
+1,Larotrectinib,plate_mean,plate14,0.00013796707518173818
+1,Lenalidomide (hemihydrate),none,plate6,0.00031737549807726823
+1,Lenalidomide (hemihydrate),none,plate14,0.0002882956814928119
+1,Lenalidomide (hemihydrate),plate6,plate6,0.00017251326385380123
+1,Lenalidomide (hemihydrate),plate6,plate14,0.0002634254050102391
+1,Lenalidomide (hemihydrate),plate14,plate6,0.0002730931402190618
+1,Lenalidomide (hemihydrate),plate14,plate14,0.0001312887866432388
+1,Lenalidomide (hemihydrate),plate_mean,plate6,0.00019209196219518857
+1,Lenalidomide (hemihydrate),plate_mean,plate14,0.000166645855985496
+1,Lidocaine (hydrochloride),none,plate6,0.000566263237242603
+1,Lidocaine (hydrochloride),none,plate14,0.00032029956339434443
+1,Lidocaine (hydrochloride),plate6,plate6,0.00034736959542178717
+1,Lidocaine (hydrochloride),plate6,plate14,0.00034710431587173517
+1,Lidocaine (hydrochloride),plate14,plate6,0.0004701898835618931
+1,Lidocaine (hydrochloride),plate14,plate14,0.00017490491659407506
+1,Lidocaine (hydrochloride),plate_mean,plate6,0.00037806849965059706
+1,Lidocaine (hydrochloride),plate_mean,plate14,0.00023029337639166213
+1,Megestrol,none,plate6,0.0003101577413766312
+1,Megestrol,none,plate14,0.0002454657300494673
+1,Megestrol,plate6,plate6,0.00016372399182823158
+1,Megestrol,plate6,plate14,0.00024230582726674665
+1,Megestrol,plate14,plate6,0.00028106127859323543
+1,Megestrol,plate14,plate14,9.901722787012601e-05
+1,Megestrol,plate_mean,plate6,0.0001916813953694905
+1,Megestrol,plate_mean,plate14,0.00013995028772719338
+1,Riluzole hydrochloride,none,plate6,0.0003284006423800732
+1,Riluzole hydrochloride,none,plate14,0.00033711440182798865
+1,Riluzole hydrochloride,plate6,plate6,0.0001553670978710705
+1,Riluzole hydrochloride,plate6,plate14,0.00037404586563636905
+1,Riluzole hydrochloride,plate14,plate6,0.00032860653046590526
+1,Riluzole hydrochloride,plate14,plate14,0.00017543299417214296
+1,Riluzole hydrochloride,plate_mean,plate6,0.0001957587986228134
+1,Riluzole hydrochloride,plate_mean,plate14,0.00022851141435858134
+1,Ritonavir,none,plate6,0.00044948970122399854
+1,Ritonavir,none,plate14,0.00033751872308593095
+1,Ritonavir,plate6,plate6,0.00027006370006219053
+1,Ritonavir,plate6,plate14,0.0003723775795904005
+1,Ritonavir,plate14,plate6,0.00041598978973459973
+1,Ritonavir,plate14,plate14,0.00016988050751154648
+1,Ritonavir,plate_mean,plate6,0.0002967987293527205
+1,Ritonavir,plate_mean,plate14,0.00022490102800529893
+1,Salicylic acid,none,plate6,0.00043410771960193656
+1,Salicylic acid,none,plate14,0.0002031772261964307
+1,Salicylic acid,plate6,plate6,0.0002345345222939332
+1,Salicylic acid,plate6,plate14,0.0002128262990989766
+1,Salicylic acid,plate14,plate6,0.000395035045948263
+1,Salicylic acid,plate14,plate14,9.773199735424934e-05
+1,Salicylic acid,plate_mean,plate6,0.0002840735442798554
+1,Salicylic acid,plate_mean,plate14,0.0001245679083853702
+1,Temsirolimus,none,plate6,0.0004797674666131418
+1,Temsirolimus,none,plate14,0.00033969605722823973
+1,Temsirolimus,plate6,plate6,0.00024349864569925893
+1,Temsirolimus,plate6,plate14,0.0003145736686101594
+1,Temsirolimus,plate14,plate6,0.00043276771335774123
+1,Temsirolimus,plate14,plate14,0.00013773330295045426
+1,Temsirolimus,plate_mean,plate6,0.0002919051639828253
+1,Temsirolimus,plate_mean,plate14,0.00017992547023463226
+1,Trifluridine,none,plate6,0.00038697712990186264
+1,Trifluridine,none,plate14,0.0003337725439665887
+1,Trifluridine,plate6,plate6,0.00021816190371045884
+1,Trifluridine,plate6,plate14,0.000380867737209914
+1,Trifluridine,plate14,plate6,0.0003846142866142598
+1,Trifluridine,plate14,plate14,0.00019235527547396564
+1,Trifluridine,plate_mean,plate6,0.0002551600796166847
+1,Trifluridine,plate_mean,plate14,0.0002403834907962654
+1,Tucidinostat,none,plate6,0.0015000786518830813
+1,Tucidinostat,none,plate14,0.00043928722349056043
+1,Tucidinostat,plate6,plate6,0.0011850915661336771
+1,Tucidinostat,plate6,plate14,0.000447978555235663
+1,Tucidinostat,plate14,plate6,0.0014001219179958003
+1,Tucidinostat,plate14,plate14,0.0002490064206942521
+1,Tucidinostat,plate_mean,plate6,0.0012463787265190659
+1,Tucidinostat,plate_mean,plate14,0.00030226447241928317
+2,8-Hydroxyquinoline,none,plate6,0.0002923097085730942
+2,8-Hydroxyquinoline,none,plate14,0.0003651034080047673
+2,8-Hydroxyquinoline,plate6,plate6,0.00019259366816348823
+2,8-Hydroxyquinoline,plate6,plate14,0.00045741371023162145
+2,8-Hydroxyquinoline,plate14,plate6,0.00033073890831714965
+2,8-Hydroxyquinoline,plate14,plate14,0.0002252110118591717
+2,8-Hydroxyquinoline,plate_mean,plate6,0.00021460442951154148
+2,8-Hydroxyquinoline,plate_mean,plate14,0.00029425050231661937
+2,Acetohexamide,none,plate6,0.0003350789196018792
+2,Acetohexamide,none,plate14,0.0002436383164525517
+2,Acetohexamide,plate6,plate6,0.00015958057386063863
+2,Acetohexamide,plate6,plate14,0.00030967485474567963
+2,Acetohexamide,plate14,plate6,0.0003005687277832272
+2,Acetohexamide,plate14,plate14,0.0001385701774190522
+2,Acetohexamide,plate_mean,plate6,0.00019845801877866663
+2,Acetohexamide,plate_mean,plate14,0.0001925058840390997
+2,Allantoin,none,plate6,0.0003399883840225238
+2,Allantoin,none,plate14,0.00040934952162845906
+2,Allantoin,plate6,plate6,0.0002062677675656555
+2,Allantoin,plate6,plate14,0.00047819642847821126
+2,Allantoin,plate14,plate6,0.00036798129973455274
+2,Allantoin,plate14,plate14,0.00024609236277277704
+2,Allantoin,plate_mean,plate6,0.00024006267492132662
+2,Allantoin,plate_mean,plate14,0.0003150825368967167
+2,Almonertinib (hydrochloride),none,plate6,0.00035025403729721234
+2,Almonertinib (hydrochloride),none,plate14,0.00034476847274883283
+2,Almonertinib (hydrochloride),plate6,plate6,0.00020323356211092634
+2,Almonertinib (hydrochloride),plate6,plate14,0.0002480313253361197
+2,Almonertinib (hydrochloride),plate14,plate6,0.00031344234952718854
+2,Almonertinib (hydrochloride),plate14,plate14,0.00016792855983680994
+2,Almonertinib (hydrochloride),plate_mean,plate6,0.00022672132377579097
+2,Almonertinib (hydrochloride),plate_mean,plate14,0.00017636331054319857
+2,Baicalin,none,plate6,0.00028857021510558366
+2,Baicalin,none,plate14,0.00032637219542930654
+2,Baicalin,plate6,plate6,0.00013754764494497253
+2,Baicalin,plate6,plate14,0.00033748939094817255
+2,Baicalin,plate14,plate6,0.00032305383755920224
+2,Baicalin,plate14,plate14,0.00016017415230565522
+2,Baicalin,plate_mean,plate6,0.0001832388825233099
+2,Baicalin,plate_mean,plate14,0.00020176991289813667
+2,Balsalazide (sodium hydrate),none,plate6,0.00029827511400179837
+2,Balsalazide (sodium hydrate),none,plate14,0.00029877779364437663
+2,Balsalazide (sodium hydrate),plate6,plate6,0.00021977776288431927
+2,Balsalazide (sodium hydrate),plate6,plate14,0.00036703257798804186
+2,Balsalazide (sodium hydrate),plate14,plate6,0.00037697956689227287
+2,Balsalazide (sodium hydrate),plate14,plate14,0.00016600802449609175
+2,Balsalazide (sodium hydrate),plate_mean,plate6,0.00025131680615951877
+2,Balsalazide (sodium hydrate),plate_mean,plate14,0.0002194584425132895
+2,Bergenin,none,plate6,0.000243935385131876
+2,Bergenin,none,plate14,0.00027367953807029376
+2,Bergenin,plate6,plate6,0.00011391762792088685
+2,Bergenin,plate6,plate14,0.00022150211980039554
+2,Bergenin,plate14,plate6,0.00023226701591134795
+2,Bergenin,plate14,plate14,0.00012450734565094956
+2,Bergenin,plate_mean,plate6,0.0001414756898728509
+2,Bergenin,plate_mean,plate14,0.00014138810068240647
+2,Chlorhexidine (diacetate),none,plate6,0.00045906372800048824
+2,Chlorhexidine (diacetate),none,plate14,0.00039750253115484037
+2,Chlorhexidine (diacetate),plate6,plate6,0.000268772810330583
+2,Chlorhexidine (diacetate),plate6,plate14,0.000424194720336367
+2,Chlorhexidine (diacetate),plate14,plate6,0.0004489358230358496
+2,Chlorhexidine (diacetate),plate14,plate14,0.00023896906459349845
+2,Chlorhexidine (diacetate),plate_mean,plate6,0.0003117924579544392
+2,Chlorhexidine (diacetate),plate_mean,plate14,0.00028452003373615506
+2,Demeclocycline,none,plate6,0.0002140090432897407
+2,Demeclocycline,none,plate14,0.00023345732747264583
+2,Demeclocycline,plate6,plate6,0.0002958888111958516
+2,Demeclocycline,plate6,plate14,0.00027091000083829565
+2,Demeclocycline,plate14,plate6,0.00037248329870349033
+2,Demeclocycline,plate14,plate14,0.00011386051956059971
+2,Demeclocycline,plate_mean,plate6,0.0003025694229064047
+2,Demeclocycline,plate_mean,plate14,0.00016076862815618138
+2,Docetaxel,none,plate6,0.0003995804591260812
+2,Docetaxel,none,plate14,0.00029769581916456826
+2,Docetaxel,plate6,plate6,0.00022980862935996182
+2,Docetaxel,plate6,plate14,0.0003551525177944167
+2,Docetaxel,plate14,plate6,0.0003480696113433076
+2,Docetaxel,plate14,plate14,0.00019242688510181044
+2,Docetaxel,plate_mean,plate6,0.0002573224883083683
+2,Docetaxel,plate_mean,plate14,0.00024217306940484736
+2,Isocorydine,none,plate6,0.00031574756026138943
+2,Isocorydine,none,plate14,0.0003817456709515112
+2,Isocorydine,plate6,plate6,0.0002450757472791741
+2,Isocorydine,plate6,plate14,0.00033943718525626546
+2,Isocorydine,plate14,plate6,0.00038440405356969846
+2,Isocorydine,plate14,plate14,0.0002223634852350194
+2,Isocorydine,plate_mean,plate6,0.00026767804169565917
+2,Isocorydine,plate_mean,plate14,0.0002338384765168649
+2,Norepinephrine (hydrochloride),none,plate6,0.0003613739464162394
+2,Norepinephrine (hydrochloride),none,plate14,0.0002600882678516215
+2,Norepinephrine (hydrochloride),plate6,plate6,0.0001634493935252444
+2,Norepinephrine (hydrochloride),plate6,plate14,0.00030761547226255953
+2,Norepinephrine (hydrochloride),plate14,plate6,0.0003012011775520827
+2,Norepinephrine (hydrochloride),plate14,plate14,0.00013330039864603192
+2,Norepinephrine (hydrochloride),plate_mean,plate6,0.00020070865349539735
+2,Norepinephrine (hydrochloride),plate_mean,plate14,0.00018884130341102921
+2,Pasireotide (acetate),none,plate6,0.0003151441577493041
+2,Pasireotide (acetate),none,plate14,0.00044206958077455384
+2,Pasireotide (acetate),plate6,plate6,0.0001758888079035615
+2,Pasireotide (acetate),plate6,plate14,0.00036018152789034163
+2,Pasireotide (acetate),plate14,plate6,0.0003330407120359621
+2,Pasireotide (acetate),plate14,plate14,0.00021371601281189076
+2,Pasireotide (acetate),plate_mean,plate6,0.00020740290124098432
+2,Pasireotide (acetate),plate_mean,plate14,0.00023988691162233895
+2,Relugolix,none,plate6,0.0002014786783732063
+2,Relugolix,none,plate14,0.00021663307031974385
+2,Relugolix,plate6,plate6,0.00018490743768714577
+2,Relugolix,plate6,plate14,0.00023705413441636538
+2,Relugolix,plate14,plate6,0.0002442186436576394
+2,Relugolix,plate14,plate14,0.00011714238182169224
+2,Relugolix,plate_mean,plate6,0.00018294640862912632
+2,Relugolix,plate_mean,plate14,0.0001454816260757625
+2,Resveratrol,none,plate6,0.00034327309398335414
+2,Resveratrol,none,plate14,0.0003470668738107526
+2,Resveratrol,plate6,plate6,0.0001348018183782545
+2,Resveratrol,plate6,plate14,0.00029874542465691315
+2,Resveratrol,plate14,plate6,0.00028038295557015526
+2,Resveratrol,plate14,plate14,0.0001731592049535336
+2,Resveratrol,plate_mean,plate6,0.00017597575493093857
+2,Resveratrol,plate_mean,plate14,0.000204335682761957
+2,Retinoic acid,none,plate6,0.0004619731857424156
+2,Retinoic acid,none,plate14,0.00035591951115780825
+2,Retinoic acid,plate6,plate6,0.0002808152969938394
+2,Retinoic acid,plate6,plate14,0.0003101344394207194
+2,Retinoic acid,plate14,plate6,0.0004632122570001584
+2,Retinoic acid,plate14,plate14,0.00016943386964164676
+2,Retinoic acid,plate_mean,plate6,0.0003249519182682219
+2,Retinoic acid,plate_mean,plate14,0.0001927222958024057
+2,S-Adenosyl-L-methionine (disulfate tosylate),none,plate6,0.00039718677990268844
+2,S-Adenosyl-L-methionine (disulfate tosylate),none,plate14,0.00033060101520914663
+2,S-Adenosyl-L-methionine (disulfate tosylate),plate6,plate6,0.0001882251065738627
+2,S-Adenosyl-L-methionine (disulfate tosylate),plate6,plate14,0.00031290071206693505
+2,S-Adenosyl-L-methionine (disulfate tosylate),plate14,plate6,0.0003916564152199924
+2,S-Adenosyl-L-methionine (disulfate tosylate),plate14,plate14,0.00014895011420893174
+2,S-Adenosyl-L-methionine (disulfate tosylate),plate_mean,plate6,0.0002428789021681502
+2,S-Adenosyl-L-methionine (disulfate tosylate),plate_mean,plate14,0.00018386355440915605
+2,Sulfisoxazole,none,plate6,0.00034524413948553985
+2,Sulfisoxazole,none,plate14,0.00024830360609145584
+2,Sulfisoxazole,plate6,plate6,0.00013245217940385863
+2,Sulfisoxazole,plate6,plate14,0.00021871887429389324
+2,Sulfisoxazole,plate14,plate6,0.0002835866390889141
+2,Sulfisoxazole,plate14,plate14,9.947159657203679e-05
+2,Sulfisoxazole,plate_mean,plate6,0.0001764027772031202
+2,Sulfisoxazole,plate_mean,plate14,0.00012747860338969865
+2,Triamcinolone,none,plate6,0.0007404501624876512
+2,Triamcinolone,none,plate14,0.00040665479409588676
+2,Triamcinolone,plate6,plate6,0.0004959864256965527
+2,Triamcinolone,plate6,plate14,0.00029452609049764137
+2,Triamcinolone,plate14,plate6,0.0006466297473689357
+2,Triamcinolone,plate14,plate14,0.00020930172380086598
+2,Triamcinolone,plate_mean,plate6,0.0005396914544894778
+2,Triamcinolone,plate_mean,plate14,0.00022029727510598746
+3,Adenine,none,plate6,0.00023889614971859535
+3,Adenine,none,plate14,0.00029785636845937774
+3,Adenine,plate6,plate6,0.00019988496001326355
+3,Adenine,plate6,plate14,0.0003357992570860429
+3,Adenine,plate14,plate6,0.00027654754946218087
+3,Adenine,plate14,plate14,0.00018405868446723432
+3,Adenine,plate_mean,plate6,0.0002066267008767996
+3,Adenine,plate_mean,plate14,0.0002283394169157158
+3,Adenosine,none,plate6,0.00036605710218135017
+3,Adenosine,none,plate14,0.0002362445674621673
+3,Adenosine,plate6,plate6,0.0002038798275818841
+3,Adenosine,plate6,plate14,0.0002869248778128877
+3,Adenosine,plate14,plate6,0.0003654130570137549
+3,Adenosine,plate14,plate14,0.0001550272490629478
+3,Adenosine,plate_mean,plate6,0.00025305688843689646
+3,Adenosine,plate_mean,plate14,0.00018938650957699482
+3,Aliskiren,none,plate6,0.00025149904998337055
+3,Aliskiren,none,plate14,0.00021468065206148602
+3,Aliskiren,plate6,plate6,0.00015836926755981296
+3,Aliskiren,plate6,plate14,0.00020487703652538513
+3,Aliskiren,plate14,plate6,0.00024399929456099024
+3,Aliskiren,plate14,plate14,7.973393358023648e-05
+3,Aliskiren,plate_mean,plate6,0.0001695947271994788
+3,Aliskiren,plate_mean,plate14,0.00011071593119188803
+3,Darinaparsin,none,plate6,0.0005095929992839746
+3,Darinaparsin,none,plate14,0.00024608609317710195
+3,Darinaparsin,plate6,plate6,0.0002770836339267324
+3,Darinaparsin,plate6,plate14,0.00025089108883971585
+3,Darinaparsin,plate14,plate6,0.00041536116235855514
+3,Darinaparsin,plate14,plate14,9.967639002072687e-05
+3,Darinaparsin,plate_mean,plate6,0.00031463284428172094
+3,Darinaparsin,plate_mean,plate14,0.00014369418556929854
+3,Diammonium Glycyrrhizinate,none,plate6,0.0003226454772733867
+3,Diammonium Glycyrrhizinate,none,plate14,0.00031983604834634396
+3,Diammonium Glycyrrhizinate,plate6,plate6,0.00013192428845358695
+3,Diammonium Glycyrrhizinate,plate6,plate14,0.0003349522704454721
+3,Diammonium Glycyrrhizinate,plate14,plate6,0.00032634269261179417
+3,Diammonium Glycyrrhizinate,plate14,plate14,0.0001502940271897621
+3,Diammonium Glycyrrhizinate,plate_mean,plate6,0.00018218653325102703
+3,Diammonium Glycyrrhizinate,plate_mean,plate14,0.00019567619153595324
+3,Elagolix sodium,none,plate6,0.00027286219974022443
+3,Elagolix sodium,none,plate14,0.000315530189853865
+3,Elagolix sodium,plate6,plate6,0.00010228724827906513
+3,Elagolix sodium,plate6,plate14,0.00033265539024890037
+3,Elagolix sodium,plate14,plate6,0.0002395335394346106
+3,Elagolix sodium,plate14,plate14,0.00018562449769857873
+3,Elagolix sodium,plate_mean,plate6,0.000139320839995915
+3,Elagolix sodium,plate_mean,plate14,0.0002275503901128166
+3,Gallic acid,none,plate6,0.00021771426483113918
+3,Gallic acid,none,plate14,0.00026628421451899115
+3,Gallic acid,plate6,plate6,0.0001664934417327223
+3,Gallic acid,plate6,plate14,0.00021141425487474557
+3,Gallic acid,plate14,plate6,0.000248170520272337
+3,Gallic acid,plate14,plate14,0.00011356134117889413
+3,Gallic acid,plate_mean,plate6,0.00017574242714160694
+3,Gallic acid,plate_mean,plate14,0.00013089824416589706
+3,Gallic acid (hydrate),none,plate6,0.0004230030128101186
+3,Gallic acid (hydrate),none,plate14,0.00031820841299676103
+3,Gallic acid (hydrate),plate6,plate6,0.00020227618182298764
+3,Gallic acid (hydrate),plate6,plate14,0.0003426411169001891
+3,Gallic acid (hydrate),plate14,plate6,0.0004211285648942973
+3,Gallic acid (hydrate),plate14,plate14,0.00015015283808843076
+3,Gallic acid (hydrate),plate_mean,plate6,0.0002647554160769788
+3,Gallic acid (hydrate),plate_mean,plate14,0.00019945002021264647
+3,Gemfibrozil,none,plate6,0.0004227317407906108
+3,Gemfibrozil,none,plate14,0.0003340500417215716
+3,Gemfibrozil,plate6,plate6,0.00018008651831270486
+3,Gemfibrozil,plate6,plate14,0.00032791608975824026
+3,Gemfibrozil,plate14,plate6,0.00038976004555747387
+3,Gemfibrozil,plate14,plate14,0.00013392184445771215
+3,Gemfibrozil,plate_mean,plate6,0.00023797632465342606
+3,Gemfibrozil,plate_mean,plate14,0.0001839720098263128
+3,Hexylresorcinol,none,plate6,0.0002914644927700593
+3,Hexylresorcinol,none,plate14,0.00034024776614735076
+3,Hexylresorcinol,plate6,plate6,0.00013241471509958246
+3,Hexylresorcinol,plate6,plate14,0.0003105059205196005
+3,Hexylresorcinol,plate14,plate6,0.00032266117719250315
+3,Hexylresorcinol,plate14,plate14,0.00015194953530689892
+3,Hexylresorcinol,plate_mean,plate6,0.0001805909888643793
+3,Hexylresorcinol,plate_mean,plate14,0.00018428077063158607
+3,Palmatine (chloride),none,plate6,0.00035557069436403777
+3,Palmatine (chloride),none,plate14,0.0003521998264311837
+3,Palmatine (chloride),plate6,plate6,0.00018434803304330212
+3,Palmatine (chloride),plate6,plate14,0.0003977566415178258
+3,Palmatine (chloride),plate14,plate6,0.00035249839860866867
+3,Palmatine (chloride),plate14,plate14,0.0001789026873739438
+3,Palmatine (chloride),plate_mean,plate6,0.0002214762585443215
+3,Palmatine (chloride),plate_mean,plate14,0.00024138270716422144
+3,Pentamidine (isethionate),none,plate6,0.0004980607264942076
+3,Pentamidine (isethionate),none,plate14,0.0003867215383191657
+3,Pentamidine (isethionate),plate6,plate6,0.0002753747461018745
+3,Pentamidine (isethionate),plate6,plate14,0.00047603328440123325
+3,Pentamidine (isethionate),plate14,plate6,0.0004652984478567922
+3,Pentamidine (isethionate),plate14,plate14,0.00024955752148362524
+3,Pentamidine (isethionate),plate_mean,plate6,0.0003233896396976701
+3,Pentamidine (isethionate),plate_mean,plate14,0.00031584844566076564
+3,Pyridoxine (hydrochloride),none,plate6,0.00022269267452675463
+3,Pyridoxine (hydrochloride),none,plate14,0.00032033735742261843
+3,Pyridoxine (hydrochloride),plate6,plate6,0.00022626371895423698
+3,Pyridoxine (hydrochloride),plate6,plate14,0.00039690699531613
+3,Pyridoxine (hydrochloride),plate14,plate6,0.0002650371191049758
+3,Pyridoxine (hydrochloride),plate14,plate14,0.00022208506067750877
+3,Pyridoxine (hydrochloride),plate_mean,plate6,0.00021406086516868357
+3,Pyridoxine (hydrochloride),plate_mean,plate14,0.00027790647413589636
+3,Radotinib,none,plate6,0.0005737942938134855
+3,Radotinib,none,plate14,0.000527377652333576
+3,Radotinib,plate6,plate6,0.00034972838391443035
+3,Radotinib,plate6,plate14,0.0004766184829568381
+3,Radotinib,plate14,plate6,0.0005458615352265362
+3,Radotinib,plate14,plate14,0.0003388142557599049
+3,Radotinib,plate_mean,plate6,0.00040084800228881983
+3,Radotinib,plate_mean,plate14,0.0003607694120767075
+3,Ropivacaine (hydrochloride monohydrate),none,plate6,0.0002577073124682354
+3,Ropivacaine (hydrochloride monohydrate),none,plate14,0.0002636176891681067
+3,Ropivacaine (hydrochloride monohydrate),plate6,plate6,0.00013863962735992066
+3,Ropivacaine (hydrochloride monohydrate),plate6,plate14,0.00024498677326432225
+3,Ropivacaine (hydrochloride monohydrate),plate14,plate6,0.0002198469614330553
+3,Ropivacaine (hydrochloride monohydrate),plate14,plate14,0.00012513132225220886
+3,Ropivacaine (hydrochloride monohydrate),plate_mean,plate6,0.0001476537405355653
+3,Ropivacaine (hydrochloride monohydrate),plate_mean,plate14,0.00015346949389734275
+3,Saquinavir,none,plate6,0.0005019464977785549
+3,Saquinavir,none,plate14,0.0003187116942475606
+3,Saquinavir,plate6,plate6,0.00027945624497233954
+3,Saquinavir,plate6,plate14,0.0003068325818676401
+3,Saquinavir,plate14,plate6,0.0004269894432984574
+3,Saquinavir,plate14,plate14,0.00016421026314953935
+3,Saquinavir,plate_mean,plate6,0.0003216332902744758
+3,Saquinavir,plate_mean,plate14,0.00020393186864766684
+3,Selinexor,none,plate6,0.0009277760961662311
+3,Selinexor,none,plate14,0.001078976120258809
+3,Selinexor,plate6,plate6,0.0006948065167783028
+3,Selinexor,plate6,plate14,0.0009910401243710884
+3,Selinexor,plate14,plate6,0.0008234363852097586
+3,Selinexor,plate14,plate14,0.0008947977970731548
+3,Selinexor,plate_mean,plate6,0.0007303454435147119
+3,Selinexor,plate_mean,plate14,0.0009141429532428024
+3,Thymol,none,plate6,0.00025891752311787725
+3,Thymol,none,plate14,0.00028659195027816225
+3,Thymol,plate6,plate6,0.00018574536113147636
+3,Thymol,plate6,plate14,0.0003473671442878157
+3,Thymol,plate14,plate6,0.0002676523394662078
+3,Thymol,plate14,plate14,0.00016145437995398115
+3,Thymol,plate_mean,plate6,0.00019510929643791927
+3,Thymol,plate_mean,plate14,0.00022282120825997575
+3,Tofacitinib (citrate),none,plate6,0.000546793660342267
+3,Tofacitinib (citrate),none,plate14,0.0003570211526632214
+3,Tofacitinib (citrate),plate6,plate6,0.00037125778619760474
+3,Tofacitinib (citrate),plate6,plate14,0.0003096737203740391
+3,Tofacitinib (citrate),plate14,plate6,0.0005677620016717844
+3,Tofacitinib (citrate),plate14,plate14,0.00016284467342817904
+3,Tofacitinib (citrate),plate_mean,plate6,0.0004225629366530312
+3,Tofacitinib (citrate),plate_mean,plate14,0.0001893122396194455
+4,18β-Glycyrrhetinic acid,none,plate6,0.0004049620628290085
+4,18β-Glycyrrhetinic acid,none,plate14,0.00025993149495613947
+4,18β-Glycyrrhetinic acid,plate6,plate6,0.00021487627893922593
+4,18β-Glycyrrhetinic acid,plate6,plate14,0.00022523412594196624
+4,18β-Glycyrrhetinic acid,plate14,plate6,0.0003509386044704302
+4,18β-Glycyrrhetinic acid,plate14,plate14,0.00010709086541006049
+4,18β-Glycyrrhetinic acid,plate_mean,plate6,0.0002509751134989123
+4,18β-Glycyrrhetinic acid,plate_mean,plate14,0.00013423016747009752
+4,Anethole trithione,none,plate6,0.00030970845855466425
+4,Anethole trithione,none,plate14,0.00031089769459417035
+4,Anethole trithione,plate6,plate6,0.0002805981133086944
+4,Anethole trithione,plate6,plate14,0.00024225739104023525
+4,Anethole trithione,plate14,plate6,0.0003435030151719605
+4,Anethole trithione,plate14,plate14,0.00016800239034387243
+4,Anethole trithione,plate_mean,plate6,0.0002801182360344115
+4,Anethole trithione,plate_mean,plate14,0.00017319756248613833
+4,Busulfan,none,plate6,0.0003258310014463671
+4,Busulfan,none,plate14,0.00038254211601775615
+4,Busulfan,plate6,plate6,0.0002058983407902
+4,Busulfan,plate6,plate14,0.0004030068740090535
+4,Busulfan,plate14,plate6,0.0003475851900120316
+4,Busulfan,plate14,plate14,0.0001915628005122398
+4,Busulfan,plate_mean,plate6,0.00022958951660541205
+4,Busulfan,plate_mean,plate14,0.00025013258846494287
+4,Cepharanthine,none,plate6,0.0004983799951345879
+4,Cepharanthine,none,plate14,0.0002724709614153873
+4,Cepharanthine,plate6,plate6,0.0003770453084195826
+4,Cepharanthine,plate6,plate14,0.00025191876671954116
+4,Cepharanthine,plate14,plate6,0.0004876991214972586
+4,Cepharanthine,plate14,plate14,0.00014102658007204562
+4,Cepharanthine,plate_mean,plate6,0.000400439886752505
+4,Cepharanthine,plate_mean,plate14,0.00016454034518987773
+4,Cysteamine (hydrochloride),none,plate6,0.000258954695832892
+4,Cysteamine (hydrochloride),none,plate14,0.0003115078494697077
+4,Cysteamine (hydrochloride),plate6,plate6,0.00015139558242970036
+4,Cysteamine (hydrochloride),plate6,plate14,0.00038198410393799133
+4,Cysteamine (hydrochloride),plate14,plate6,0.00029769427344418633
+4,Cysteamine (hydrochloride),plate14,plate14,0.00017712302419309518
+4,Cysteamine (hydrochloride),plate_mean,plate6,0.0001773926791412396
+4,Cysteamine (hydrochloride),plate_mean,plate14,0.00023240131526983988
+4,L-Thyroxine (sodium salt pentahydrate),none,plate6,0.00020328332855204195
+4,L-Thyroxine (sodium salt pentahydrate),none,plate14,0.00205202086378431
+4,L-Thyroxine (sodium salt pentahydrate),plate6,plate6,7.99176649966409e-05
+4,L-Thyroxine (sodium salt pentahydrate),plate6,plate14,0.00199308521281187
+4,L-Thyroxine (sodium salt pentahydrate),plate14,plate6,0.0001511468676925787
+4,L-Thyroxine (sodium salt pentahydrate),plate14,plate14,0.0019731501429122535
+4,L-Thyroxine (sodium salt pentahydrate),plate_mean,plate6,9.548837292280619e-05
+4,L-Thyroxine (sodium salt pentahydrate),plate_mean,plate14,0.0019630737844402576
+4,Medroxyprogesterone acetate,none,plate6,0.00048341261298239934
+4,Medroxyprogesterone acetate,none,plate14,0.00034016005409076143
+4,Medroxyprogesterone acetate,plate6,plate6,0.00027956252769790644
+4,Medroxyprogesterone acetate,plate6,plate14,0.00035280056424041834
+4,Medroxyprogesterone acetate,plate14,plate6,0.00041235945622032427
+4,Medroxyprogesterone acetate,plate14,plate14,0.00018577691031582624
+4,Medroxyprogesterone acetate,plate_mean,plate6,0.00031402866375319964
+4,Medroxyprogesterone acetate,plate_mean,plate14,0.00023735640907220673
+4,Neratinib (maleate),none,plate6,0.0006424881790463277
+4,Neratinib (maleate),none,plate14,0.0004728518572865196
+4,Neratinib (maleate),plate6,plate6,0.0004245090069330146
+4,Neratinib (maleate),plate6,plate14,0.0003895743579025624
+4,Neratinib (maleate),plate14,plate6,0.0006306492252841697
+4,Neratinib (maleate),plate14,plate14,0.0002498527170759921
+4,Neratinib (maleate),plate_mean,plate6,0.00048042686731288823
+4,Neratinib (maleate),plate_mean,plate14,0.0002725612886935732
+4,Olanzapine,none,plate6,0.00027600524131339495
+4,Olanzapine,none,plate14,0.00026776470533909153
+4,Olanzapine,plate6,plate6,0.00013538813790565972
+4,Olanzapine,plate6,plate14,0.000289098925826423
+4,Olanzapine,plate14,plate6,0.00024399640307212734
+4,Olanzapine,plate14,plate14,0.0001325012147740518
+4,Olanzapine,plate_mean,plate6,0.0001577599422829778
+4,Olanzapine,plate_mean,plate14,0.00017886774209432155
+4,Pentagastrin,none,plate6,0.00023532852527475783
+4,Pentagastrin,none,plate14,0.0002343756731713193
+4,Pentagastrin,plate6,plate6,0.00027146933672690963
+4,Pentagastrin,plate6,plate14,0.0002310066071138585
+4,Pentagastrin,plate14,plate6,0.0003593210356932641
+4,Pentagastrin,plate14,plate14,0.00011589674577531207
+4,Pentagastrin,plate_mean,plate6,0.0002834628580041712
+4,Pentagastrin,plate_mean,plate14,0.00014151934823866962
+4,Pyridoxine,none,plate6,0.000335042845058067
+4,Pyridoxine,none,plate14,0.00023466571867212618
+4,Pyridoxine,plate6,plate6,0.00019965933911462056
+4,Pyridoxine,plate6,plate14,0.00028251268084231293
+4,Pyridoxine,plate14,plate6,0.0003481582819696301
+4,Pyridoxine,plate14,plate14,0.00012802202859878948
+4,Pyridoxine,plate_mean,plate6,0.0002419764823362095
+4,Pyridoxine,plate_mean,plate14,0.00017333502651463532
+4,Raltitrexed,none,plate6,0.0002627027783362844
+4,Raltitrexed,none,plate14,0.000338510204825508
+4,Raltitrexed,plate6,plate6,0.0001854875804775067
+4,Raltitrexed,plate6,plate14,0.00035233594911823085
+4,Raltitrexed,plate14,plate6,0.0003090382037072416
+4,Raltitrexed,plate14,plate14,0.0001686548725824141
+4,Raltitrexed,plate_mean,plate6,0.00020011064329667042
+4,Raltitrexed,plate_mean,plate14,0.00021334316205461884
+4,Rapamycin,none,plate6,0.00047279648407135883
+4,Rapamycin,none,plate14,0.0003494808782636776
+4,Rapamycin,plate6,plate6,0.00021862381351766584
+4,Rapamycin,plate6,plate14,0.0004045430154903872
+4,Rapamycin,plate14,plate6,0.0003967963504357626
+4,Rapamycin,plate14,plate14,0.00023031112429244374
+4,Rapamycin,plate_mean,plate6,0.0002757777537707987
+4,Rapamycin,plate_mean,plate14,0.0002854947416854997
+4,Terfenadine,none,plate6,0.0004633396679597858
+4,Terfenadine,none,plate14,0.00042697924668851577
+4,Terfenadine,plate6,plate6,0.000259762291340637
+4,Terfenadine,plate6,plate14,0.00036077267453898183
+4,Terfenadine,plate14,plate6,0.00044710375065250534
+4,Terfenadine,plate14,plate14,0.00024480474302600037
+4,Terfenadine,plate_mean,plate6,0.0003062807722008676
+4,Terfenadine,plate_mean,plate14,0.0002556364599867873
+4,Tofacitinib,none,plate6,0.0005600458958884418
+4,Tofacitinib,none,plate14,0.00041407996535942443
+4,Tofacitinib,plate6,plate6,0.000329585379586163
+4,Tofacitinib,plate6,plate14,0.0004662802868955967
+4,Tofacitinib,plate14,plate6,0.0005478580803626438
+4,Tofacitinib,plate14,plate14,0.00026066057841481405
+4,Tofacitinib,plate_mean,plate6,0.0003915694811786996
+4,Tofacitinib,plate_mean,plate14,0.00031631818385950147
+4,Tolcapone,none,plate6,0.00032599456022791074
+4,Tolcapone,none,plate14,0.0002339655244364173
+4,Tolcapone,plate6,plate6,0.00011670661203448184
+4,Tolcapone,plate6,plate14,0.00021638500401304379
+4,Tolcapone,plate14,plate6,0.0002726209351206505
+4,Tolcapone,plate14,plate14,9.192240497640562e-05
+4,Tolcapone,plate_mean,plate6,0.00016273144537165053
+4,Tolcapone,plate_mean,plate14,0.00012222137628880897
+4,Trimetrexate,none,plate6,0.0004589470290104058
+4,Trimetrexate,none,plate14,0.0002707052197861375
+4,Trimetrexate,plate6,plate6,0.00020748175118894292
+4,Trimetrexate,plate6,plate14,0.00024178738047152482
+4,Trimetrexate,plate14,plate6,0.0003731665641679139
+4,Trimetrexate,plate14,plate14,0.00012299622163957852
+4,Trimetrexate,plate_mean,plate6,0.0002583918294725125
+4,Trimetrexate,plate_mean,plate14,0.00015045947284963583
+4,Vilanterol,none,plate6,0.0004285517501368577
+4,Vilanterol,none,plate14,0.0003654616422390419
+4,Vilanterol,plate6,plate6,0.00023731513983305119
+4,Vilanterol,plate6,plate14,0.0003273834378234093
+4,Vilanterol,plate14,plate6,0.000413293463920457
+4,Vilanterol,plate14,plate14,0.00016370339071687727
+4,Vilanterol,plate_mean,plate6,0.00027815205308105034
+4,Vilanterol,plate_mean,plate14,0.0001983911654744396
+4,Vinblastine (sulfate),none,plate6,0.0010969884259623564
+4,Vinblastine (sulfate),none,plate14,0.0004855739066101032
+4,Vinblastine (sulfate),plate6,plate6,0.0007831512128638022
+4,Vinblastine (sulfate),plate6,plate14,0.00039440248886653837
+4,Vinblastine (sulfate),plate14,plate6,0.001030949268976968
+4,Vinblastine (sulfate),plate14,plate14,0.00027037673078181474
+4,Vinblastine (sulfate),plate_mean,plate6,0.0008598979921246815
+4,Vinblastine (sulfate),plate_mean,plate14,0.00028523736102847294
+5,(R)-Verapamil (hydrochloride),none,plate6,0.00033331315042181244
+5,(R)-Verapamil (hydrochloride),none,plate14,0.00028203765548195887
+5,(R)-Verapamil (hydrochloride),plate6,plate6,0.0001396208632168488
+5,(R)-Verapamil (hydrochloride),plate6,plate14,0.00030941846667459106
+5,(R)-Verapamil (hydrochloride),plate14,plate6,0.00034659065606771293
+5,(R)-Verapamil (hydrochloride),plate14,plate14,0.0001253081867561206
+5,(R)-Verapamil (hydrochloride),plate_mean,plate6,0.00019458970436835282
+5,(R)-Verapamil (hydrochloride),plate_mean,plate14,0.00016884727144142792
+5,Adagrasib,none,plate6,0.0002697887198819914
+5,Adagrasib,none,plate14,0.0007917533392805845
+5,Adagrasib,plate6,plate6,0.0002515663738400615
+5,Adagrasib,plate6,plate14,0.000600589737283244
+5,Adagrasib,plate14,plate6,0.0003637341488348192
+5,Adagrasib,plate14,plate14,0.0005040243287613487
+5,Adagrasib,plate_mean,plate6,0.00025913420606351266
+5,Adagrasib,plate_mean,plate14,0.0005037909777483684
+5,Azithromycin (hydrate),none,plate6,0.0003468320932131384
+5,Azithromycin (hydrate),none,plate14,0.0002679930953027995
+5,Azithromycin (hydrate),plate6,plate6,0.00016753759553625195
+5,Azithromycin (hydrate),plate6,plate14,0.00025586486422776516
+5,Azithromycin (hydrate),plate14,plate6,0.0002910667398158235
+5,Azithromycin (hydrate),plate14,plate14,0.00011629141145123341
+5,Azithromycin (hydrate),plate_mean,plate6,0.0001960600844796326
+5,Azithromycin (hydrate),plate_mean,plate14,0.00015283605464309406
+5,Ciclopirox,none,plate6,0.00048403442886220345
+5,Ciclopirox,none,plate14,0.00030468337650507715
+5,Ciclopirox,plate6,plate6,0.00023300254589600866
+5,Ciclopirox,plate6,plate14,0.00024840934890967193
+5,Ciclopirox,plate14,plate6,0.00039870378769826174
+5,Ciclopirox,plate14,plate14,0.00013718089749313605
+5,Ciclopirox,plate_mean,plate6,0.0002826110836007299
+5,Ciclopirox,plate_mean,plate14,0.0001595530400049987
+5,Clonidine (hydrochloride),none,plate6,0.0003172346441650203
+5,Clonidine (hydrochloride),none,plate14,0.0003392055109262555
+5,Clonidine (hydrochloride),plate6,plate6,0.0003259080198375856
+5,Clonidine (hydrochloride),plate6,plate14,0.0003385776208548322
+5,Clonidine (hydrochloride),plate14,plate6,0.00041743587817925313
+5,Clonidine (hydrochloride),plate14,plate14,0.00017284349864092223
+5,Clonidine (hydrochloride),plate_mean,plate6,0.0003231558937344912
+5,Clonidine (hydrochloride),plate_mean,plate14,0.00020719450447394928
+5,Cloxacillin (sodium),none,plate6,0.0002597666288705328
+5,Cloxacillin (sodium),none,plate14,0.00030828932003723066
+5,Cloxacillin (sodium),plate6,plate6,0.0001510390248910036
+5,Cloxacillin (sodium),plate6,plate14,0.00030298306642379
+5,Cloxacillin (sodium),plate14,plate6,0.00029670349560014604
+5,Cloxacillin (sodium),plate14,plate14,0.00014986662840500497
+5,Cloxacillin (sodium),plate_mean,plate6,0.00017535520497164667
+5,Cloxacillin (sodium),plate_mean,plate14,0.0001779087921404694
+5,Folic acid,none,plate6,0.00022965949425395317
+5,Folic acid,none,plate14,0.00030381801957880534
+5,Folic acid,plate6,plate6,0.00022916316431931944
+5,Folic acid,plate6,plate14,0.00035176325891589274
+5,Folic acid,plate14,plate6,0.00028237791419702456
+5,Folic acid,plate14,plate14,0.00021119211560283988
+5,Folic acid,plate_mean,plate6,0.00022252845606176688
+5,Folic acid,plate_mean,plate14,0.0002482356040629612
+5,Fusidic acid,none,plate6,0.0002845283336249245
+5,Fusidic acid,none,plate14,0.0003164269996898433
+5,Fusidic acid,plate6,plate6,0.00017444176908273137
+5,Fusidic acid,plate6,plate14,0.0003489533748145592
+5,Fusidic acid,plate14,plate6,0.0003247949321412046
+5,Fusidic acid,plate14,plate14,0.00015848341156526598
+5,Fusidic acid,plate_mean,plate6,0.00020110229533803993
+5,Fusidic acid,plate_mean,plate14,0.0002052023379159846
+5,Goserelin (acetate),none,plate6,0.00022791598350520837
+5,Goserelin (acetate),none,plate14,0.00033142469168953624
+5,Goserelin (acetate),plate6,plate6,0.00016035623267554719
+5,Goserelin (acetate),plate6,plate14,0.00024784591143098267
+5,Goserelin (acetate),plate14,plate6,0.0002537978368315338
+5,Goserelin (acetate),plate14,plate14,0.00017041218727465888
+5,Goserelin (acetate),plate_mean,plate6,0.0001738349515571354
+5,Goserelin (acetate),plate_mean,plate14,0.00017588696615641552
+5,Homoharringtonine,none,plate6,0.004936920096963534
+5,Homoharringtonine,none,plate14,0.004073633035145257
+5,Homoharringtonine,plate6,plate6,0.004371782797525452
+5,Homoharringtonine,plate6,plate14,0.003719891357016962
+5,Homoharringtonine,plate14,plate6,0.0046784195372288695
+5,Homoharringtonine,plate14,plate14,0.0037220705841306528
+5,Homoharringtonine,plate_mean,plate6,0.0044918590841807595
+5,Homoharringtonine,plate_mean,plate14,0.003687738887377399
+5,Lipoic acid,none,plate6,0.00027960595218408694
+5,Lipoic acid,none,plate14,0.00031048502718159985
+5,Lipoic acid,plate6,plate6,0.00017929417678969975
+5,Lipoic acid,plate6,plate14,0.00031929691814864284
+5,Lipoic acid,plate14,plate6,0.0003306096395117711
+5,Lipoic acid,plate14,plate14,0.00015104568266992616
+5,Lipoic acid,plate_mean,plate6,0.0002064358528768076
+5,Lipoic acid,plate_mean,plate14,0.00018665524513535636
+5,Lumateperone (tosylate),none,plate6,0.00028556181728161254
+5,Lumateperone (tosylate),none,plate14,0.0002918992612185287
+5,Lumateperone (tosylate),plate6,plate6,0.00018196670103820772
+5,Lumateperone (tosylate),plate6,plate14,0.00035010053742343935
+5,Lumateperone (tosylate),plate14,plate6,0.00032363792790956905
+5,Lumateperone (tosylate),plate14,plate14,0.00014931522789373613
+5,Lumateperone (tosylate),plate_mean,plate6,0.0002042862591999604
+5,Lumateperone (tosylate),plate_mean,plate14,0.0002011918273846598
+5,Mitoxantrone (dihydrochloride),none,plate6,0.0021438118565954684
+5,Mitoxantrone (dihydrochloride),none,plate14,0.00027495848174735143
+5,Mitoxantrone (dihydrochloride),plate6,plate6,0.0017673057502300984
+5,Mitoxantrone (dihydrochloride),plate6,plate14,0.0003631107648816854
+5,Mitoxantrone (dihydrochloride),plate14,plate6,0.001944467665611628
+5,Mitoxantrone (dihydrochloride),plate14,plate14,0.00015532953402397237
+5,Mitoxantrone (dihydrochloride),plate_mean,plate6,0.0018226446247244586
+5,Mitoxantrone (dihydrochloride),plate_mean,plate14,0.00022597806625642387
+5,Quinestrol,none,plate6,0.00036969275279601945
+5,Quinestrol,none,plate14,0.0003035790174353317
+5,Quinestrol,plate6,plate6,0.00020214747736063912
+5,Quinestrol,plate6,plate14,0.00032526501056103695
+5,Quinestrol,plate14,plate6,0.00038876087683128617
+5,Quinestrol,plate14,plate14,0.000151068579148659
+5,Quinestrol,plate_mean,plate6,0.0002469381218220344
+5,Quinestrol,plate_mean,plate14,0.00018965073958092005
+5,Rimonabant,none,plate6,0.00024679233768534867
+5,Rimonabant,none,plate14,0.0002647249937682873
+5,Rimonabant,plate6,plate6,0.000195573749737776
+5,Rimonabant,plate6,plate14,0.00026818614012140494
+5,Rimonabant,plate14,plate6,0.00026761100003596684
+5,Rimonabant,plate14,plate14,0.00013825062190893808
+5,Rimonabant,plate_mean,plate6,0.00019835029169046624
+5,Rimonabant,plate_mean,plate14,0.00016997629781876654
+5,Sinomenine,none,plate6,0.0002324225281843636
+5,Sinomenine,none,plate14,0.00030321627999839684
+5,Sinomenine,plate6,plate6,0.00012158256076626245
+5,Sinomenine,plate6,plate14,0.00024156821999941046
+5,Sinomenine,plate14,plate6,0.00022047003670847153
+5,Sinomenine,plate14,plate14,0.00013418583715857138
+5,Sinomenine,plate_mean,plate6,0.00013778421554096199
+5,Sinomenine,plate_mean,plate14,0.00015463494538258565
+5,Sodium Salicylate,none,plate6,0.0003453062940496277
+5,Sodium Salicylate,none,plate14,0.00023553775000289482
+5,Sodium Salicylate,plate6,plate6,0.0001396454412359608
+5,Sodium Salicylate,plate6,plate14,0.0002437775130557766
+5,Sodium Salicylate,plate14,plate6,0.00030478201396259396
+5,Sodium Salicylate,plate14,plate14,9.209409210428689e-05
+5,Sodium Salicylate,plate_mean,plate6,0.00018897164440287217
+5,Sodium Salicylate,plate_mean,plate14,0.00013469371938362653
+5,Triclosan,none,plate6,0.00038431612716071945
+5,Triclosan,none,plate14,0.00029761241763587027
+5,Triclosan,plate6,plate6,0.00016364788293858282
+5,Triclosan,plate6,plate14,0.0002998543803992688
+5,Triclosan,plate14,plate6,0.0003843002256483133
+5,Triclosan,plate14,plate14,0.0001250849954827014
+5,Triclosan,plate_mean,plate6,0.00022545799901952022
+5,Triclosan,plate_mean,plate14,0.00016395363266705706

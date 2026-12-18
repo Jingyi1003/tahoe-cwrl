@@ -90,7 +90,10 @@ def run(inputs, database, runs, gmt, output):
                         specific = mean_square(residual, residual_truth).tolist()
                         g2m_scores = mean_square(g2m_pred, g2m_target).tolist()
                         for target, a, b, c in zip(("plate6", "plate14", "plate_mean"), full, specific, g2m_scores):
-                            result.append(dict(fold=fold, seed=seed, drug=item.drug, dose_um=item.dose,
+                            result.append(dict(fold=fold, seed=seed,
+                                               train_target=manifest.get("train_target", "mean"),
+                                               projection=manifest.get("projection", "cross_plate"),
+                                               drug=item.drug, dose_um=item.dose,
                                                matched_lines=len(cells), model=method, selected_on=criterion,
                                                checkpoint_epoch=chosen["epoch"], epochs_run=len(history),
                                                target=target, response_mse=a, residual_mse=b, g2m_mse=c))

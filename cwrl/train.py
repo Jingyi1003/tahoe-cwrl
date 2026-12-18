@@ -13,13 +13,21 @@ from .collect import REVISION
 from .model import ResponseModel, batch, cross_plate_directions, load_conditions
 
 
+TARGETS = ("mean", "plate6", "plate14")
+
+
+def plate_target(plates, target):
+    """Training/selection target: the mean of both plates, or one plate only (cross-plate protocol)."""
+    return plates.mean(dim=0) if target == "mean" else plates[TARGETS.index(target) - 1]
+
+
 @torch.inference_mode()
-def evaluate(model, conditions, identity, device, *, per_drug=False):
+def evaluate(model, conditions, identity, device, *, per_drug=False, target="mean"):
     totals = {}
     for item in conditions:
         features, cells, plates = batch(item, identity, device)
         full, residual = model(features, cells)
-        observed = plates.mean(dim=0)
+        observed = plate_target(plates, target)
         specific = observed - observed.mean(dim=0)
         stats = torch.stack((
             (full - observed).square().mean(), (residual - specific).square().mean(),
@@ -43,17 +51,17 @@ def evaluate(model, conditions, identity, device, *, per_drug=False):
     return aggregate
 
 
-def train_epoch(model, optimizer, conditions, order, identity, device, projection, weight):
+def train_epoch(model, optimizer, conditions, order, identity, device, projection, weight, target="mean"):
     model.train()
     losses = []
     for index in order:
         features, cells, plates = batch(conditions[index], identity, device)
         full, residual = model(features, cells)
-        target = plates.mean(dim=0)
-        response_loss = (full - target).square().mean()
+        observed = plate_target(plates, target)
+        response_loss = (full - observed).square().mean()
         auxiliary = response_loss.new_zeros(())
         if weight:
-            specific = target - target.mean(dim=0)
+            specific = observed - observed.mean(dim=0)
             auxiliary = ((residual - specific) @ projection).square().mean()
         loss = response_loss + weight * auxiliary
         optimizer.zero_grad(set_to_none=True)
@@ -87,6 +95,12 @@ def run(args):
             or not set(selectors) <= {"response_mse", "residual_mse"}
             or (patience is None and "selection_metrics" in config)):
         raise ValueError("Explicit checkpoint selection requires patience and valid distinct metrics")
+    target = config.get("train_target", "mean")
+    if target not in TARGETS:
+        raise ValueError(f"train_target must be one of {TARGETS}")
+    projection_kind = config.get("projection", "cross_plate")
+    if projection_kind not in ("cross_plate", "random"):
+        raise ValueError("projection must be 'cross_plate' or 'random'")
     device = torch.device(args.device)
     if args.device == "mps" and not torch.backends.mps.is_available():
         raise ValueError("PyTorch MPS is unavailable")
@@ -107,8 +121,13 @@ def run(args):
                     torch=str(torch.__version__), numpy=np.__version__)
     (args.out / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
     identity = torch.eye(len(vocab), device=device)
-    projection = torch.from_numpy(
-        cross_plate_directions(train_items, 8)[:, :config["rank"]].copy()).to(device)
+    if projection_kind == "random":
+        # Control: seeded random orthonormal directions with the same rank and weight.
+        gaussian = np.random.default_rng(1000 + config["seed"]).normal(size=(len(genes), config["rank"]))
+        directions = np.linalg.qr(gaussian)[0].astype(np.float32)
+    else:
+        directions = cross_plate_directions(train_items, 8)[:, :config["rank"]].copy()
+    projection = torch.from_numpy(directions).to(device)
     for name, weight in config["weights"].items():
         torch.manual_seed(config["seed"])
         rng = np.random.default_rng(config["seed"])
@@ -124,7 +143,7 @@ def run(args):
                 started = perf_counter()
                 order = rng.permutation(len(train_items))
                 losses = train_epoch(model, optimizer, train_items, order,
-                                     identity, device, projection, weight)
+                                     identity, device, projection, weight, target)
                 train_seconds = perf_counter() - started
                 for offset, (index, values) in enumerate(zip(order, losses), start=1):
                     item = train_items[index]
@@ -137,8 +156,9 @@ def run(args):
                 model.eval()
                 metrics = {"epoch": epoch, "optimizer_step": epoch * len(train_items),
                            "time/train_seconds": train_seconds}
-                train_scores = evaluate(model, train_items, identity, device)
-                val_scores, by_drug = evaluate(model, validation_items, identity, device, per_drug=True)
+                train_scores = evaluate(model, train_items, identity, device, target=target)
+                val_scores, by_drug = evaluate(model, validation_items, identity, device,
+                                               per_drug=True, target=target)
                 for split, scores in (("train", train_scores), ("val", val_scores)):
                     metrics.update({f"{split}/{k}": v for k, v in scores.items()})
                 for row in by_drug:

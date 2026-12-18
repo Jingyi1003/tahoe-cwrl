@@ -1,0 +1,527 @@
+{
+ "kept_genes": 6000,
+ "kept_share_of_crossplate_trace": 0.9253731744217688,
+ "top2_share_of_kept_trace": 0.1263612172708564,
+ "g2m_genes_kept": 119,
+ "g2m_expected_loading_share": 0.019833333333333335,
+ "directions": [
+  {
+   "direction": 1,
+   "eigenvalue": 0.8939405209236982,
+   "g2m_loading_share": 0.03970526026621273,
+   "offset_share_of_crossplate_cov": 0.7490674764100517,
+   "top_hallmarks": [
+    [
+     "MYC_TARGETS_V1",
+     13.687069517585497
+    ],
+    [
+     "EPITHELIAL_MESENCHYMAL_TRANSITION",
+     -13.635654354148661
+    ],
+    [
+     "E2F_TARGETS",
+     10.32755149042719
+    ],
+    [
+     "G2M_CHECKPOINT",
+     8.014717537683206
+    ],
+    [
+     "COAGULATION",
+     -7.241904929965598
+    ],
+    [
+     "MYC_TARGETS_V2",
+     7.117731604229513
+    ]
+   ],
+   "top_drugs": [
+    [
+     "Homoharringtonine",
+     0.20819617250586886
+    ],
+    [
+     "Idarubicin (hydrochloride)",
+     0.11107813252837496
+    ],
+    [
+     "Selinexor",
+     0.026718745679913794
+    ],
+    [
+     "Vinblastine (sulfate)",
+     0.02225110799660627
+    ],
+    [
+     "Triamcinolone",
+     0.020203821487400807
+    ]
+   ]
+  },
+  {
+   "direction": 2,
+   "eigenvalue": 0.5556761945392976,
+   "g2m_loading_share": 0.014936756833297772,
+   "offset_share_of_crossplate_cov": 0.7297294311585599,
+   "top_hallmarks": [
+    [
+     "INTERFERON_ALPHA_RESPONSE",
+     13.12953617231722
+    ],
+    [
+     "INTERFERON_GAMMA_RESPONSE",
+     12.036156383876705
+    ],
+    [
+     "MYC_TARGETS_V1",
+     -7.347536290666237
+    ],
+    [
+     "EPITHELIAL_MESENCHYMAL_TRANSITION",
+     -5.304909312987599
+    ],
+    [
+     "E2F_TARGETS",
+     -4.503694607488565
+    ],
+    [
+     "G2M_CHECKPOINT",
+     -4.082835471183783
+    ]
+   ],
+   "top_drugs": [
+    [
+     "Idarubicin (hydrochloride)",
+     0.15286485118738577
+    ],
+    [
+     "Homoharringtonine",
+     0.1484913863263061
+    ],
+    [
+     "Selinexor",
+     0.026545263064975986
+    ],
+    [
+     "Tucidinostat",
+     0.02189184537794407
+    ],
+    [
+     "Vinblastine (sulfate)",
+     0.02179544351150431
+    ]
+   ]
+  },
+  {
+   "direction": 3,
+   "eigenvalue": 0.5013425148375242,
+   "g2m_loading_share": 0.032433452727554345,
+   "offset_share_of_crossplate_cov": 0.577445530255429,
+   "top_hallmarks": [
+    [
+     "INTERFERON_ALPHA_RESPONSE",
+     8.110135968425746
+    ],
+    [
+     "INTERFERON_GAMMA_RESPONSE",
+     8.104144980271782
+    ],
+    [
+     "MITOTIC_SPINDLE",
+     -7.333472403802163
+    ],
+    [
+     "UV_RESPONSE_UP",
+     6.671979436936397
+    ],
+    [
+     "UV_RESPONSE_DN",
+     -6.018977070067385
+    ],
+    [
+     "TNFA_SIGNALING_VIA_NFKB",
+     5.688035483471268
+    ]
+   ],
+   "top_drugs": [
+    [
+     "Homoharringtonine",
+     0.2214321615587373
+    ],
+    [
+     "Idarubicin (hydrochloride)",
+     0.12535849931873483
+    ],
+    [
+     "Selinexor",
+     0.03934415379811526
+    ],
+    [
+     "Vinblastine (sulfate)",
+     0.0166127823436555
+    ],
+    [
+     "Mitoxantrone (dihydrochloride)",
+     0.01640775035897107
+    ]
+   ]
+  },
+  {
+   "direction": 4,
+   "eigenvalue": 0.4214137148198879,
+   "g2m_loading_share": 0.021874316584839796,
+   "offset_share_of_crossplate_cov": 0.8429236332439051,
+   "top_hallmarks": [
+    [
+     "INTERFERON_ALPHA_RESPONSE",
+     -11.263107825144685
+    ],
+    [
+     "INTERFERON_GAMMA_RESPONSE",
+     -11.154110695357181
+    ],
+    [
+     "EPITHELIAL_MESENCHYMAL_TRANSITION",
+     4.503804154661538
+    ],
+    [
+     "MTORC1_SIGNALING",
+     4.181185538978466
+    ],
+    [
+     "UNFOLDED_PROTEIN_RESPONSE",
+     3.9970315325375503
+    ],
+    [
+     "UV_RESPONSE_UP",
+     3.0591857151737005
+    ]
+   ],
+   "top_drugs": [
+    [
+     "Homoharringtonine",
+     0.09352952526227688
+    ],
+    [
+     "Idarubicin (hydrochloride)",
+     0.05452952583189672
+    ],
+    [
+     "Tofacitinib",
+     0.021820781827198155
+    ],
+    [
+     "Tofacitinib (citrate)",
+     0.02164258938773107
+    ],
+    [
+     "Tucidinostat",
+     0.02132756864555393
+    ]
+   ]
+  }
+ ],
+ "offset_hallmarks": [
+  {
+   "hallmark": "INTERFERON_ALPHA_RESPONSE",
+   "mean_abs_score": 11.37608491154988,
+   "cross_plate_corr_of_scores": 0.8769092946890242,
+   "frac_lines_same_sign": 0.8163265306122449
+  },
+  {
+   "hallmark": "EPITHELIAL_MESENCHYMAL_TRANSITION",
+   "mean_abs_score": 9.56864542841967,
+   "cross_plate_corr_of_scores": 0.8606500383907283,
+   "frac_lines_same_sign": 0.8775510204081632
+  },
+  {
+   "hallmark": "INTERFERON_GAMMA_RESPONSE",
+   "mean_abs_score": 10.214841956688907,
+   "cross_plate_corr_of_scores": 0.8326920648003219,
+   "frac_lines_same_sign": 0.8367346938775511
+  },
+  {
+   "hallmark": "E2F_TARGETS",
+   "mean_abs_score": 10.272597239309894,
+   "cross_plate_corr_of_scores": 0.8240918841928806,
+   "frac_lines_same_sign": 0.7959183673469388
+  },
+  {
+   "hallmark": "MYC_TARGETS_V2",
+   "mean_abs_score": 5.016924099569602,
+   "cross_plate_corr_of_scores": 0.8138201863237368,
+   "frac_lines_same_sign": 0.7755102040816326
+  },
+  {
+   "hallmark": "COAGULATION",
+   "mean_abs_score": 3.7346715546098777,
+   "cross_plate_corr_of_scores": 0.7937066921439645,
+   "frac_lines_same_sign": 0.8571428571428571
+  },
+  {
+   "hallmark": "MYC_TARGETS_V1",
+   "mean_abs_score": 12.582104852621727,
+   "cross_plate_corr_of_scores": 0.7929342579338557,
+   "frac_lines_same_sign": 0.7346938775510204
+  },
+  {
+   "hallmark": "APICAL_JUNCTION",
+   "mean_abs_score": 4.344530174380313,
+   "cross_plate_corr_of_scores": 0.7514406850627624,
+   "frac_lines_same_sign": 0.7755102040816326
+  },
+  {
+   "hallmark": "CHOLESTEROL_HOMEOSTASIS",
+   "mean_abs_score": 4.198146949220541,
+   "cross_plate_corr_of_scores": 0.7470145820776113,
+   "frac_lines_same_sign": 0.7755102040816326
+  },
+  {
+   "hallmark": "KRAS_SIGNALING_UP",
+   "mean_abs_score": 3.2728034048783203,
+   "cross_plate_corr_of_scores": 0.739894328642244,
+   "frac_lines_same_sign": 0.7959183673469388
+  },
+  {
+   "hallmark": "HEDGEHOG_SIGNALING",
+   "mean_abs_score": 2.24547831701799,
+   "cross_plate_corr_of_scores": 0.7311625146570632,
+   "frac_lines_same_sign": 0.6938775510204082
+  },
+  {
+   "hallmark": "IL2_STAT5_SIGNALING",
+   "mean_abs_score": 3.4792537728549178,
+   "cross_plate_corr_of_scores": 0.7305391996076085,
+   "frac_lines_same_sign": 0.6938775510204082
+  },
+  {
+   "hallmark": "UV_RESPONSE_DN",
+   "mean_abs_score": 5.97816011928288,
+   "cross_plate_corr_of_scores": 0.7298619654139846,
+   "frac_lines_same_sign": 0.7755102040816326
+  },
+  {
+   "hallmark": "G2M_CHECKPOINT",
+   "mean_abs_score": 9.487092991532089,
+   "cross_plate_corr_of_scores": 0.7293582207083432,
+   "frac_lines_same_sign": 0.673469387755102
+  },
+  {
+   "hallmark": "ESTROGEN_RESPONSE_LATE",
+   "mean_abs_score": 3.2270954011968565,
+   "cross_plate_corr_of_scores": 0.7226791872830705,
+   "frac_lines_same_sign": 0.6938775510204082
+  },
+  {
+   "hallmark": "ESTROGEN_RESPONSE_EARLY",
+   "mean_abs_score": 4.273411766053032,
+   "cross_plate_corr_of_scores": 0.7216054690162231,
+   "frac_lines_same_sign": 0.6122448979591837
+  },
+  {
+   "hallmark": "MYOGENESIS",
+   "mean_abs_score": 2.596861843353285,
+   "cross_plate_corr_of_scores": 0.7174479737118419,
+   "frac_lines_same_sign": 0.7346938775510204
+  },
+  {
+   "hallmark": "XENOBIOTIC_METABOLISM",
+   "mean_abs_score": 2.1994131706030955,
+   "cross_plate_corr_of_scores": 0.7172998354429169,
+   "frac_lines_same_sign": 0.7142857142857143
+  },
+  {
+   "hallmark": "ANDROGEN_RESPONSE",
+   "mean_abs_score": 4.6027869817215175,
+   "cross_plate_corr_of_scores": 0.6876329629454474,
+   "frac_lines_same_sign": 0.7755102040816326
+  },
+  {
+   "hallmark": "REACTIVE_OXYGEN_SPECIES_PATHWAY",
+   "mean_abs_score": 2.7219812079399293,
+   "cross_plate_corr_of_scores": 0.683843860567822,
+   "frac_lines_same_sign": 0.7346938775510204
+  },
+  {
+   "hallmark": "KRAS_SIGNALING_DN",
+   "mean_abs_score": 1.1875351076050715,
+   "cross_plate_corr_of_scores": 0.6816500636726248,
+   "frac_lines_same_sign": 0.6938775510204082
+  },
+  {
+   "hallmark": "OXIDATIVE_PHOSPHORYLATION",
+   "mean_abs_score": 4.352953007669086,
+   "cross_plate_corr_of_scores": 0.6795064270685226,
+   "frac_lines_same_sign": 0.7755102040816326
+  },
+  {
+   "hallmark": "ALLOGRAFT_REJECTION",
+   "mean_abs_score": 2.521317374763517,
+   "cross_plate_corr_of_scores": 0.667492957027008,
+   "frac_lines_same_sign": 0.7755102040816326
+  },
+  {
+   "hallmark": "IL6_JAK_STAT3_SIGNALING",
+   "mean_abs_score": 2.2175327122855877,
+   "cross_plate_corr_of_scores": 0.6570112667354078,
+   "frac_lines_same_sign": 0.6326530612244898
+  },
+  {
+   "hallmark": "P53_PATHWAY",
+   "mean_abs_score": 3.6712337026945407,
+   "cross_plate_corr_of_scores": 0.6542635471693177,
+   "frac_lines_same_sign": 0.7959183673469388
+  },
+  {
+   "hallmark": "FATTY_ACID_METABOLISM",
+   "mean_abs_score": 2.985663439543217,
+   "cross_plate_corr_of_scores": 0.629600335510357,
+   "frac_lines_same_sign": 0.7551020408163265
+  },
+  {
+   "hallmark": "APICAL_SURFACE",
+   "mean_abs_score": 2.12438820912484,
+   "cross_plate_corr_of_scores": 0.6284269626966282,
+   "frac_lines_same_sign": 0.7755102040816326
+  },
+  {
+   "hallmark": "BILE_ACID_METABOLISM",
+   "mean_abs_score": 1.296262958205146,
+   "cross_plate_corr_of_scores": 0.6252394447015757,
+   "frac_lines_same_sign": 0.7551020408163265
+  },
+  {
+   "hallmark": "PROTEIN_SECRETION",
+   "mean_abs_score": 4.595950136779647,
+   "cross_plate_corr_of_scores": 0.6116974141649163,
+   "frac_lines_same_sign": 0.7346938775510204
+  },
+  {
+   "hallmark": "ANGIOGENESIS",
+   "mean_abs_score": 2.7419371917387663,
+   "cross_plate_corr_of_scores": 0.6041874034361487,
+   "frac_lines_same_sign": 0.673469387755102
+  },
+  {
+   "hallmark": "UV_RESPONSE_UP",
+   "mean_abs_score": 3.414481393280785,
+   "cross_plate_corr_of_scores": 0.6005705834576397,
+   "frac_lines_same_sign": 0.7755102040816326
+  },
+  {
+   "hallmark": "ADIPOGENESIS",
+   "mean_abs_score": 2.9083369736794316,
+   "cross_plate_corr_of_scores": 0.6000360633203541,
+   "frac_lines_same_sign": 0.6938775510204082
+  },
+  {
+   "hallmark": "NOTCH_SIGNALING",
+   "mean_abs_score": 2.594635614163228,
+   "cross_plate_corr_of_scores": 0.5875866803035222,
+   "frac_lines_same_sign": 0.6530612244897959
+  },
+  {
+   "hallmark": "MITOTIC_SPINDLE",
+   "mean_abs_score": 7.126696891024863,
+   "cross_plate_corr_of_scores": 0.5846147050025126,
+   "frac_lines_same_sign": 0.7551020408163265
+  },
+  {
+   "hallmark": "MTORC1_SIGNALING",
+   "mean_abs_score": 5.981967020345496,
+   "cross_plate_corr_of_scores": 0.5633400537027196,
+   "frac_lines_same_sign": 0.6530612244897959
+  },
+  {
+   "hallmark": "HEME_METABOLISM",
+   "mean_abs_score": 2.886368393133407,
+   "cross_plate_corr_of_scores": 0.5337681852792474,
+   "frac_lines_same_sign": 0.7551020408163265
+  },
+  {
+   "hallmark": "TNFA_SIGNALING_VIA_NFKB",
+   "mean_abs_score": 6.453316043785357,
+   "cross_plate_corr_of_scores": 0.528971065935327,
+   "frac_lines_same_sign": 0.6530612244897959
+  },
+  {
+   "hallmark": "DNA_REPAIR",
+   "mean_abs_score": 2.8635024732681043,
+   "cross_plate_corr_of_scores": 0.5145347386173523,
+   "frac_lines_same_sign": 0.6938775510204082
+  },
+  {
+   "hallmark": "HYPOXIA",
+   "mean_abs_score": 6.856399583546173,
+   "cross_plate_corr_of_scores": 0.5134570985883566,
+   "frac_lines_same_sign": 0.6122448979591837
+  },
+  {
+   "hallmark": "APOPTOSIS",
+   "mean_abs_score": 3.595549523795519,
+   "cross_plate_corr_of_scores": 0.5117724063471125,
+   "frac_lines_same_sign": 0.7142857142857143
+  },
+  {
+   "hallmark": "GLYCOLYSIS",
+   "mean_abs_score": 4.037920825671671,
+   "cross_plate_corr_of_scores": 0.503743812227721,
+   "frac_lines_same_sign": 0.6938775510204082
+  },
+  {
+   "hallmark": "WNT_BETA_CATENIN_SIGNALING",
+   "mean_abs_score": 2.1352413019737995,
+   "cross_plate_corr_of_scores": 0.5003012623394738,
+   "frac_lines_same_sign": 0.7142857142857143
+  },
+  {
+   "hallmark": "COMPLEMENT",
+   "mean_abs_score": 2.916382830680406,
+   "cross_plate_corr_of_scores": 0.49890803381980114,
+   "frac_lines_same_sign": 0.6938775510204082
+  },
+  {
+   "hallmark": "PEROXISOME",
+   "mean_abs_score": 1.9566055767048776,
+   "cross_plate_corr_of_scores": 0.4595573164042512,
+   "frac_lines_same_sign": 0.6530612244897959
+  },
+  {
+   "hallmark": "INFLAMMATORY_RESPONSE",
+   "mean_abs_score": 2.9196715689525483,
+   "cross_plate_corr_of_scores": 0.45052098348707875,
+   "frac_lines_same_sign": 0.7142857142857143
+  },
+  {
+   "hallmark": "PI3K_AKT_MTOR_SIGNALING",
+   "mean_abs_score": 2.803321979986558,
+   "cross_plate_corr_of_scores": 0.4475265570596437,
+   "frac_lines_same_sign": 0.6530612244897959
+  },
+  {
+   "hallmark": "PANCREAS_BETA_CELLS",
+   "mean_abs_score": 1.0040847963977588,
+   "cross_plate_corr_of_scores": 0.4334668217686113,
+   "frac_lines_same_sign": 0.6122448979591837
+  },
+  {
+   "hallmark": "UNFOLDED_PROTEIN_RESPONSE",
+   "mean_abs_score": 4.488078885824832,
+   "cross_plate_corr_of_scores": 0.40313949699278456,
+   "frac_lines_same_sign": 0.6530612244897959
+  },
+  {
+   "hallmark": "TGF_BETA_SIGNALING",
+   "mean_abs_score": 3.7241130976351764,
+   "cross_plate_corr_of_scores": 0.37112631141555824,
+   "frac_lines_same_sign": 0.5918367346938775
+  },
+  {
+   "hallmark": "SPERMATOGENESIS",
+   "mean_abs_score": 1.6406696128100224,
+   "cross_plate_corr_of_scores": 0.3254686829546384,
+   "frac_lines_same_sign": 0.6938775510204082
+  }
+ ]
+}

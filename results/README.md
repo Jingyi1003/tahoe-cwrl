@@ -2,20 +2,24 @@
 
 These files are derived summaries from the pinned, official Tahoe dataset. The predecessor fixed held-out split and the grouped cross-validation split answer different questions and should be reported separately.
 
-| Files | Contents |
-| --- | --- |
-| `drug_cv_summary.json`, `drug_cv_out_of_fold.csv`, `drug_cv_splits.json` | Five outer drug folds and three paired seeds per fold. Summary includes paired drug bootstrap intervals. The CSV has one row per drug–dose, fold, model, seed, checkpoint selection metric, and plate target. |
-| `seed_robustness.json`, `seed_robustness_runs.csv`, `seed_robustness_per_drug.csv` | Fixed 60-epoch Baseline and weak CWRL on the original drug split for five paired seeds. |
-| `early_stopping_five_seeds.json`, `early_stopping_five_seeds.csv` | Same five seeds and original drug split, comparing validation-residual early stopping with fixed 60-epoch checkpoints. |
-| `rq2_metrics.json`, `rq2_by_drug.csv` | G2/M expression-score evaluation for the original Baseline, PCA, and CWRL. The JSON also records the matched gene symbols and IDs. |
-| `cwrl_weight_ablation.json` | Original validation-only weight sweep with rank fixed to two. |
-| `cwrl_weight_test.json`, `cwrl_weight_test_by_drug.csv` | Held-out reevaluation of the validation-selected weak CWRL and zero-weight control on the original split. |
+| Files | Contents | Produced by |
+| --- | --- | --- |
+| `drug_cv_summary.json`, `drug_cv_out_of_fold.csv`, `drug_cv_splits.json` | Five outer drug folds and three paired seeds per fold. Summary includes paired drug bootstrap intervals. The CSV has one row per drug–dose, fold, model, seed, checkpoint selection metric, and plate target. | `cwrl.evaluate_cv` on `config/drug-cv-v1` runs |
+| `seed_robustness.json`, `seed_robustness_runs.csv`, `seed_robustness_per_drug.csv` | Fixed 60-epoch Baseline and weak CWRL on the original drug split for five paired seeds. | `analysis.evaluate_seeds` |
+| `early_stopping_five_seeds.json`, `early_stopping_five_seeds.csv` | Same five seeds and original drug split, comparing validation-residual early stopping with fixed 60-epoch checkpoints. | `analysis.evaluate_early_stopping` per seed, then `analysis.aggregate_early_stopping` |
+| `analysis/simple_baselines_out_of_fold.csv`, `analysis/replicate_by_drug.csv` | Zero, training-mean, additive (mean + cell-line offset) and fingerprint-ridge baselines on the drug-cv-v1 folds, fitted on train drugs only and scored like `drug_cv_out_of_fold.csv`; plate 6 vs plate 14 agreement per drug. | `analysis.baselines` |
+| `analysis/cell_line_offsets.csv`, `analysis/offset_transfer_by_drug.csv` | Per-plate cell-line offsets, their stability, DMSO control cell counts, and how offsets transfer between plates on the drug-cv-v1 folds. | `analysis.control_offsets` |
+| `analysis/drug_excess_signal.csv` | Reproducible drug-specific, cell-line-specific signal beyond the offset, with drug annotations. | `analysis.drug_signal` |
+| `analysis/directions_report.json` | What the CWRL cross-plate directions load on (Hallmark scores, G2/M share, offset share, driving drugs). | `analysis.directions` |
+| `analysis/seed_power.json` | Seed-level variance components, single-seed false-positive rate, seeds needed for 80% power. | `analysis.seed_power` |
+
+`legacy/` holds results produced before the code was refactored into this package: the original weight sweep and its held-out reevaluation (`cwrl_weight_ablation.json`, `cwrl_weight_test*.{json,csv}`) and the G2/M evaluation with a PCA comparator (`rq2_*`). Their scripts are kept verbatim in `analysis/legacy/`, but they import the earlier `cwrl.train_full` module, which is not part of this repository, so they cannot be rerun from this checkout. Report them only as historical context.
 
 The local `runs/` directory links to full logs, checkpoints, and the biology export on the training machine. Those local files are excluded from Git. Use `runs/biology-detailed-v2/prediction_index.csv` to find the detailed gene-level Parquet files on that machine.
 
 ## Which table should I use?
 
-Start with [the fold summary](drug_cv_summary.json) for a concise comparison covering all 94 drugs. For plots that show variation by drug, seed, or plate, use [the out-of-fold CSV](drug_cv_out_of_fold.csv). Use the original-split seed and early-stopping reports when reproducing those individual experiments.
+Start with [the fold summary](drug_cv_summary.json) for a concise comparison covering all 94 drugs. To compare against simple baselines, use `analysis/simple_baselines_out_of_fold.csv`, which has the same fold, drug and target columns. For plots that show variation by drug, seed, or plate, use [the out-of-fold CSV](drug_cv_out_of_fold.csv). Use the original-split seed and early-stopping reports when reproducing those individual experiments.
 
 ### Out-of-fold CSV columns
 
