@@ -171,4 +171,6 @@ One thing to keep in mind when reading any of these comparisons. Every treated c
 
 `analysis.cell_cycle` asks whether a cell line's baseline cell-cycle composition predicts its response. The response subtracts the same DMSO pool from which the baseline fraction is counted, so every association is computed both within a plate and across plates, and for the full response as well as the part left after removing the drug-independent offset.
 
+`analysis.paper_figures` draws Figures 1 to 3 and the appendix figures of the course paper (FigureS1 to S3) from the committed tables in `results/`. Each figure is drawn at its printed size, 5.5 in wide to match the ICLR text width, so the PDFs can be included with `width=\linewidth` and the fonts come out at 7 pt.
+
 The early-stopping and seed tables in `results/` come from `analysis.evaluate_seeds`, `analysis.evaluate_early_stopping` and `analysis.aggregate_early_stopping`. Rebuilding `early_stopping_five_seeds.csv` from the per-seed outputs reproduces the committed file byte for byte, and the JSON summary agrees to floating-point rounding.
