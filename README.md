@@ -57,7 +57,7 @@ The official dataset is [tahoebio/Tahoe-100M](https://huggingface.co/datasets/ta
 ```sh
 base=https://huggingface.co/datasets/tahoebio/Tahoe-100M/resolve/349e2a55f5538a3e73b32a06c6bdd8e9e87011e8
 mkdir -p input runs
-for table in sample_metadata drug_metadata gene_metadata; do
+for table in sample_metadata drug_metadata gene_metadata cell_line_metadata; do
   curl -fL "$base/metadata/$table.parquet" -o "input/$table.parquet"
 done
 python -m cwrl.collect --inputs input --store runs/aggregates.sqlite
