@@ -99,7 +99,7 @@ def confirm(base, sweep, output):
     (output / "lambda_cv_results.json").write_text(json.dumps(final,indent=2)+"\n")
     if rows:
         with (output / "lambda_cv_replication.csv").open("w",newline="") as handle:
-            writer=csv.DictWriter(handle,fieldnames=rows[0].keys())
+            writer=csv.DictWriter(handle,fieldnames=rows[0].keys(),lineterminator="\n")
             writer.writeheader()
             writer.writerows(rows)
     return final

@@ -69,7 +69,7 @@ def run(args):
     args.out.mkdir(parents=True, exist_ok=True)
     for filename, table in (("seed_robustness_runs.csv", rows), ("seed_robustness_per_drug.csv", per_drug)):
         with (args.out / filename).open("w", newline="") as handle:
-            writer = csv.DictWriter(handle, fieldnames=list(table[0]))
+            writer = csv.DictWriter(handle, fieldnames=list(table[0]), lineterminator="\n")
             writer.writeheader()
             writer.writerows(table)
     (args.out / "seed_robustness.json").write_text(json.dumps(report, indent=2) + "\n")
