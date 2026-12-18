@@ -29,20 +29,20 @@ from .figures import mlp_by_drug
 from .figures_rq1 import bh, p_of
 
 WIDTH = 5.5                     # ICLR \textwidth in inches
-P6, P14 = "#3b6ea8", "#d4793a"  # plate 6, plate 14
+P6, P14 = "#1b76d2", "#dc8969"  # plate 6, plate 14 (colors from the lab figure guide)
 ACCENT = P6                     # anything measured across plates
 NEUTRAL = "#a6a6a6"
 LIGHT = "#d9d9d9"
-INK = "#222222"
+INK = "#000000"
 MUTED = "#595959"
 DIVERGING = LinearSegmentedColormap.from_list("div", [P6, "#f4f4f4", P14])
 
 plt.rcParams.update({
-    "font.family": "serif",
-    "font.serif": ["Times New Roman", "Times", "STIXGeneral", "DejaVu Serif"],
-    "mathtext.fontset": "stix",
-    "font.size": 7, "axes.titlesize": 7, "axes.labelsize": 7, "xtick.labelsize": 6.5, "ytick.labelsize": 6.5,
-    "legend.fontsize": 6.5, "axes.linewidth": .6, "xtick.major.width": .6, "ytick.major.width": .6,
+    "font.family": "sans-serif",
+    "font.sans-serif": ["Arial", "Helvetica", "Liberation Sans", "DejaVu Sans"],
+    "mathtext.fontset": "custom", "mathtext.rm": "sans", "mathtext.it": "sans:italic", "mathtext.bf": "sans:bold",
+    "font.size": 8, "axes.titlesize": 8, "axes.labelsize": 8, "xtick.labelsize": 7.5, "ytick.labelsize": 7.5,
+    "legend.fontsize": 7.5, "axes.linewidth": .6, "xtick.major.width": .6, "ytick.major.width": .6,
     "xtick.major.size": 2.5, "ytick.major.size": 2.5, "xtick.major.pad": 2, "ytick.major.pad": 2,
     "axes.spines.top": False, "axes.spines.right": False, "axes.edgecolor": INK, "axes.labelcolor": INK,
     "xtick.color": INK, "ytick.color": INK, "axes.grid": False, "axes.titlepad": 3, "axes.labelpad": 2,
@@ -52,14 +52,15 @@ plt.rcParams.update({
 
 
 def save(fig, out, name):
-    fig.savefig(out / f"{name}.pdf"); fig.savefig(out / f"{name}.png", dpi=300); plt.close(fig)
+    kw = dict(bbox_inches="tight", pad_inches=0.02)
+    fig.savefig(out / f"{name}.pdf", **kw); fig.savefig(out / f"{name}.png", dpi=300, **kw); plt.close(fig)
 
 
 def panel(ax, letter, dx=0.0, dy=0.0):
     """Bold panel letter left of the axis labels, just above the top of the axes (figure coordinates)."""
     fig = ax.figure
     bb = ax.get_tightbbox(fig.canvas.get_renderer()).transformed(fig.transFigure.inverted())
-    fig.text(bb.x0 + dx, ax.get_position().y1 + .025 + dy, letter, fontsize=9, fontweight="bold", va="bottom", ha="left", color=INK)
+    fig.text(bb.x0 + dx, ax.get_position().y1 + .025 + dy, letter, fontsize=10, fontweight="bold", va="bottom", ha="left", color=INK)
 
 
 def fmt(r):
@@ -106,29 +107,29 @@ def drug_specific_hits(g):
 def schematic(ax):
     ax.set_xlim(0, 100); ax.set_ylim(0, 20); ax.axis("off")
 
-    def box(x, y, w, h, text, edge=INK, lw=.6):
-        ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0,rounding_size=1.2", fc="white", ec=edge, lw=lw))
-        ax.text(x + w / 2, y + h / 2, text, ha="center", va="center", fontsize=6.8, color=INK, linespacing=1.15)
+    def box(x, y, w, h, text, fill="white", lw=.7):
+        ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0,rounding_size=1.2", fc=fill, ec=INK, lw=lw))
+        ax.text(x + w / 2, y + h / 2, text, ha="center", va="center", fontsize=8, color=INK, linespacing=1.15)
 
     def arrow(a, b):
-        ax.add_patch(FancyArrowPatch(a, b, arrowstyle="-|>", mutation_scale=7, color=MUTED, lw=.6, shrinkA=0, shrinkB=0))
+        ax.add_patch(FancyArrowPatch(a, b, arrowstyle="-|>", mutation_scale=8, color=INK, lw=.7, shrinkA=0, shrinkB=0))
 
     box(0, 11, 17, 7, "Treated cells\n(plate $p$)")
-    ax.text(19.2, 14.5, "−", ha="center", va="center", fontsize=9)
+    ax.text(19.2, 14.5, "−", ha="center", va="center", fontsize=10)
     box(21.5, 11, 17, 7, "DMSO cells\n(same plate $p$)")
     arrow((39.5, 14.5), (44.5, 14.5))
     box(45.5, 11, 15, 7, "Response\n(pseudobulk)")
-    ax.text(63, 14.5, "=", ha="center", va="center", fontsize=9)
+    ax.text(63, 14.5, "=", ha="center", va="center", fontsize=10)
     box(65.5, 13, 34.5, 5.6, "Drug-specific part")
-    box(65.5, 3.4, 34.5, 8.2, "Drug-independent cell-line offset\ncell-cycle biology + DMSO control noise", edge=P14, lw=.9)
+    box(65.5, 3.4, 34.5, 8.2, "Cell-line offset\n(cell cycle + control noise)", fill="#f8e7dd")
     ax.text(0, 4.6, "49 cell lines pooled per well, drugs repeated on plates 6 and 14\n(4,514 paired conditions, 94 drugs)",
-            fontsize=6.3, color=MUTED, va="center", linespacing=1.25)
+            fontsize=7.5, color=MUTED, va="center", linespacing=1.25)
 
 
 def figure1(a, out, meta):
-    fig = plt.figure(figsize=(WIDTH, 2.85))
-    gs = fig.add_gridspec(2, 3, height_ratios=[.66, 1], left=.085, right=.985, top=.96, bottom=.14, hspace=.42, wspace=.52)
-    ax = fig.add_subplot(gs[0, :]); schematic(ax); fig.text(.012, .955, "A", fontsize=9, fontweight="bold", va="top")
+    fig = plt.figure(figsize=(WIDTH, 2.9))
+    gs = fig.add_gridspec(2, 3, height_ratios=[.6, 1], left=.085, right=.985, top=.96, bottom=.14, hspace=.38, wspace=.55)
+    ax = fig.add_subplot(gs[0, :]); schematic(ax); fig.text(.012, .955, "A", fontsize=10, fontweight="bold", va="top")
     # B: G2/M share on the two plates
     f = pd.read_csv(a / "cell_cycle_fractions.csv").join(meta, on="cell_line")
     top = f.Organ.value_counts().index[:4]
@@ -139,9 +140,9 @@ def figure1(a, out, meta):
                    label=organ, zorder=2)
     ax.plot([0, 60], [0, 60], color=MUTED, lw=.5, ls=(0, (3, 2)), zorder=1); ax.set_xlim(0, 60); ax.set_ylim(0, 60)
     r = np.corrcoef(f.g2m_fraction_plate6, f.g2m_fraction_plate14)[0, 1]
-    ax.text(58, 3, f"$r$ = {r:.2f}", ha="right", fontsize=6.5)
-    ax.set_xlabel("G2/M cells in DMSO, plate 6 (%)"); ax.set_ylabel("Plate 14 (%)")
-    ax.legend(loc="upper left", fontsize=5.8, labelspacing=.25, handletextpad=.1)
+    ax.text(58, 3, f"$r$ = {r:.2f}", ha="right", fontsize=7.5)
+    ax.set_xlabel("G2/M in DMSO, plate 6 (%)"); ax.set_ylabel("Plate 14 (%)")
+    ax.legend(loc="upper left", fontsize=7, labelspacing=.25, handletextpad=.1)
     panel(ax, "B")
     # C: offset stability
     c = pd.read_csv(a / "cell_line_offsets.csv"); rng = np.random.default_rng(0)
@@ -149,14 +150,14 @@ def figure1(a, out, meta):
     for i, col in enumerate(["split_half_corr_plate6", "split_half_corr_plate14", "cross_plate_corr"]):
         strip(ax, i, c[col].values, NEUTRAL if i < 2 else ACCENT, rng=rng, mean=False)
         ax.plot([i - .26, i + .26], [c[col].median()] * 2, color=INK, lw=1.2, zorder=3)
-    ax.set_xticks(range(3), ["Within\nplate 6", "Within\nplate 14", "Between\nplates"]); ax.set_xlim(-.6, 2.6)
-    ax.set_ylim(-.2, 1.05); ax.set_ylabel("Offset correlation per cell line")
+    ax.set_xticks(range(3), ["Within\n6", "Within\n14", "6 vs\n14"]); ax.set_xlim(-.6, 2.6)
+    ax.set_ylim(-.2, 1.05); ax.set_yticks([0, .5, 1]); ax.set_ylabel("Offset correlation")
     panel(ax, "C")
     # D: offset size against control cells
     ax = fig.add_subplot(gs[1, 2])
     for p, col in (("plate6", P6), ("plate14", P14)):
         ax.scatter(c[f"dmso_cells_{p}"], c[f"offset_rms_{p}"] * 100, s=8, lw=0, color=col, label=f"Plate {p[5:]}", zorder=2)
-    ax.set_xscale("log"); ax.set_xlabel("DMSO cells per cell line"); ax.set_ylabel("Offset size (RMS, ×10$^{-2}$)")
+    ax.set_xscale("log"); ax.set_xlabel("DMSO cells per cell line"); ax.set_ylabel("Offset RMS (×10$^{-2}$)")
     ax.legend(loc="upper right")
     panel(ax, "D")
     save(fig, out, "Figure1")
@@ -170,7 +171,7 @@ def figure2(a, out, meta):
     fig = plt.figure(figsize=(WIDTH, 3.9))
     outer = fig.add_gridspec(2, 1, height_ratios=[1, 1.12], left=.1, right=.975, top=.93, bottom=.105, hspace=.62)
     top = outer[0].subgridspec(1, 3, wspace=.32)
-    bot = outer[1].subgridspec(1, 3, width_ratios=[.9, 1.0, 1.0], wspace=.62)
+    bot = outer[1].subgridspec(1, 3, width_ratios=[.95, .95, 1.1], wspace=.75)
     # A: example drugs
     for k, drug in enumerate(["Quinestrol", "Docetaxel", "Idarubicin (hydrochloride)"]):
         ax = fig.add_subplot(top[k]); sub = resp[resp.drug == drug]; rs = []
@@ -183,8 +184,8 @@ def figure2(a, out, meta):
         ax.axhline(0, color=MUTED, lw=.4, zorder=1)
         ax.set_title(f"$\\it{{{short_drug(drug)}}}$   $r$ = {fmt(rs[0])}, {fmt(rs[1])}", fontsize=7)
         ax.set_xlabel("G2/M cells in DMSO (%)")
-        if k == 0: ax.set_ylabel("Change in G2/M score (×10$^{-2}$)")
-        if k == 2: ax.legend(loc="lower left", fontsize=6)
+        if k == 0: ax.set_ylabel("G2/M score change (×10$^{-2}$)")
+        if k == 2: ax.legend(loc="lower left", fontsize=7)
         if k == 0: panel(ax, "A")
     # B: per-drug correlations
     rng = np.random.default_rng(0); ax = fig.add_subplot(bot[0]); x = 0
@@ -206,16 +207,15 @@ def figure2(a, out, meta):
     lim = .75; ax.plot([-lim, lim], [-lim, lim], color=MUTED, lw=.5, ls=(0, (3, 2)), zorder=1)
     ax.axhline(0, color=MUTED, lw=.3, zorder=1); ax.axvline(0, color=MUTED, lw=.3, zorder=1)
     ax.set_xlim(-lim, lim); ax.set_ylim(-lim, lim); ax.set_xticks([-.5, 0, .5]); ax.set_yticks([-.5, 0, .5])
-    where = {"Docetaxel": (.22, .16), "Idarubicin (hydrochloride)": (-.72, -.1), "Homoharringtonine": (-.02, -.3),
-             "Trimetrexate": (.05, -.5), "Temsirolimus": (.0, -.69)}
+    where = {"Docetaxel": (.18, .12), "Idarubicin (hydrochloride)": (-.72, -.12)}
     for _, row in g[hit].iterrows():
         if row.drug in where:
             ax.annotate(short_drug(row.drug), (row.r_excess_cross_6to14, row.r_excess_cross_14to6), xytext=where[row.drug],
-                        fontsize=6, style="italic", arrowprops=dict(arrowstyle="-", color=MUTED, lw=.4, shrinkA=1, shrinkB=1.5))
+                        fontsize=7, style="italic", arrowprops=dict(arrowstyle="-", color=MUTED, lw=.4, shrinkA=1, shrinkB=1.5))
     rr = np.corrcoef(g.r_excess_cross_6to14, g.r_excess_cross_14to6)[0, 1]
-    ax.text(-.71, .71, f"$r$ = {rr:.2f}\n{int(hit.sum())} drugs with $q$ < 0.1", fontsize=6, va="top", linespacing=1.25,
+    ax.text(-.71, .71, f"$r$ = {rr:.2f}\n{int(hit.sum())} drugs with $q$ < 0.1", fontsize=7, va="top", linespacing=1.25,
             bbox=dict(fc="white", ec="none", pad=.5))
-    ax.set_xlabel("DMSO plate 6 → response plate 14"); ax.set_ylabel("DMSO plate 14 → response plate 6")
+    ax.set_xlabel("Plate 6 → 14"); ax.set_ylabel("Plate 14 → 6")
     panel(ax, "C", dy=.045)
     # D: pathways
     d["exc"] = (d.r_excess_cross_6to14 + d.r_excess_cross_14to6) / 2
@@ -223,11 +223,11 @@ def figure2(a, out, meta):
     s["off"] = s[["r_offset_cross_6to14", "r_offset_cross_14to6"]].mean(axis=1)
     s = s.sort_values("off"); s = pd.concat([s.head(5), s.tail(5)])
     ax = fig.add_subplot(bot[2]); y = np.arange(len(s))
-    ax.barh(y + .2, s.off, height=.38, color=ACCENT, label="Cell-line offset", zorder=2)
-    ax.barh(y - .2, s.exc, height=.38, color=NEUTRAL, label="Drug-specific (mean)", zorder=2)
+    ax.barh(y + .2, s.off, height=.38, color=ACCENT, label="Offset", zorder=2)
+    ax.barh(y - .2, s.exc, height=.38, color=NEUTRAL, label="Drug-specific", zorder=2)
     ax.axvline(0, color=INK, lw=.5, zorder=3); ax.set_yticks(y, [pathway_name(n) for n in s.index]); ax.tick_params(axis="y", length=0)
     ax.set_xlim(-.4, .4); ax.set_xticks([-.3, 0, .3]); ax.set_xlabel("Correlation with G2/M share")
-    ax.legend(loc="lower center", bbox_to_anchor=(.3, .98), ncol=2, columnspacing=.5, handlelength=.8, fontsize=6)
+    ax.legend(loc="lower center", bbox_to_anchor=(.5, .98), ncol=2, columnspacing=.8, handlelength=.8)
     panel(ax, "D", dy=.045)
     save(fig, out, "Figure2")
 
@@ -239,16 +239,14 @@ def figure3(results, a, out):
     allm = allm[allm.target == "plate_mean"].pivot(index="drug", columns="model", values="residual_mse") * 1e4
     order = [("zero", "Zero", LIGHT), ("global_mean", "Train\nmean", LIGHT), ("MLP baseline", "MLP", NEUTRAL),
              ("MLP + CWRL", "MLP +\nCWRL", NEUTRAL), ("global_mean+line", "Mean +\noffset", ACCENT)]
-    fig = plt.figure(figsize=(WIDTH, 1.95))
-    gs = fig.add_gridspec(1, 3, width_ratios=[1.45, 1, .85], left=.1, right=.99, top=.88, bottom=.24, wspace=.5)
+    fig = plt.figure(figsize=(WIDTH, 2.1))
+    gs = fig.add_gridspec(1, 3, width_ratios=[1.6, 1, .85], left=.1, right=.99, top=.92, bottom=.24, wspace=.5)
     # A: per-drug test error
     ax = fig.add_subplot(gs[0]); rng = np.random.default_rng(1)
     for i, (k, lab, col) in enumerate(order):
         strip(ax, i, allm[k].values, col, width=.22, size=3, rng=rng)
     ax.set_yscale("log"); ax.set_xticks(range(len(order)), [lab for _, lab, _ in order]); ax.set_xlim(-.6, 4.6)
-    ax.set_ylabel("Residual MSE per drug (×10$^{-4}$)")
-    wins = int((allm["global_mean+line"] < allm["MLP baseline"]).sum())
-    ax.set_title(f"Mean + offset beats the MLP on {wins} of {len(allm)} drugs", fontsize=6.5, color=MUTED)
+    ax.set_ylabel("Residual MSE (×10$^{-4}$)"); ax.tick_params(axis="x", labelsize=7)
     panel(ax, "A")
     # B: offset transfer
     t = (pd.read_csv(a / "offset_transfer_by_drug.csv").groupby(["target", "offset_from", "drug"]).residual_mse.mean()
@@ -259,7 +257,7 @@ def figure3(results, a, out):
         for j, (src, col, lab) in enumerate([("none", LIGHT, "No offset"), (other, NEUTRAL, "Other plate"), (target, ACCENT, "Same plate")]):
             ax.bar(i + (j - 1) * w, t[target, src] * 1e4, width=w * .9, color=col, label=lab if i == 0 else None, zorder=2)
     ax.set_xticks([0, 1], ["Plate 6", "Plate 14"]); ax.set_xlabel("Test plate"); ax.set_ylabel("Residual MSE (×10$^{-4}$)"); ax.set_ylim(0, 8); ax.set_yticks([0, 2, 4, 6])
-    ax.legend(loc="upper right", fontsize=6, title="Offset estimated on", title_fontsize=6)
+    ax.legend(loc="upper right", fontsize=7, title="Offset estimated on", title_fontsize=7)
     panel(ax, "B")
     # C: CWRL effect across seeds
     sp = json.loads((a / "seed_power.json").read_text())
@@ -268,7 +266,7 @@ def figure3(results, a, out):
     ax = fig.add_subplot(gs[2]); ax.axhline(0, color=INK, lw=.5)
     ax.scatter(np.linspace(-.12, .12, len(fixed)), fixed, s=10, lw=0, color=P14, zorder=2)
     ax.scatter(1 + np.linspace(-.25, .25, len(cv)), cv, s=10, lw=0, color=ACCENT, zorder=2)
-    ax.set_xticks([0, 1], ["Original split\n(5 seeds)", "Drug CV\n(15 runs)"]); ax.set_xlim(-.5, 1.5)
+    ax.set_xticks([0, 1], ["Original\nsplit", "Drug\nCV"]); ax.set_xlim(-.5, 1.5)
     ax.set_ylabel("CWRL − MLP (×10$^{-5}$)")
     panel(ax, "C")
     save(fig, out, "Figure3")
@@ -291,7 +289,7 @@ def figure_s1(a, out):
     ax.tick_params(length=0)
     for sp_ in ax.spines.values():
         sp_.set_visible(False)
-    cb = fig.colorbar(im, cax=cax); cb.outline.set_linewidth(.4); cb.set_label("Drug-specific correlation\nwith G2/M share", fontsize=6.5)
+    cb = fig.colorbar(im, cax=cax); cb.outline.set_linewidth(.4); cb.set_label("Drug-specific correlation\nwith G2/M share", fontsize=7.5)
     save(fig, out, "FigureS1")
 
 
@@ -313,7 +311,7 @@ def figure_s3(a, out):
     for dlt, lab in [(9.9e-6, "single-split estimate"), (1.8e-6, "cross-validation estimate")]:
         n = ((1.96 + .84) * sd / dlt) ** 2
         ax.scatter([dlt * 1e5], [n], color=P14, s=10, lw=0, zorder=3)
-        ax.text(dlt * 1e5 * 1.2, n * 1.1, f"{lab}, {n:.0f} seeds", fontsize=6)
+        ax.text(dlt * 1e5 * 1.2, n * 1.1, f"{lab}, {n:.0f} seeds", fontsize=7)
     ax.set_xlabel("True effect on residual MSE (×10$^{-5}$)"); ax.set_ylabel("Paired seeds for 80% power")
     save(fig, out, "FigureS3")
 
