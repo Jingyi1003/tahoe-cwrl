@@ -1,10 +1,57 @@
-# Tahoe-100M CWRL
+# Tahoe-100M: cell-cycle state, control noise, and cross-plate training (CWRL)
 
-Reproduce the zero-weight control and the validation-selected weak CWRL model using paired Plate 6 and Plate 14 responses. Both models start from the same random initialization. The tracked comparison fixes the original drug split, model architecture, optimizer, 60 epochs, and final-epoch checkpoint rule. The held-out cohort has previously been used for retrospective analysis.
+This repository holds the code, configs and result tables for our course project on Tahoe-100M plates 6 and 14. Some drugs were measured on both plates, which gives two independent responses for the same drug, dose and cell line. We use these replicate measurements to ask two questions.
 
-## Start here
+- **RQ1.** Does the baseline cell-cycle composition of a cell line (the share of its DMSO cells in G2/M) shape how it responds to drugs?
+- **RQ2.** Does a training loss that rewards agreement between the two plates (CWRL, cross-plate weighted residual loss) help a neural network predict responses to drugs it has never seen?
 
-The prediction question is how a drug at a given dose changes gene expression in a given cell line. The model takes a chemical fingerprint, the dose, and the cell-line identity. It outputs one predicted expression change per gene. The Baseline fits the mean of the two observed plate responses. CWRL fits the same target and adds a loss on two cross-plate residual directions learned from training data. This repo trains the Baseline and weak CWRL from random initialization.
+## Main findings
+
+1. Cell lines with more G2/M cells lose more G2/M and MYC/E2F expression and gain more interferon expression under almost every drug. This holds across plates and comes from a response that every drug shares, not from the individual drugs. Only 16 drugs (for example docetaxel and idarubicin) add a reproducible drug-specific dependence.
+2. A model that only adds a per-cell-line offset to the training mean beats the neural network on all 94 held-out drugs. Most of this offset is noise in the DMSO control of each plate. It helps on the plate it was estimated on and barely helps on the other plate.
+3. CWRL does not improve on the plain neural network. A gain seen with one seed disappeared under five-fold drug cross-validation, and models trained on one plate and scored on the other show no gain either.
+
+The paper itself is on Overleaf. All of its numbers and figures come from the tables in [`results/`](results/README.md).
+
+## If you only want to look at the results
+
+You do not need to download Tahoe-100M or train anything for this. Every number in the paper is in a CSV or JSON file under `results/`, and the [results guide](results/README.md) explains each file and its columns. The most useful ones are listed below.
+
+| Question | File |
+| --- | --- |
+| How do the neural models compare with simple baselines on held-out drugs? | `results/analysis/simple_baselines_out_of_fold.csv` and `results/drug_cv_out_of_fold.csv` |
+| What happens when a model is trained on one plate and scored on the other? | `results/cross-plate-v1/train-plate6/` and `results/cross-plate-v1/train-plate14/` |
+| What fraction of each cell line's DMSO cells is in G2/M? | `results/analysis/cell_cycle_fractions.csv` |
+| How does the G2/M share relate to each drug's response, per gene set? | `results/analysis/cell_cycle_by_drug_and_set.csv` |
+| How large and how stable is each cell line's offset? | `results/analysis/cell_line_offsets.csv` |
+
+To redraw the paper figures you only need Python with a few plotting packages and one small metadata file from Tahoe-100M.
+
+```sh
+python3.11 -m venv .venv && source .venv/bin/activate
+pip install numpy pandas scipy matplotlib pyarrow
+mkdir -p input
+curl -fL https://huggingface.co/datasets/tahoebio/Tahoe-100M/resolve/349e2a55f5538a3e73b32a06c6bdd8e9e87011e8/metadata/cell_line_metadata.parquet \
+  -o input/cell_line_metadata.parquet
+python -m analysis.paper_figures --cell-line-metadata input/cell_line_metadata.parquet --out figures
+```
+
+This writes `Figure1` to `Figure3` and `FigureS1` to `FigureS3` (PDF and PNG) into `figures/`. The code is in `analysis/paper_figures.py`.
+
+## Terms used throughout
+
+| Term | Meaning |
+| --- | --- |
+| Paired condition | One drug, one dose and one cell line with enough cells on both plates. There are 4,514 of them (49 cell lines, 94 drugs, one dose per drug). |
+| Response | Mean expression of treated cells minus mean expression of DMSO cells of the same cell line on the same plate, in units of `log1p(CP10K)`. |
+| Residual | The response minus the average response of the same drug over all its cell lines. It is the part that is specific to the cell line. |
+| Offset | A cell line's average residual over all drugs on one plate. It does not depend on the drug. |
+| Drug-specific part | The residual minus the offset. |
+| Same-plate / cross-plate | Whether two quantities (for example the G2/M share and the response, or the training target and the test target) come from the same plate or from different plates. |
+
+## Start here (training and the full pipeline)
+
+The rest of this README is for rerunning the experiments from the raw data. The prediction question is how a drug at a given dose changes gene expression in a given cell line. The model takes a chemical fingerprint, the dose, and the cell-line identity. It outputs one predicted expression change per gene. The Baseline fits the mean of the two observed plate responses. CWRL fits the same target and adds a loss on two cross-plate residual directions learned from training data. This repo trains the Baseline and weak CWRL from random initialization.
 
 **480 files → about 13.49 million cells → 4,514 paired conditions.** A paired condition is one drug, one dose, and one cell line with usable measurements on both plates. The 4,514 conditions cover 49 cell lines and 94 drug–dose groups, with 62,710 gene outputs per condition. All conditions for a drug stay in the same split. There are 58 training drugs, 18 validation drugs, and 18 test drugs. The test split has previously been examined.
 
@@ -26,6 +73,9 @@ The prediction question is how a drug at a given dose changes gene expression in
 | `requirements-tracking.txt` | Pins the optional W&B client for uploading metric history. |
 | `config/full-learning-curves-v1.json` | Lists the exact drugs in each split and fixes the seed, learning rate, epochs, rank, and loss weights. |
 | `config/early-stopping-v1.json` | Uses the same split and model settings with a 100-epoch cap and validation patience of 10. |
+| `config/drug-cv-v1/` | Five outer drug folds with three seeds each. This is the main comparison in the paper. |
+| `config/cross-plate-v1/` | The same folds, but each model is trained and its checkpoints are selected on one plate only. |
+| `config/lambda-cv-v1/`, `config/random-projection-v1/` | The CWRL weight screen and a control with random instead of cross-plate directions. See the [configuration guide](config/README.md). |
 | `cwrl/__init__.py` | Marks the Python package. |
 | `cwrl/metadata.py` | Reads sample and drug annotations, converts doses to µM, and computes 1,024-bit Morgan fingerprints from official SMILES. |
 | `cwrl/collect.py` | Streams official shards and stores expression sums, cell counts, and completed shard IDs in SQLite. |
@@ -132,6 +182,8 @@ done
 python -m cwrl.evaluate_cv --inputs input --store runs/aggregates.sqlite \
   --runs runs/drug-cv-v1 --gmt /path/to/h.all.v2025.1.Hs.symbols.gmt --output runs/drug-cv-results
 ```
+
+The cross-plate runs use the same two commands with `config/cross-plate-v1/train-plate6/` (or `train-plate14/`) and a run directory such as `runs/cross-plate-v1/train-plate6`. Their evaluator output is committed in `results/cross-plate-v1/`.
 
 The evaluator verifies the split and checkpoint epoch against the saved history before scoring. Each drug is evaluated in exactly one outer fold. Scores are averaged across seeds within drug before averaging across drugs. Positive CWRL-minus-Baseline MSE differences favor Baseline. The paired drug bootstrap describes variation across drugs conditional on the fitted folds. This is an internal robustness comparison of settings developed on the same drug panel.
 
