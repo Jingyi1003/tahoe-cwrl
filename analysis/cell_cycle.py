@@ -67,6 +67,12 @@ def run(groups, phases, inputs, gmt, out):
             row["mean_response"] = float(s[:, :, k].mean())
             rows.append(row)
     write_csv(out / "cell_cycle_by_drug_and_set.csv", rows)
+    g2m = names.index("G2M_CHECKPOINT")
+    write_csv(out / "g2m_response_by_condition.csv",
+              [dict(drug=g["drug"], dose_um=g["dose"], cell_line=vocab[l],
+                    g2m_response_plate6=float(scores[g["i"]][0][0, j, g2m]),
+                    g2m_response_plate14=float(scores[g["i"]][0][1, j, g2m]))
+               for g in idx for j, l in enumerate(g["lines"])])
     off_rows = []
     for k, name in enumerate(names):
         row = {"gene_set": name}

@@ -162,6 +162,7 @@ python -m analysis.cell_cycle --groups runs/groups --phases results/inputs/dmso_
   --gmt /path/to/h.all.v2025.1.Hs.symbols.gmt --out results/analysis
 python -m analysis.figures --analysis results/analysis --out figures
 python -m analysis.figures_rq1 --analysis results/analysis --out figures
+python -m analysis.paper_figures --cell-line-metadata input/cell_line_metadata.parquet --out figures
 ```
 
 `analysis.groups` applies the same pairing, thresholds and DMSO subtraction as `cwrl.model.load_conditions`. The baselines are fitted on each fold's train drugs only, the drugs the neural models update on, and are scored with the definitions in `cwrl.evaluate_cv`.
