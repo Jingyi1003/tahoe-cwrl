@@ -158,11 +158,16 @@ python -m analysis.drug_signal --groups runs/groups --offsets_dir results/analys
 python -m analysis.directions --groups runs/groups --offsets_dir results/analysis --inputs input \
   --gmt /path/to/h.all.v2025.1.Hs.symbols.gmt --out results/analysis
 python -m analysis.seed_power --out results/analysis
+python -m analysis.cell_cycle --groups runs/groups --phases results/inputs/dmso_phase_counts.csv --inputs input \
+  --gmt /path/to/h.all.v2025.1.Hs.symbols.gmt --out results/analysis
 python -m analysis.figures --analysis results/analysis --out figures
+python -m analysis.figures_rq1 --analysis results/analysis --out figures
 ```
 
 `analysis.groups` applies the same pairing, thresholds and DMSO subtraction as `cwrl.model.load_conditions`. The baselines are fitted on each fold's train drugs only, the drugs the neural models update on, and are scored with the definitions in `cwrl.evaluate_cv`.
 
 One thing to keep in mind when reading any of these comparisons. Every treated condition of a cell line on a plate subtracts the same pooled DMSO mean, so noise in that control estimate is shared by all drugs on the plate, test drugs included. `analysis.control_offsets` shows that a cell-line offset estimated on the same plate lowers test residual MSE by about a third, while the same offset estimated on the other plate barely helps. Same-plate scores therefore reward learning this shared control term. The `config/cross-plate-v1` runs train and select on one plate, so their score on the other plate is free of it.
+
+`analysis.cell_cycle` asks whether a cell line's baseline cell-cycle composition predicts its response. The response subtracts the same DMSO pool from which the baseline fraction is counted, so every association is computed both within a plate and across plates, and for the full response as well as the part left after removing the drug-independent offset.
 
 The early-stopping and seed tables in `results/` come from `analysis.evaluate_seeds`, `analysis.evaluate_early_stopping` and `analysis.aggregate_early_stopping`. Rebuilding `early_stopping_five_seeds.csv` from the per-seed outputs reproduces the committed file byte for byte, and the JSON summary agrees to floating-point rounding.
