@@ -3,13 +3,14 @@
 This repository holds the code, configs and result tables for our course project on Tahoe-100M plates 6 and 14. Some drugs were measured on both plates, which gives two independent responses for the same drug, dose and cell line. We use these replicate measurements to ask two questions.
 
 - **RQ1.** Does the baseline cell-cycle composition of a cell line (the share of its DMSO cells in G2/M) shape how it responds to drugs?
-- **RQ2.** Does a training loss that rewards agreement between the two plates (CWRL, cross-plate weighted residual loss) help a neural network predict responses to drugs it has never seen?
+- **RQ2.** Does a training loss that rewards agreement between the two plates (CWRL, Cross-Well Reproducible Residual Learning) help a neural network predict responses to drugs it has never seen?
 
 ## Main findings
 
-1. Cell lines with more G2/M cells lose more G2/M and MYC/E2F expression and gain more interferon expression under almost every drug. This holds across plates and comes from a response that every drug shares, not from the individual drugs. Only 16 drugs (for example docetaxel and idarubicin) add a reproducible drug-specific dependence.
-2. A model that only adds a per-cell-line offset to the training mean beats the neural network on all 94 held-out drugs. Most of this offset is noise in the DMSO control of each plate. It helps on the plate it was estimated on and barely helps on the other plate.
-3. CWRL does not improve on the plain neural network. A gain seen with one seed disappeared under five-fold drug cross-validation, and models trained on one plate and scored on the other show no gain either.
+1. Cell lines with more G2/M cells lose more G2/M and MYC/E2F expression and gain more interferon expression under almost every drug. The mean association persists across plates and is largely shared across drugs. Sixteen drugs (for example docetaxel and idarubicin) meet the cross-plate drug-specific association criterion.
+2. A model that only adds a per-cell-line offset to the training mean beats the neural network on all 94 held-out drugs. The offset may contain both biology and shared DMSO control noise. It helps on the plate it was estimated on and barely helps on the other plate.
+3. After removing offsets estimated only from training drugs, neither neural model improves on zero prediction; cell-line-specific ridge reduces MSE by only 0.035%. See [Table 2 results](results/drug_specific/README.md).
+4. CWRL does not improve on the plain neural network. A gain seen with one seed disappeared under five-fold drug cross-validation, and models trained on one plate and scored on the other show no gain either.
 
 The paper itself is on Overleaf. All of its numbers and figures come from the tables in [`results/`](results/README.md).
 
@@ -20,6 +21,7 @@ You do not need to download Tahoe-100M or train anything for this. Every number 
 | Question | File |
 | --- | --- |
 | How do the neural models compare with simple baselines on held-out drugs? | `results/analysis/simple_baselines_out_of_fold.csv` and `results/drug_cv_out_of_fold.csv` |
+| Can models predict drug-specific residuals after offset removal? | [Drug-specific results](results/drug_specific/README.md) |
 | What happens when a model is trained on one plate and scored on the other? | `results/cross-plate-v1/train-plate6/` and `results/cross-plate-v1/train-plate14/` |
 | What fraction of each cell line's DMSO cells is in G2/M? | `results/analysis/cell_cycle_fractions.csv` |
 | How does the G2/M share relate to each drug's response, per gene set? | `results/analysis/cell_cycle_by_drug_and_set.csv` |
@@ -197,6 +199,23 @@ python -m cwrl.export_run_predictions --inputs input --store runs/aggregates.sql
 ```
 
 A positive prediction indicates higher expression relative to the matched DMSO control. A negative prediction indicates lower expression. The units are changes in mean single-cell `log1p(CP10K)`. When a run has two saved checkpoints, the output gives a separate prediction column for each selection criterion.
+
+## Drug-specific residual prediction
+
+Reproduce Table 2 from the same official aggregate store and frozen drug CV splits. Each model is trained on the two-plate mean after training-only offset removal and recentering. The cached labels require about 2.2 GiB of disk space. Use a fresh output directory for a complete rerun.
+
+```sh
+export VECLIB_MAXIMUM_THREADS=4
+python -m analysis.drug_specific.prepare --store runs/aggregates.sqlite --inputs input --out runs/drug-specific-cache
+python -m analysis.drug_specific.audit --cache runs/drug-specific-cache --out runs/drug-specific
+python -m analysis.drug_specific.run --cache runs/drug-specific-cache --out runs/drug-specific
+python -m analysis.drug_specific.ridge --cache runs/drug-specific-cache --out runs/drug-specific
+python -m analysis.drug_specific.summarize --out runs/drug-specific
+# Optional visualization (requires matplotlib)
+python -m analysis.drug_specific.plot --out runs/drug-specific
+```
+
+The neural runs use CPU and the three paired seeds and can resume completed fold/seed jobs from their output CSVs. The headline estimates, per-drug and per-seed scores, selected epochs, ridge validation scores and offset audit are in [results/drug_specific/](results/drug_specific/README.md). The cache and regenerated results stay under ignored `runs/`.
 
 ## Workshop analyses
 
